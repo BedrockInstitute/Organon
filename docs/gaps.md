@@ -86,3 +86,10 @@
 2. 对“核心”Lean 行做编译检查，新增“编译结果”字段。
 3. arXiv `not-found` 行逐篇找代码。
 4. 请领域专家抽查子方向标注，特别是大型库目录行。
+
+## Saarland 编程系统组出版物（2026-11-30 核对）
+
+对照 <https://www.ps.uni-saarland.de/Publications/list/all.html>：该页只列到 2023 年，且抓取被截断，2001 年以前和页尾约 58k 字符未读。约 42 篇带机械化证明的逻辑论文中，多数已被 coq-library-undecidability / coq-synthetic-computability / coq-library-fol / comp-dec-modal 等库行覆盖（已补参考文献）；新增 10 条独立开发（GCH→AC、直觉主义认知逻辑、back-and-forth、S1S、遗传有限集、超限构造、System F 与 λ2 等）。待核对：
+- [ ] 2024 年以后的出版物（该页没有）；
+- [ ] Schäfer、Kaiser 博士论文与 Kaiser 硕士论文（Coq 中的集合论构造）、Abella/Beluga 开发、Gäher–Kunze Cook–Levin（可能在 `uds-psl/coq-library-complexity`）、`uds-psl/churchs-thesis-coq`；
+- [ ] 形式化列表第 4 页（Heyting 代数与 Kripke 模型等）。
