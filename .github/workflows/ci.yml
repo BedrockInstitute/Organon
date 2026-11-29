@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate records
+        run: python -m mlf validate
+      - name: Generated files are up to date
+        run: |
+          python -m mlf works
+          python -m mlf build
+          git diff --stat --exit-code -- data dist docs README.md || {
+            echo "::error::Generated files are stale. Run 'python -m mlf works && python -m mlf build' and commit the result."
+            exit 1
+          }

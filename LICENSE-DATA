@@ -1,0 +1,14 @@
+The data in data/ and dist/ of this repository (the compilation, curation,
+classification and Chinese annotations) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+  Summary: https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: "Organon — 数理逻辑形式化参考清单, BedrockInstitute contributors".
+
+Third-party content: abstracts, descriptions, titles and other metadata quoted
+from the listed platforms, libraries and papers remain the property of their
+respective authors and platforms and are included for reference and
+identification only. Follow the licence of each upstream source (shown in the
+`license` column where known) when reusing that content or the linked code.

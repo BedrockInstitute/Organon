@@ -1,0 +1,55 @@
+name: Weekly update
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      collectors:
+        description: "Collectors to run (space separated), or --all"
+        default: "--all"
+      arxiv_days:
+        description: "arXiv look-back window in days"
+        default: "14"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run collectors
+        id: collect
+        env:
+          MLF_WORKDIR: ${{ runner.temp }}/mlf-work
+          MLF_ARXIV_DAYS: ${{ github.event.inputs.arxiv_days || '14' }}
+        run: |
+          set -o pipefail
+          python -m mlf collect ${{ github.event.inputs.collectors || '--all' }} 2>&1 | tee collect.log || echo "some collectors failed" >> collect.log
+      - name: Rebuild
+        run: |
+          python -m mlf apply-overrides
+          python -m mlf works
+          python -m mlf build
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: auto/weekly-update
+          delete-branch: true
+          title: "Weekly data update"
+          commit-message: "data: weekly automatic update"
+          body-path: collect.log
+          labels: data-update
+          add-paths: |
+            data/records
+            dist
+            docs/columns.md
+            README.md

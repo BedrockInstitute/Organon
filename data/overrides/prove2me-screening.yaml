@@ -1,0 +1,792 @@
+description: Prove2Me 128 个任务的人工相关度筛选（依据标题与平台领域标签，未逐个打开任务页）
+date: '2026-11-29'
+set:
+  prove2me:$\mathbb{Z}$_is_Diophantine_in_$\mathbb{Q}$:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - model-theory
+    subfield_note: Hilbert 第十问题（有理数域上的 Diophantine 定义性）
+  prove2me:APF_Reconstruction_—_Research_Archive_(to_2026-10-02):
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields: []
+    subfield_note: 内容为优化，与逻辑无关
+  prove2me:A_CH_obstruction_to_a_prescribed_categoricity_threshold:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - model-theory
+    - set-theory
+    subfield_note: 抽象初等类的范畴性阈值
+  prove2me:A_Course_in_Universal_Algebra_I:_Birkhoff's_HSP_Theorem:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - algebraic-logic
+    subfield_note: 泛代数/等式逻辑：Birkhoff HSP 定理
+  ? prove2me:A_New_Recursion-Theoretic_Characterization_of_the_Polytime_Functions_(Bellantoni_&_Cook,_Computational_Complexity_1992)
+  : relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - complexity
+    subfield_note: 隐式计算复杂性：Bellantoni–Cook 安全递归刻画多项式时间
+  prove2me:A_Uniform_Algorithm_for_Strict_NP_on_Bounded-Treedepth_Structures:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 描述复杂性/有限模型论算法
+  prove2me:A_Witnessing_Duality_for_ReLU_Network_Depth:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: ReLU 网络深度，与逻辑无关
+  prove2me:A_counterexample_to_Naimark's_problem_in_ZFC:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: ZFC 中的 Naimark 问题反例（算子代数中的集合论组合）
+  prove2me:Acharjee–Gogoi:_Cognitive-Consequence_Spaces_and_the_Limit_of_Human_Intelligence:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 认知后果空间，与逻辑无关
+  prove2me:Additivity_of_universally_null_sets_and_Goto_Question_6.3:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 基数不变量：泛零集的可加性
+  prove2me:An_Exponential_Succinctness_Gap_between_Three-Variable_Logic_and_the_Calculus_of_Relations:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - general-logic
+    - algebraic-logic
+    subfield_note: 三变元逻辑与关系演算的简洁性差距
+  prove2me:An_Inverse_of_the_Evaluation_Functional_for_Typed_Lambda-Calculus:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - lambda-calculus
+    - type-theory
+    subfield_note: 简单类型 λ 演算的求值泛函逆
+  prove2me:Approximate_Counting_and_the_Provability_of_Combinatorial_Principles:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 有界算术中组合原理的可证性
+  prove2me:Backdoors_for_Quantified_Boolean_Formulas:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - complexity
+    subfield_note: QBF 后门（参数化复杂性）
+  prove2me:Barrett–Halvorson_2016:_Morita_Equivalence_Implies_Categorical_Equivalence:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory, logic）
+    subfields:
+    - model-theory
+    - categorical-logic
+    subfield_note: 理论的 Morita 等价与范畴等价
+  prove2me:Barto-Kozik:_Absorbing_Subalgebras_and_Cyclic_Terms:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - algebraic-logic
+    subfield_note: 泛代数：吸收子代数与循环项（CSP）
+  prove2me:Certified_naturality_and_obstruction_to_unrestricted_naturality_in_a_typed_two-dimensional_lambda_calculus:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - lambda-calculus
+    - type-theory
+    subfield_note: 二维类型 λ 演算的自然性
+  prove2me:Chain_bounding:_unified_ordinal-free_proof_of_Zorn's_lemma_and_the_Bourbaki-Witt_theorem:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: Zorn 引理与 Bourbaki–Witt 定理（不借助序数）
+  prove2me:Choiceless_polynomial_time_with_counting_does_not_capture_polynomial_time:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 描述复杂性：CPT+C 不能刻画 P
+  ? prove2me:Clarke_Subgradients_of_Stratifiable_Functions_II:_The_Nonsmooth_Kurdyka–Łojasiewicz_Inequality_for_Lower_Semicontinuous_
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 非光滑分析，与逻辑无关（o-极小/可分层函数仅作工具）
+  prove2me:Co-Decompositions_and_FO_Model_Checking:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 一阶模型检验
+  prove2me:Comparisons_of_benchmark_equivalence_relations:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：Borel 可约性
+  ? prove2me:Compositional_Shape_Analysis_by_Means_of_Bi-Abduction_1:_The_Best_Abductive_Solution_for_Points-To_Symbolic_Heaps_Is_a_C
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 程序分析（分离逻辑工具），非数理逻辑
+  prove2me:Computing_the_Random_3-SAT_Threshold:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 随机 3-SAT 阈值的可计算性
+  prove2me:Conditional_ZF-independence_of_a_192-state_Turing_machine:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - set-theory
+    subfield_note: 小状态图灵机与 ZF 独立性
+  prove2me:Constructing_(Co)inductive_Types_via_Large_Sizes_(Laarakker,_Otten_&_van_den_Berg,_FSCD_2026):
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - type-theory
+    subfield_note: 大尺寸构造（余）归纳类型
+  prove2me:Continuum_Hypothesis:_Independence_from_ZFC:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - set-theory
+    subfield_note: 力迫法：CH 相对 ZFC 的独立性
+  prove2me:Dana_Scott's_Continuous_Lattices_(1972):_injective_T0-spaces,_Scott_topology,_and_D_infinity_homeomorphism:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - semantics
+    subfield_note: 域理论：连续格与 D∞
+  prove2me:Dana_Scott's_Data_Types_as_Lattices_(1976):_Pomega,_continuous_functions,_fixed_points,_and_lambda_models:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - semantics
+    - lambda-calculus
+    subfield_note: 域理论：Pω 与 λ 模型
+  prove2me:Decidability_of_Boolean_Sigma-one_subtype_constraints:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - type-theory
+    subfield_note: 子类型约束的可判定性
+  prove2me:Decidability_of_Conversion_for_Type_Theory_in_Type_Theory_(Abel,_Öhman_&_Vezzosi,_POPL_2018):
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - type-theory
+    subfield_note: 类型论中类型论的转换可判定性
+  prove2me:Definability_up_to_isomorphism_without_an_ordinal-definable_copy:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - set-theory
+    - model-theory
+    subfield_note: 同构意义下的可定义性与序数可定义拷贝
+  prove2me:Definable_Functions_in_the_Simply_Typed_Lambda-Calculus_(Extended_Polynomials_Theorem):
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - lambda-calculus
+    subfield_note: 简单类型 λ 演算可定义函数（扩展多项式定理）
+  prove2me:Distributed_LTL_Synthesis_under_Arbitrary_Message_Adversaries:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - nonclassical-logic
+    subfield_note: LTL 综合（分布式计算）
+  prove2me:Encoding_orders_and_trees_in_real-valued_functions:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（model-theory）
+    subfields:
+    - model-theory
+    subfield_note: 实值函数中编码序与树（不确定是否属于逻辑）
+  prove2me:Erdos-Rado_negative_stepping-up_lemma_for_ordinal_order_types:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 序数序型的划分关系
+  prove2me:Erdos_Problem_1219_on_cardinal_partition_relations:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 基数划分关系
+  prove2me:Erdős_Problem_501:_Independent_Sets_for_Set_Mappings_of_Outer_Measure_$<_1$:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 集映射的独立集与 ZFC 独立性
+  prove2me:Erdős_Problem_592:_which_ω^β_are_partition_ordinals?:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 划分序数
+  prove2me:Exact_Counting_and_Sampling_of_Labeled_Graphs_of_Bounded_Treewidth_with_MSO_Properties:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: MSO 性质图的计数
+  prove2me:F_d_versus_F_{d+1}:_fixed-depth_separation_of_bounded-depth_Frege:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 证明复杂性：有界深度 Frege 分离
+  prove2me:Fine-Grained_Proof_Complexity_for_Elementary_Arithmetic_in_Extended_Frege:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 证明复杂性：扩展 Frege 中的初等算术
+  prove2me:Finite_algebraic_envelopes_and_the_Boone–Higman_conjecture:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: Boone–Higman 猜想（字问题）
+  prove2me:Finite_congruence_lattices:_characterization_and_undecidability:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - algebraic-logic
+    - computability
+    subfield_note: 有限同余格的刻画与不可判定性
+  prove2me:First-Order_Model_Checking_on_Monadically_Dependent_Graph_Classes:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 一阶模型检验
+  prove2me:Friedberg–Muchnik:_incomparable_computably_enumerable_sets:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: Friedberg–Muchnik 定理：不可比的可计算可枚举集
+  prove2me:Friedman_Stanley_cofinality_without_Borel_completeness:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - model-theory
+    - set-theory
+    subfield_note: Borel 完全性与 Friedman–Stanley
+  prove2me:Function_Algebras_on_Finite_Sets_I:_Pol-Inv_Galois_Connection_and_the_Baker-Pixley_Theorem:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - algebraic-logic
+    subfield_note: 克隆理论：Pol–Inv Galois 联络与 Baker–Pixley
+  prove2me:Generalized_Star_Height_at_Most_Three:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 正则语言的广义星高
+  prove2me:Global_asymptotic_stability_of_homogeneous_polynomial_vector_fields_is_undecidable:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 动力系统中的不可判定性
+  prove2me:Global_completeness_for_closed_one-sorted_definedness-free_matching_logic:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - general-logic
+    subfield_note: 匹配逻辑的完全性
+  ? prove2me:Hard_Instances_for_Strong_Semantic_Proof_Systems:_CNFs_for_Depth-Four_PC_and_Deep_Instances_for_$\mathsf{AC}^0[2]$-Frege
+  : relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 证明复杂性：强语义证明系统的困难实例
+  prove2me:Higher_Commutator_Theory_for_Congruence_Modular_Varieties:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, model-theory）
+    subfields:
+    - algebraic-logic
+    subfield_note: 泛代数：同余模簇的高阶交换子
+  prove2me:Higher_Type_Recursion,_Ramification_and_Polynomial_Time:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - computability
+    - type-theory
+    subfield_note: 高阶递归、分层与多项式时间
+  prove2me:Hollom_counterexample_disproving_the_Aharoni-Korman_conjecture:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 偏序组合（Aharoni–Korman 猜想），非逻辑
+  prove2me:Homomorphism_Indistinguishability_Beyond_Graphs:_Relational_Weisfeiler–Leman_and_Hypertree_Width:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    subfield_note: Weisfeiler–Leman 与计数逻辑
+  ? prove2me:Horn_Maximum_Satisfiability:_Reductions,_Algorithms_and_Applications:_SAT_reduces_to_Horn_MaxSAT_by_dual-rail_encoding
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: MaxSAT 算法，非逻辑
+  prove2me:Hyperfiniteness_of_Borel_actions_of_groups_locally_of_finite_Hirsch_length:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：Borel 作用的超有限性
+  prove2me:Jech_Set_Theory_I:_Silver's_Theorem_on_Singular_Cardinals:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: Silver 奇异基数定理
+  prove2me:K215_halts_iff_ZFC_is_inconsistent:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, turing-machines）
+    subfields:
+    - computability
+    - set-theory
+    subfield_note: 停机等价于 ZFC 不一致的图灵机
+  prove2me:K230:_a_230-state_Turing_machine_halts_iff_ZFC_is_inconsistent:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - set-theory
+    subfield_note: 停机等价于 ZFC 不一致的图灵机
+  prove2me:Model_Checking_for_Metric_Extensions_of_Monadic_Second-Order_Logic:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 度量 MSO 模型检验
+  prove2me:Monadically_Dependent_Graph_Classes_Have_Almost_Bounded_Merge-Width:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    subfield_note: 单子依赖图类（模型论结构图论）
+  ? prove2me:Monitoring_Metric_First-Order_Temporal_Properties:_The_Monitor_M_Φ_Outputs_Exactly_the_Violations_(¬Φ)^(D̄,τ̄,i)_of_a_Bo
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 运行时监控，非数理逻辑
+  prove2me:Multivariate_Amortised_Resource_Analysis_for_Term_Rewrite_Systems:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 重写系统资源分析（程序分析），非逻辑
+  prove2me:Navier–Stokes_Lost_in_Translation:_SCI_=_∞_for_faithful_autoformalisation:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 可解复杂性指标与自动形式化
+  prove2me:No_Borel_upper_bound_for_the_$F_\sigma$_equivalence_relations:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：Fσ 等价关系
+  prove2me:No_Borel_upper_bound_for_the_$\Delta^0_3$_equivalence_relations_modulo_null_sets:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：Δ⁰₃ 等价关系
+  prove2me:Nonhalting_and_ZF-independence_for_a_$209$-state_Turing_machine:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - set-theory
+    subfield_note: 小状态图灵机与 ZF 独立性
+  prove2me:Nonhalting_and_ZF-independence_for_a_207-state_Turing_machine:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - set-theory
+    subfield_note: 小状态图灵机与 ZF 独立性
+  prove2me:Obfuscation_via_Proofs_of_Equivalence_and_Polynomial-Time_Reductions_to_Falsifiable_Assumptions:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields: []
+    subfield_note: 密码学，非逻辑
+  prove2me:On_efficient_global_updates_in_first-order_logic:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 一阶逻辑动态复杂性
+  ? prove2me:On_the_(Im)possibility_of_Obfuscating_Programs_1:_A_Decidable_Promise_Problem_Closed_under_Functional_Equivalence_Is_Dec
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 密码学，非逻辑
+  ? prove2me:On_the_(Im)possibility_of_Obfuscating_Programs_2:_Without_the_Size_1^|M|_a_Simulator_with_Oracle_Access_to_⟨M⟩_Cannot_De
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 密码学，非逻辑
+  prove2me:Online_problems_as_Abramsky–Jagadeesan_games:_memoryless_2-taxi_is_not_competitive:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 在线算法，非逻辑
+  prove2me:Parallelism_and_Adaptivity_in_Student-Teacher_Witnessing:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 有界算术见证定理
+  prove2me:Polynomial_Interpolation_for_Sherali-Adams_Lower_Bounds:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields:
+    - complexity
+    subfield_note: Sherali–Adams 下界（证明复杂性相邻）
+  prove2me:Progress_on_AC0[2]-Frege_Lower_Bounds:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 证明复杂性：AC0[2]-Frege 下界
+  prove2me:QED-E050:_Does_Antihydra_halt?:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: Antihydra 图灵机停机问题
+  prove2me:QED-E095:_First-order_convergence_law_for_random_Latin_squares:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    subfield_note: 随机拉丁方的一阶收敛律
+  prove2me:QED-E124:_Separating_words_below_the_cube-root_barrier:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 自动机组合，非逻辑
+  prove2me:QED-E125:_A_subcubic_bound_for_reset_words:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 同步字长度，非逻辑
+  prove2me:QED-E126:_A_regular_language_of_generalized_star_height_two:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 正则语言星高
+  prove2me:QED-E127:_Two_colours,_sums_of_at_most_two:_does_every_solution_compute_the_halting_problem?:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 反推数学/可计算组合：解是否计算停机问题
+  prove2me:QED-E189:_Reachability_for_two-interval_piecewise_affine_maps:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 分段仿射映射可达性
+  prove2me:QED-E190:_Conjugacy_problem_for_one-relator_groups:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 一关系子群共轭问题
+  prove2me:QED-E191:_Do_two_triangular_2×2_matrices_generate_a_free_semigroup?_Decide_it:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 矩阵半群自由性判定
+  prove2me:QED-E226:_Prime_Nim_losing_positions_are_not_automatic:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    subfield_note: 自动结构
+  prove2me:QED-M068:_Computable_connective_constants:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 可计算分析：连接常数
+  prove2me:QED-M069:_Deciding_limit_cycles:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 极限环判定
+  prove2me:QED-M112:_Word_problem_for_one-relation_monoids:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 一关系幺半群字问题
+  prove2me:QED-M115:_Returning_to_the_identity_in_SL(3,Z):
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: SL(3,Z) 可达性判定
+  prove2me:QED-M130:_Positivity_of_order-6_linear_recurrences:_decidable?:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 线性递推正性判定
+  prove2me:Reconfiguring_Resolution_Refutations:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 归结反驳的重构
+  prove2me:Reductions_for_Erdos_Problem_919:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: Erdős 919（不确定是否以集合论为主）
+  prove2me:Refined_Program_Extraction_from_Classical_Proofs:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - proof-theory
+    subfield_note: 从经典证明中提取程序
+  ? prove2me:Relational_Queries_Computable_in_Polynomial_Time:_On_Ordered_Databases,_Relational_Calculus_with_One_Least_Fixpoint_Expr
+  : relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 描述复杂性：Immerman–Vardi 定理
+  prove2me:Relative_independence_of_the_separable_quotient_problem:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 可分商问题的相对独立性
+  prove2me:Resolution_Lower_Bounds_versus_the_Weak_Pigeonhole_Principle:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - proof-theory
+    - complexity
+    subfield_note: 证明复杂性：弱鸽笼原理
+  prove2me:Rigidity_of_the_Turing_degrees:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 图灵度刚性
+  prove2me:SNARGs_from_any_Witness_Encryption,_and_More:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（logic）
+    subfields: []
+    subfield_note: 密码学，非逻辑
+  prove2me:Simple_F∞_overgroups_of_groups_with_decidable_word_problem:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: 可判定字问题群的嵌入
+  prove2me:Single-fold_Diophantine_representations:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: Hilbert 第十问题：单重 Diophantine 表示
+  prove2me:Singular_Cardinals_Hypothesis:_Silver's_reduction_to_countable_cofinality:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 奇异基数假设：Silver 定理
+  prove2me:Soundness_and_completeness_for_Nelson’s_logic:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - nonclassical-logic
+    subfield_note: Nelson 构造逻辑的可靠性与完全性
+  prove2me:Synergies_between_Proof_Complexity_and_Cryptography:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - complexity
+    - proof-theory
+    subfield_note: 证明复杂性与密码学
+  prove2me:Tarski’s_finite_basis_problem_for_finite_semigroups:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - algebraic-logic
+    subfield_note: 有限半群的有限基问题（等式逻辑）
+  prove2me:Ten_Challenges_06:_Better-quasi-ordering_of_finite_graphs_under_minors:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 有限图在子式下的更好拟序
+  prove2me:Ten_Challenges_10:_Unfriendly_partition_conjecture:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 无穷图的非友好划分猜想
+  prove2me:The_Antihydra_Problem:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（turing-machines）
+    subfields:
+    - computability
+    subfield_note: Antihydra 图灵机停机问题
+  ? prove2me:The_Complexity_of_Markov_Decision_Processes_V:_A_Quantified_Boolean_Formula_Is_True_Iff_Its_Partially_Observed_Markov_De
+  : relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: MDP 复杂性，非逻辑
+  prove2me:The_Cook-Levin_Theorem:_NP-Completeness_of_Boolean_Satisfiability_in_Lean_4:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - complexity
+    subfield_note: Cook–Levin 定理
+  prove2me:The_Groupoid_Model_Refutes_Uniqueness_of_Identity_Proofs:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - type-theory
+    - hott
+    subfield_note: 群胚模型否定 UIP
+  prove2me:The_Kunen_inconsistency_without_Choice:_does_$\mathrm{ZF}$_refute_Reinhardt_cardinals?:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: ZF 下的 Kunen 不一致性与 Reinhardt 基数
+  prove2me:The_Metacomplexity_Structure_of_Search_Problems:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 元复杂性，非逻辑
+  prove2me:The_Partition_Principle_does_not_imply_Choice:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 划分原理不蕴含选择公理
+  prove2me:The_fifth_Busy_Beaver_value:_S(5)_=_47,176,870:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, turing-machines）
+    subfields:
+    - computability
+    subfield_note: BB(5) = 47,176,870
+  prove2me:The_universal_measure_of_nonstochastic_objects:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    subfield_note: Kolmogorov 复杂性
+  prove2me:There_is_no_universal_$F_\sigma$_equivalence_relation:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：无万有 Fσ 等价关系
+  prove2me:Tree_Equivalence_of_Higher-Order_Recursion_Schemes_Is_Undecidable:
+    relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - computability
+    - lambda-calculus
+    subfield_note: 高阶递归方案树等价不可判定
+  prove2me:Tree_exponents_characterize_strongly_inaccessible_cardinals:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 强不可达基数
+  ? prove2me:Twin-width_I:_Tractable_FO_Model_Checking_5:_First-Order_Interpretations_of_a_Class_of_Graphs_of_Bounded_Twin-width_Have
+  : relevance: boundary
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 一阶解释与孪生宽度
+  prove2me:Type-Based_Termination_Checking_in_Agda:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic, type-theory）
+    subfields:
+    - type-theory
+    subfield_note: Agda 中基于类型的终止性检查
+  prove2me:Ultrafilters_on_Sets:_Maximal_Proper_Filters:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 集合上的超滤
+  prove2me:Unique_Optimality_with_Polynomially_Bounded_Scores:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields: []
+    subfield_note: 非逻辑
+  prove2me:Weak_and_strong_normalization_in_pure_type_systems:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - type-theory
+    - lambda-calculus
+    subfield_note: 纯类型系统的弱/强正规化
+  prove2me:Witnessed_symmetric_choice_is_strictly_stronger_than_choiceless_polynomial_time_with_counting:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - model-theory
+    - complexity
+    subfield_note: 描述复杂性：见证对称选择
+  prove2me:the_failure_of_hypersmoothness_for_binary_quadrant_shifts_and_commuting_maps:
+    relevance: core
+    relevance_basis: 人工筛选 2026-11-29（标题与领域标签）；Prove2Me 领域标签（mathematical-logic）
+    subfields:
+    - set-theory
+    subfield_note: 描述集合论：超光滑性的失败

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.mlf-work/
+.DS_Store
+.claude/settings.local.json
+.claude/.cc-writes
+data/incoming/

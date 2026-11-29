@@ -1,0 +1,207 @@
+# 来源登记表。每条记录的 `source` 必须是这里的一个 slug。
+# kind: platform（登记/众包平台）| repo（单个仓库）| library（大型形式化库）
+#       | archive（论文/数据档案）| catalogue（目录站）
+# granularity: 一行对应什么
+# collector: mlf/collectors 下的模块名；manual 表示手工维护
+# cadence: 建议更新频率（daily / weekly / monthly / release / static）
+
+sources:
+  # ---------------------------------------------------------------- 2026 AI 时代的平台
+  - slug: palomar
+    name: Palomar
+    kind: platform
+    url: https://palomar-registry.org
+    granularity: 一条登记记录（最新版本）
+    collector: palomar
+    cadence: daily
+    method: "API `data.palomar-registry.org/api/v1/results`，msc=03、arxiv=math.LO、arxiv=cs.LO 取并集；按 MSC 规则分核心/边界"
+  - slug: hexagon
+    name: Hexagon
+    kind: platform
+    url: https://hexagonmath.org
+    granularity: 一篇论文
+    collector: hexagon  # 实验性：走 arXiv 兼容接口 /api/query
+    cadence: weekly
+    method: "高级搜索 subject=math.LO（含交叉列表），逐篇查看是否附带形式化代码"
+  - slug: aixiv
+    name: aiXiv
+    kind: archive
+    url: https://aixiv.online
+    granularity: 一篇论文
+    collector: aixiv
+    cadence: weekly
+    method: "API `aixiv.online/api/v1/papers?category=math.LO`（及 cs.LO），从文本字段提取代码链接"
+  - slug: arxiv
+    name: arXiv
+    kind: archive
+    url: https://arxiv.org
+    granularity: 一篇论文
+    collector: arxiv
+    cadence: weekly
+    method: "export.arxiv.org API：cat:math.LO 或 cat:cs.LO 且摘要/评论提到证明助手；从摘要、评论、HTML 全文与附属文件提取代码链接"
+  - slug: zenodo
+    name: Zenodo
+    kind: archive
+    url: https://zenodo.org
+    granularity: 一条记录
+    collector: manual
+    cadence: static
+    method: "检查 aiXiv/arXiv 中引用的 Zenodo 记录的文件列表"
+  - slug: openai-math
+    name: OpenAI math 仓库
+    kind: repo
+    url: https://github.com/openai/math
+    granularity: 一个结果家族（Lean 子目录）
+    collector: openai_math
+    cadence: weekly
+    method: "克隆仓库，读 overview 中 Mathematical logic 及逻辑相邻家族的 docs/<n>.md 与 formalization.yaml"
+  - slug: leanpool
+    name: Lean Pool
+    kind: repo
+    url: https://github.com/LeanPool/lean-pool
+    granularity: 一个项目卡片
+    collector: leanpool
+    cadence: weekly
+    method: "读 LeanPool/projects/*.yaml；MSC 03（非 03B35/03B70）为核心"
+  - slug: tauceti
+    name: Tau Ceti
+    kind: library
+    url: https://github.com/TauCetiProject/TauCeti
+    granularity: 一个模块目录
+    collector: lib_dirs
+    cadence: weekly
+    method: "TauCeti/ModelTheory、Computability、SetTheory、Logic 各子目录"
+  - slug: prove2me
+    name: Prove2Me
+    kind: platform
+    url: https://prove2.me
+    granularity: 一个任务（mission）
+    collector: manual   # 服务端 HTML、无公开列表 API，暂未写采集器
+    cadence: weekly
+    method: "领域页 /f/<领域>?status=all&page=N 的服务端 HTML；领域 mathematical-logic、model-theory、type-theory、logic、turing-machines"
+  - slug: postcutoff
+    name: postcutoff / ai-math-catalogue
+    kind: catalogue
+    url: https://github.com/icyklop/ai-math-catalogue
+    granularity: 一条目录项
+    collector: manual
+    cadence: monthly
+    method: "catalogue.json 关键词扫描"
+
+  # ---------------------------------------------------------------- Lean 生态
+  - slug: mathlib
+    name: Mathlib
+    kind: library
+    url: https://github.com/leanprover-community/mathlib4
+    granularity: 一个模块目录
+    collector: lib_dirs
+    cadence: monthly
+    method: "Mathlib/ModelTheory、Computability、SetTheory、Logic、Order/Ordinal 等目录；按目录统计文件数"
+  - slug: lean-ecosystem
+    name: Lean 生态其他库
+    kind: library
+    url: https://reservoir.lean-lang.org
+    granularity: 一个仓库或其中的主题目录
+    collector: manual
+    cadence: monthly
+    method: "FormalizedFormalLogic 组织、CSLib、formal-conjectures、Flypitch 等；Reservoir 关键词检索"
+
+  # ---------------------------------------------------------------- 同伦类型论 / 单值基础 / cubical
+  - slug: typetopology
+    name: TypeTopology
+    kind: library
+    url: https://github.com/martinescardo/TypeTopology
+    granularity: 一个模块目录（source/<Dir>）
+    collector: lib_dirs
+    cadence: monthly
+    method: "source/ 下各目录；按 index.lagda 的说明与目录名分子方向"
+  - slug: agda-unimath
+    name: agda-unimath
+    kind: library
+    url: https://github.com/UniMath/agda-unimath
+    granularity: 一个命名空间（src/<namespace>）
+    collector: lib_dirs
+    cadence: monthly
+    method: "src/ 下与逻辑、集合论、类型论、序数相关的命名空间"
+  - slug: agda-cubical
+    name: Cubical Agda 库（agda/cubical）
+    kind: library
+    url: https://github.com/agda/cubical
+    granularity: 一个模块目录
+    collector: lib_dirs
+    cadence: monthly
+    method: "Cubical/ 下与基础、HIT、类型论、逻辑、序数、集合论相关的目录"
+  - slug: 1lab
+    name: 1Lab
+    kind: library
+    url: https://github.com/the1lab/1lab
+    granularity: 一个模块目录
+    collector: lib_dirs
+    cadence: monthly
+    method: "src/ 下 1Lab、Data、Logic、Order、Homotopy、Cat 等目录中与逻辑和类型论相关者"
+  - slug: coq-hott
+    name: Coq-HoTT 库
+    kind: library
+    url: https://github.com/HoTT/Coq-HoTT
+    granularity: 一个模块目录
+    collector: lib_dirs
+    cadence: monthly
+    method: "theories/ 下各目录"
+  - slug: unimath
+    name: UniMath
+    kind: library
+    url: https://github.com/UniMath/UniMath
+    granularity: 一个包（UniMath/<Package>）
+    collector: lib_dirs
+    cadence: monthly
+    method: "UniMath/ 下各包，取与基础、逻辑、类型论语义相关者"
+  - slug: type-theory-libs
+    name: 其他类型论与同伦类型论库
+    kind: library
+    url: https://github.com/HoTT
+    granularity: 一个仓库或主题目录
+    collector: manual
+    cadence: monthly
+    method: "HoTT-Agda、Lean 的 HoTT 库、Rzk/sHoTT、Arend arend-lib、cubicaltt/redtt/cooltt、Narya、Agda 标准库等"
+
+  # ---------------------------------------------------------------- Rocq / Isabelle / 传统系统
+  - slug: rocq
+    name: Rocq/Coq 生态
+    kind: library
+    url: https://github.com/rocq-prover/opam
+    granularity: 一个仓库、opam 包或库中的主题目录
+    collector: rocq_opam
+    cadence: monthly
+    method: "opam 仓库中 category 含 Logic / Set theory / Computability 的包；coq-library-undecidability、hydra-battles、goedel 等仓库"
+  - slug: afp
+    name: Archive of Formal Proofs（Isabelle）
+    kind: library
+    url: https://www.isa-afp.org
+    granularity: 一个 AFP 条目
+    collector: afp
+    cadence: release
+    method: "AFP 主题 Logic（含全部子主题）下的条目；元数据取自 AFP metadata/entries/*.toml"
+  - slug: metamath
+    name: Metamath
+    kind: library
+    url: https://us.metamath.org
+    granularity: set.mm 等数据库中的一节（Part/Chapter/Section）或一个数据库
+    collector: metamath
+    cadence: monthly
+    method: "解析 set.mm、iset.mm 等数据库的章节标题，取逻辑与集合论部分"
+  - slug: mizar
+    name: Mizar 数学库（MML）
+    kind: library
+    url: https://mizar.uwb.edu.pl
+    granularity: 一篇 MML 文章
+    collector: manual
+    cadence: release
+    method: "Formalized Mathematics 中 MSC 03 的 MML 文章"
+  - slug: hol
+    name: HOL 系（HOL Light、HOL4 等）
+    kind: library
+    url: https://github.com/jrh13/hol-light
+    granularity: 一个目录或项目
+    collector: manual
+    cadence: static
+    method: "HOL Light、HOL4、Candle 等仓库中的逻辑与集合论开发"

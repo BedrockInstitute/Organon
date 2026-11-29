@@ -1,0 +1,89 @@
+# 记录（record）字段定义：data/records/*.jsonl 每行一条。
+# type: str | int | bool | date | url | list[str] | list[url] | dict | list[ref]
+# vocab: 取值必须出现在 schema/vocab.yaml 对应表中
+# required: 必填
+# 字段顺序就是写出 JSONL 和 CSV 的列顺序。
+
+- {key: id, zh: 记录ID, type: str, required: true,
+   doc: "全局唯一，格式 `<source>:<来源内编号>`，一经发布不再改动"}
+- {key: source, zh: 来源, type: str, required: true,
+   doc: "来源代号，见 data/sources.yaml"}
+- {key: source_record_id, zh: 来源内编号, type: str, required: true,
+   doc: "平台或库内的原始编号，如 `PALOMAR-2026-08-19-000002 v3`、AFP 条目名、opam 包名"}
+- {key: record_url, zh: 记录链接, type: url, required: true,
+   doc: "平台页面、条目页或库模块的浏览链接"}
+- {key: work_id, zh: 成果ID, type: str,
+   doc: "由 `python -m mlf works` 生成：不同来源中同一数学成果共用一个 ID"}
+
+- {key: relevance, zh: 相关度, type: str, vocab: relevance, required: true}
+- {key: relevance_basis, zh: 相关度依据, type: str,
+   doc: "如 `MSC 03E35`、`AFP 主题 Logic/Set theory`、`人工判断：内容是 ReLU 网络`"}
+- {key: subfields, zh: 子方向, type: "list[str]", vocab: subfields,
+   doc: "可多选；第一个视为主方向"}
+- {key: subfield_note, zh: 子方向说明, type: str,
+   doc: "更细的方向，如 `Hilbert 第十问题`、`描述集合论`"}
+
+- {key: title, zh: 标题, type: str, required: true}
+- {key: authors, zh: 作者, type: "list[str]"}
+- {key: summary, zh: 描述, type: str}
+- {key: year, zh: 年份, type: int,
+   doc: "首次发布或登记的年份"}
+- {key: arxiv_classes, zh: arXiv分类, type: "list[str]"}
+- {key: msc2020, zh: MSC2020, type: "list[str]"}
+- {key: tags, zh: 标签, type: "list[str]",
+   doc: "自由标签，小写短横线，如 `forcing`、`incompleteness`、`cubical`、`statement-only`"}
+
+- {key: assistants, zh: 证明助手, type: "list[str]", vocab: assistants, required: true}
+- {key: assistant_evidence, zh: 证明助手依据, type: str, vocab: assistant_evidence}
+- {key: artifact_kind, zh: 代码形式, type: str, vocab: artifact_kind, required: true}
+- {key: artifact_note, zh: 代码形式说明, type: str}
+- {key: code_host, zh: 代码主机, type: str,
+   doc: "github.com、gitlab.com、isa-afp.org、zenodo.org 等"}
+- {key: repo, zh: 仓库, type: url,
+   doc: "仓库根 URL，不带 .git"}
+- {key: ref, zh: 分支或标签, type: str,
+   doc: "未固定提交时记录所看的分支或版本，如 `master`、`AFP 2025`、`MML 5.94.1493`"}
+- {key: commit, zh: 提交, type: str,
+   doc: "40 位提交哈希"}
+- {key: commit_date, zh: 提交日期, type: str}
+- {key: subdir, zh: 项目子目录, type: str,
+   doc: "空串表示仓库根目录"}
+- {key: code_url, zh: 代码直达链接, type: url,
+   doc: "固定提交（或分支）下的目录或文件链接"}
+- {key: mirrors, zh: 存档或镜像, type: "list[url]"}
+
+- {key: main_declarations, zh: 主定理声明, type: "list[str]"}
+- {key: permitted_axioms, zh: 允许公理, type: "list[str]"}
+- {key: sorry_count, zh: sorry数, type: int,
+   doc: "未完成证明数；空表示未知"}
+- {key: sorry_note, zh: sorry说明, type: str,
+   doc: "数字来源：自报、本地检索、平台准入规则等"}
+- {key: lean_toolchain, zh: Lean工具链, type: str}
+- {key: mathlib_rev, zh: Mathlib版本, type: str}
+- {key: build_env, zh: 构建环境, type: str,
+   doc: "指向 data/build_envs.jsonl 的键（`<repo>@<commit>`），那里列出全部依赖"}
+- {key: file_counts, zh: 形式化文件数, type: dict,
+   doc: "按证明助手代号计数，如 {\"lean4\": 975}"}
+- {key: size_note, zh: 规模说明, type: str,
+   doc: "文件数以外的规模信息，如 `已提交定理数 14`、`约 1200 条定理`"}
+
+- {key: references, zh: 原始来源文献, type: "list[ref]",
+   doc: "对象列表：{kind, role, title, authors, venue, url}；迁移来的旧数据保留 raw"}
+- {key: original_result, zh: 原创结果, type: bool,
+   doc: "true = 结果首次由本形式化或配套论文给出"}
+- {key: original_note, zh: 原创说明, type: str}
+- {key: ai_involvement, zh: AI参与类别, type: str, vocab: ai_involvement}
+- {key: ai_note, zh: AI参与说明, type: str}
+- {key: review_status, zh: 审查状态, type: str}
+- {key: scope, zh: 形式化范围, type: str}
+- {key: fidelity_notes, zh: 忠实性偏差说明, type: str}
+
+- {key: related_papers, zh: 关联论文, type: "list[url]"}
+- {key: related_records, zh: 相关的其他记录, type: "list[str]",
+   doc: "其他记录的 id（优先）或 URL；可带 `说明: ` 前缀"}
+- {key: platform_status, zh: 平台状态, type: str}
+- {key: license, zh: 许可证, type: str}
+- {key: notes, zh: 备注, type: str}
+- {key: snapshot_date, zh: 数据快照日期, type: date, required: true}
+- {key: manual_fields, zh: 人工锁定字段, type: "list[str]",
+   doc: "自动采集重跑时不覆盖的字段名，如 [relevance, subfields]"}

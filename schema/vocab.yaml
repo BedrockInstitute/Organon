@@ -1,0 +1,82 @@
+# 受控词表。记录里只写 code，构建 CSV 时换成中文标签。
+# 新增取值时在这里加一项，然后运行 `python -m mlf validate`。
+
+relevance:
+  core: 核心            # 内容属于数理逻辑：MSC 03 实质分类，或 λ 演算、可计算性、类型论基础
+  boundary: 边界        # 逻辑相邻：集合论拓扑、等式逻辑、重写、证明检验、程序语义等
+  unscreened: 未筛选    # 平台给的逻辑标签，尚未人工判断
+  excluded: 已排除      # 人工判断不属于逻辑，保留记录以免重复采集
+
+subfields:
+  general-logic: 一般逻辑（命题/一阶/高阶逻辑）       # MSC 03B
+  nonclassical-logic: 非经典逻辑（模态/直觉主义/多值/时序等）  # MSC 03B
+  model-theory: 模型论                                # MSC 03C
+  computability: 可计算性/递归论                      # MSC 03D
+  set-theory: 集合论                                  # MSC 03E
+  proof-theory: 证明论                                # MSC 03F
+  constructive-math: 构造数学/反推数学                # MSC 03F
+  algebraic-logic: 代数逻辑                           # MSC 03G
+  nonstandard-analysis: 非标准模型                    # MSC 03H
+  type-theory: 类型论                                 # MSC 03B38
+  lambda-calculus: λ演算/组合子逻辑                   # MSC 03B40
+  hott: 同伦类型论/单值基础                           # MSC 03B38, 55U40
+  categorical-logic: 范畴逻辑/拓扑斯                  # MSC 03G30, 18
+  semantics: 程序语义/域理论
+  rewriting: 重写系统
+  complexity: 计算复杂性/证明复杂性
+  philosophical-logic: 哲学逻辑
+  foundations: 数学基础/形式系统元理论
+  other: 其他
+
+assistants:
+  lean4: Lean 4
+  lean3: Lean 3
+  rocq: Rocq/Coq
+  agda: Agda
+  isabelle-hol: Isabelle/HOL
+  isabelle-zf: Isabelle/ZF
+  isabelle: Isabelle（逻辑未区分）
+  metamath: Metamath
+  mizar: Mizar
+  hol-light: HOL Light
+  hol4: HOL4
+  arend: Arend
+  rzk: Rzk
+  cubicaltt: cubicaltt
+  redtt: redtt
+  cooltt: cooltt
+  narya: Narya
+  nuprl: Nuprl
+  naproche: Naproche
+  acl2: ACL2
+  nqthm: Nqthm（Boyer–Moore）
+  pvs: PVS
+  idris: Idris
+  minlog: Minlog
+  sat-certificate: SAT 求解 + 证书（LRAT/DRAT）
+  other: 其他
+  none: 无（仅论文/仅文档）
+
+assistant_evidence:
+  files: 代码中有该证明助手的源文件
+  library: 库本身即该证明助手的官方/社区库
+  claimed: 论文或页面声称，未核实代码
+  unverified: 未核实
+
+artifact_kind:
+  repo: GitHub/GitLab 独立仓库
+  repo-subdir: 大型多成果仓库中的子目录
+  library-module: 大型库中的模块目录
+  library-entry: 库或档案的条目（AFP 条目、Mizar 文章、opam 包等）
+  arxiv-ancillary: arXiv 附属文件
+  zenodo: Zenodo 数据/代码包
+  platform-hosted: 平台托管（无独立仓库）
+  paper-only: 只有论文或文档，未见代码
+  not-found: 未找到公开代码链接
+
+ai_involvement:
+  human: 人工完成（未声明使用 AI）
+  ai-assisted: AI 辅助（人类主导）
+  ai-generated: AI 生成为主
+  mixed: 人机混合（无法区分主次）
+  unknown: 未知

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Organon: a reference list of formalizations in mathematical logic"
+message: "If you use this list, please cite it as below."
+type: dataset
+authors:
+  - name: "BedrockInstitute contributors"
+repository-code: "https://github.com/BedrockInstitute/Organon"
+license: CC-BY-4.0
+keywords:
+  - mathematical logic
+  - formalization
+  - proof assistants
+  - Lean
+  - Rocq
+  - Agda
+  - Isabelle
+  - homotopy type theory
+date-released: 2026-11-29
+version: "2.0.0"

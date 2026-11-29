@@ -1,0 +1,13 @@
+description: 需要人工核实的字段标记（采集代理自述凭记忆填写的信息）
+date: '2026-11-29'
+set:
+  rocq:CoqHott/logrel-coq:
+    notes: ref 为页面所示分支 coq-8.20，未确认默认分支；论文作者按记忆列出，README 未列。；⚠ 作者/文献作者部分由采集代理凭记忆补充，未在页面上核实
+  rocq:DmxLarchey/Coq-Kruskal:
+    notes: 摘要来自 README 的子项目列表；仓库本体只含说明。；⚠ 作者/文献作者部分由采集代理凭记忆补充，未在页面上核实
+  rocq:coq-community/comp-dec-modal:
+    notes: ⚠ 作者/文献作者部分由采集代理凭记忆补充，未在页面上核实
+  rocq:coq-community/gaia:
+    notes: 论文作者按 README 的项目作者记，未逐篇核实。；⚠ 作者/文献作者部分由采集代理凭记忆补充，未在页面上核实
+  rocq:rocq-community/autosubst:
+    notes: 示例内容 (如 SN) README 未写明，未核实。；⚠ 作者/文献作者部分由采集代理凭记忆补充，未在页面上核实

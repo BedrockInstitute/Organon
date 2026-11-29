@@ -1,0 +1,196 @@
+"""Offline tests: schema validation, merge semantics and collector parsers."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from mlf.core import merge_collected, normalize, validate_record  # noqa: E402
+from mlf.collectors import _apply_update  # noqa: E402
+
+GOOD = {
+    "id": "arxiv:2601.00001", "source": "arxiv", "source_record_id": "2601.00001",
+    "record_url": "https://arxiv.org/abs/2601.00001", "relevance": "core",
+    "subfields": ["set-theory"], "title": "A test", "assistants": ["lean4"],
+    "artifact_kind": "repo", "repo": "https://github.com/x/y", "commit": "a" * 40,
+    "file_counts": {"lean4": 3}, "snapshot_date": "2026-11-29",
+}
+
+
+class ValidateTest(unittest.TestCase):
+    def test_good(self):
+        self.assertEqual(validate_record(dict(GOOD)), [])
+
+    def test_bad_vocab_and_types(self):
+        bad = dict(GOOD, relevance="maybe", subfields=["astrology"], commit="abc", year="2026",
+                   file_counts={"lean": 1}, extra=1)
+        errs = " ".join(validate_record(bad))
+        for needle in ("relevance", "astrology", "commit", "year", "file_counts", "unknown field"):
+            self.assertIn(needle, errs)
+
+    def test_missing_required(self):
+        r = dict(GOOD)
+        del r["title"]
+        self.assertTrue(any("title" in e for e in validate_record(r)))
+
+    def test_id_prefix(self):
+        self.assertTrue(validate_record(dict(GOOD, id="afp:Foo")))
+
+    def test_normalize_drops_empty_and_orders(self):
+        n = normalize({"title": "t", "id": "x:y", "notes": "", "tags": []})
+        self.assertEqual(list(n), ["id", "title"])
+
+
+class MergeTest(unittest.TestCase):
+    def test_manual_fields_survive_replace(self):
+        old = [dict(GOOD, relevance="boundary", manual_fields=["relevance"], work_id="W-1")]
+        new = [dict(GOOD, title="new title")]
+        out = merge_collected(old, new)
+        self.assertEqual(out[0]["relevance"], "boundary")
+        self.assertEqual(out[0]["title"], "new title")
+        self.assertEqual(out[0]["work_id"], "W-1")
+
+    def test_vanished_records_flagged(self):
+        out = merge_collected([dict(GOOD)], [])
+        self.assertIn("上游本次采集未返回此条", out[0]["notes"])
+
+    def test_update_mode_respects_refresh_fields(self):
+        old = [dict(GOOD, summary="curated")]
+        part = [{"id": GOOD["id"], "summary": "auto", "commit": "b" * 40}]
+        out, added = _apply_update(old, part, refresh={"commit"})
+        self.assertEqual(out[0]["summary"], "curated")
+        self.assertEqual(out[0]["commit"], "b" * 40)
+        self.assertEqual(added, [])
+
+
+ATOM = b"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+<entry>
+<id>http://arxiv.org/abs/2611.01234v2</id>
+<published>2026-11-20T10:00:00Z</published>
+<title>Forcing in Lean: the independence of CH</title>
+<summary>We formalize in Lean 4 the independence of the continuum hypothesis.
+Code: https://github.com/example/forcing-lean.</summary>
+<author><name>A. Author</name></author>
+<arxiv:comment>12 pages; MSC 03E35, 03E40</arxiv:comment>
+<category term="math.LO"/><category term="cs.LO"/>
+</entry></feed>"""
+
+
+class ArxivParserTest(unittest.TestCase):
+    def test_parse(self):
+        import xml.etree.ElementTree as ET
+        from mlf.collectors import arxiv
+        e = ET.fromstring(ATOM).find("a:entry", arxiv.NS)
+        rec = arxiv.to_record(arxiv.parse_entry(e), "2026-11-29")
+        self.assertEqual(rec["id"], "arxiv:2611.01234")
+        self.assertEqual(rec["repo"], "https://github.com/example/forcing-lean")
+        self.assertIn("lean4", rec["assistants"])
+        self.assertEqual(rec["msc2020"], ["03E35", "03E40"])
+        self.assertEqual(rec["subfields"], ["set-theory"])
+        self.assertEqual(validate_record(normalize(rec)), [])
+
+
+OPAM = '''opam-version: "2.0"
+synopsis: "Zermelo-Fraenkel set theory in Coq"
+description: """
+A formalization of ZFC."""
+authors: ["Jane Doe" "John Roe"]
+homepage: "https://github.com/coq-community/zfc"
+dev-repo: "git+https://github.com/coq-community/zfc.git"
+license: "LGPL-2.1-or-later"
+tags: [
+  "category:Mathematics/Logic/Set theory"
+  "keyword:ZFC"
+]
+'''
+
+
+class OpamParserTest(unittest.TestCase):
+    def test_fields(self):
+        from mlf.collectors import rocq_opam as r
+        self.assertEqual(r._str("synopsis", OPAM), "Zermelo-Fraenkel set theory in Coq")
+        self.assertEqual(r._list("authors", OPAM), ["Jane Doe", "John Roe"])
+        self.assertEqual(r._list("tags", OPAM)[0], "category:Mathematics/Logic/Set theory")
+        self.assertIn("ZFC", r._str("description", OPAM))
+        self.assertGreater(r._vkey("8.20.1"), r._vkey("8.9.0"))
+
+
+class WorksTest(unittest.TestCase):
+    def test_numbers_block_title_merge(self):
+        from mlf.works import jaccard, numbers, tokens
+        a = "Nonhalting and ZF-independence for a 207-state Turing machine"
+        b = "Nonhalting and ZF-independence for a 209-state Turing machine"
+        self.assertGreaterEqual(jaccard(tokens(a), tokens(b)), 0.75)
+        self.assertNotEqual(numbers(a), numbers(b))
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+MM = """$(
+###############################################################################
+                PROPOSITIONAL CALCULUS
+###############################################################################
+$)
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+                Recursively define primitive wffs
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+  ax-mp $a |- ps $.
+  mp2 $p |- ch $= ? $.
+$(
+###############################################################################
+                ZF SET THEORY
+###############################################################################
+$)
+  ax-ext $a |- x $.
+  th1 $p |- y $= ? $.
+  th2 $p |- z $= ? $.
+"""
+
+
+class MetamathOutlineTest(unittest.TestCase):
+    def test_outline(self):
+        from mlf.collectors.metamath import outline
+        hs = {h["title"]: h for h in outline(MM)}
+        self.assertEqual(hs["PROPOSITIONAL CALCULUS"]["p"], 1)
+        self.assertEqual(hs["PROPOSITIONAL CALCULUS"]["a"], 1)
+        self.assertEqual(hs["Recursively define primitive wffs"]["level"], 2)
+        self.assertEqual(hs["ZF SET THEORY"]["p"], 2)
+
+
+class SourcesConsistencyTest(unittest.TestCase):
+    def test_collectors_exist(self):
+        import importlib
+        from mlf.collectors import COLLECTORS
+        from mlf.core import sources
+        srcs = sources()
+        for s in srcs.values():
+            c = s["collector"]
+            if c != "manual":
+                self.assertIn(c, COLLECTORS, s["slug"])
+        for c in COLLECTORS:
+            m = importlib.import_module(f"mlf.collectors.{c}")
+            for slug in m.SOURCES:
+                self.assertIn(slug, srcs, f"{c}: {slug}")
+
+
+class PalomarParserTest(unittest.TestCase):
+    def test_entry(self):
+        from mlf.collectors.palomar import to_record
+        e = {"id": "PALOMAR-2026-11-29-000068", "version": 2, "title": "T", "authors": [{"name": "A"}],
+             "abstract": "x", "classification": {"arxiv": ["math.LO"], "msc2020": ["03E35", "03B35"]},
+             "formalization": {"theorem_names": ["Foo.bar"]},
+             "source": {"repository": "o/r", "commit": "c" * 40, "project_path": "formal"},
+             "preservation": {"repositories": [{"fork_repository": "PalomarArchive/o--r--1"}]},
+             "path": "entries/PALOMAR-2026-11-29-000068-v2.json",
+             "published_at": "2026-11-29T11:34:12Z", "status": "registered", "trust": {"level": "high"}}
+        r = normalize(to_record(e, "2026-11-30"))
+        self.assertEqual(r["relevance"], "core")
+        self.assertEqual(r["subfields"], ["set-theory"])
+        self.assertEqual(r["code_url"], "https://github.com/o/r/tree/" + "c" * 40 + "/formal")
+        self.assertEqual(len(r["mirrors"]), 2)
+        self.assertEqual(validate_record(r), [])

@@ -1,0 +1,5 @@
+description: 成果合并/拆分的人工修正
+date: "2026-11-29"
+split_works:
+  # 与 leanpool:pdl-craig-interpolation 同仓库（m4lvin/lean4-pdl），但这是另一个结果：无 test 的 PDL 没有 Craig 插值
+  - arxiv:2611.16759
