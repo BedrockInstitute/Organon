@@ -15,7 +15,7 @@ sources:
     granularity: 一条登记记录（最新版本）
     collector: palomar
     cadence: daily
-    method: "API `data.palomar-registry.org/api/v1/results`，msc=03、arxiv=math.LO、arxiv=cs.LO 取并集；按 MSC 规则分核心/边界"
+    method: "API `data.palomar-registry.org/api/v1/results`，msc=03、arxiv=math.LO、arxiv=cs.LO 取并集；按 MSC 规则分核心/边缘"
   - slug: hexagon
     name: Hexagon
     kind: platform
@@ -89,6 +89,16 @@ sources:
     collector: manual
     cadence: monthly
     method: "catalogue.json 关键词扫描"
+
+  - slug: github-search
+    name: GitHub 搜索
+    name_en: GitHub search
+    kind: catalogue
+    url: https://github.com/search
+    granularity: 一个仓库
+    collector: github_search
+    cadence: weekly
+    method: "GitHub 搜索 API：逻辑相关 topic（set-theory、model-theory、homotopy-type-theory 等）× 证明助手语言（Lean、Agda、Rocq/Coq、Isabelle）及关键词；排除 fork 与清单中已有仓库，人工筛选"
 
   # ---------------------------------------------------------------- Lean 生态
   - slug: mathlib

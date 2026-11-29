@@ -59,9 +59,9 @@
 
 ### Prove2Me
 
-- [x] 128 个任务人工筛选：核心 61，边界 48，排除 19（依据标题与领域标签，未逐个打开任务页）。
+- [x] 128 个任务人工筛选：核心 61，边缘 48，排除 19（依据标题与领域标签，未逐个打开任务页）。
 - [~] 任务链接抽查：打开 70 个，65 个可读、5 个显示“This mission doesn't exist”（多为标题含 LaTeX 或特殊字符，按标题拼链接的规则可能不对，已在 `notes` 标出）。
-- [~] 描述：64 个任务已补（核心 56/61，边界 8/48），见 `data/overrides/summaries-2026-11-29.yaml`。不少任务页显示 PROVED 但 Lean 正文仍有 `sorry`，描述中已注明。其余约 45 个仍无描述。
+- [~] 描述：64 个任务已补（核心 56/61，边缘 8/48），见 `data/overrides/summaries-2026-11-29.yaml`。不少任务页显示 PROVED 但 Lean 正文仍有 `sorry`，描述中已注明。其余约 45 个仍无描述。
 - [ ] 发起人名字、原始论文、任务类型、Formalpedia 逐条定理仍未采集。
 
 ## 新来源的已知不足
@@ -75,6 +75,7 @@
 | agda-cubical / 1Lab / Coq-HoTT / UniMath | 多数行只看了目录列表，没有打开源文件，描述依据目录和文件名（`notes` 中有说明）。 |
 | TypeTopology / agda-unimath | 约 15 个 TypeTopology 目录只有一句话描述；agda-unimath `foundation` 只看了文档索引的前 306 项。 |
 | 其他类型论库 | 没找到：HoTT book 的 Coq 引导代码、Agda 中的 Aczel 集合模型、类型论中的 Con(ZF)、System F 参数性、mini-TT、Lean 4 的 MLTT 元理论。`agda/cubical`、`the1lab/1lab` 在本来源和各自来源中各有一行。 |
+| GitHub 搜索 | 120 个仓库来自一轮人工筛选（核心 97、边缘 23）；未认证搜索被限速，Arend、`intuitionistic-logic`、`logical-relations`、`normalization` 等 topic 以及 Rocq/Isabelle/Metamath 的搜索覆盖不足，`github_search` 采集器在 Actions 里带 token 会全量补上。约 26 个类型论仓库只看了仓库描述、没读 README（`notes` 中标 readme=False）。`sorry` 状态大多未核实。GitHub 常把证明仓库的主语言识别错（如 Agda 显示为 Python），采集器已改为同时看 topic。 |
 | Metamath | 目录页不显示定理数，`size_note` 基本为空（`metamath` 采集器会按章节统计 `$p`/`$a` 数）；mathbox 只读到约 21.53 节，Jim Kingdon 及之后的 mathbox 未覆盖；未专门查 Löb 定理。iset.mm、nf.mm、hol.mm、ql.mm 的仓库路径未核实。 |
 | Mizar | 没有 MSC；`https://github.com/MizarProject/mml` 与“MML current”未核实；约 20 条描述只是对标题的解释；2002 年后的文章没有期刊信息；未见到标题的文章（如 CLASSES、GTARSKI、BVFUNC_4 之后）未收。 |
 | HOL 系 | HOL Light `fol.ml` 只读到约 1000 行，紧致性和 Craig 插值可能在后面；`godel.ml` 只有第一不完全性；HOL4 与 Naproche 的描述依据目录名和 README；Candle 仓库页面没打开；ACL2 books、Nuprl、PVS、HOL4 的 ZFC 内容未收。Shankar 的 Nqthm 证明没有找到代码链接。 |

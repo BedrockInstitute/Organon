@@ -64,7 +64,7 @@
 | 代号 | 含义 |
 | --- | --- |
 | `core` | 核心 |
-| `boundary` | 边界 |
+| `boundary` | 边缘 |
 | `unscreened` | 未筛选 |
 | `excluded` | 已排除 |
 

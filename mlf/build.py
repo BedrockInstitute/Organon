@@ -71,7 +71,7 @@ def write_stats(recs) -> str:
     rel = Counter(r["relevance"] for r in recs)
     lines += ["", "相关度：" + "，".join(f"{voc['relevance'][k]} {rel[k]}" for k in voc["relevance"] if rel[k]), ""]
 
-    lines += ["## 按来源", "", "| 来源 | 类型 | 记录数 | 核心 | 边界 | 未筛 | 排除 | 主要证明助手 |", "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+    lines += ["## 按来源", "", "| 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |", "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
     by_src = defaultdict(list)
     for r in recs:
         by_src[r["source"]].append(r)

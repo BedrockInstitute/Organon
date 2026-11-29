@@ -9,7 +9,7 @@
 - 覆盖到什么程度，主定理叫什么，用了哪些公理，与原命题有什么偏差；
 - 依赖什么库，哪些部分可以直接复用。
 
-覆盖的方向包括模型论、集合论、可计算性/递归论、证明论、一般逻辑与非经典逻辑、代数逻辑、λ 演算、类型论、同伦类型论/单值基础、构造数学等（与 MSC2020 的 03 大类对应，并扩展到类型论和单值基础）。逻辑相邻的工作，例如重写、程序语义、证明复杂性，收为“边界”。
+覆盖的方向包括模型论、集合论、可计算性/递归论、证明论、一般逻辑与非经典逻辑、代数逻辑、λ 演算、类型论、同伦类型论/单值基础、构造数学等（与 MSC2020 的 03 大类对应，并扩展到类型论和单值基础）。逻辑相邻的工作，例如重写、程序语义、证明复杂性，收为“边缘”。
 
 来源分两类。一类是 2026 年快速增长的 AI 参与形式化平台：Palomar、Hexagon、aiXiv、Prove2Me、Lean Pool、Tau Ceti、OpenAI math 仓库。另一类是传统的大型形式化库与档案：Mathlib、Isabelle AFP、Rocq/Coq 生态、Agda 生态（TypeTopology、agda-unimath、Cubical Agda、1Lab）、Coq-HoTT、UniMath、Metamath、Mizar、HOL 系。
 
@@ -47,11 +47,11 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-11-29。记录总数 **1144**；合并后成果数 **1113**（跨来源重复 28 组）。
+数据快照：2026-11-30。记录总数 **1266**；合并后成果数 **1233**（跨来源重复 30 组）。
 
-相关度：核心 779，边界 342，已排除 23
+相关度：核心 878，边缘 365，已排除 23
 
-| 来源 | 类型 | 记录数 | 核心 | 边界 | 未筛 | 排除 | 主要证明助手 |
+| 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | [Palomar](https://palomar-registry.org) | platform | 99 | 88 | 11 | 0 | 0 | Lean 4、Metamath |
 | [Hexagon](https://hexagonmath.org) | platform | 9 | 5 | 4 | 0 | 0 | Lean 4、Rocq/Coq |
@@ -63,8 +63,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 39 | 39 | 0 | 0 | 0 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
+| [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
-| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 39 | 26 | 13 | 0 | 0 | Lean 4、Lean 3 |
+| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
 | [Cubical Agda 库（agda/cubical）](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |
@@ -130,6 +131,7 @@ python -m mlf build                 # 生成 dist/、docs/columns.md 与 README 
 | `afp` | Isabelle AFP | 从 AFP 元数据读取 Logic 主题下的全部条目 |
 | `rocq_opam` | Rocq opam 仓库 | category 标签与逻辑相关的包 |
 | `metamath` | Metamath set.mm | 刷新各章节的定理数 |
+| `github_search` | GitHub 搜索 | 逻辑相关 topic（set-theory、model-theory、homotopy-type-theory 等）下、Lean / Agda / Rocq / Isabelle 语言、清单中还没有的仓库 |
 
 **手工采集。** 没有采集器的来源（Mizar、HOL 系、Zenodo、Hexagon、Prove2Me 等）按 [`docs/manual-collection.md`](docs/manual-collection.md) 的规范补充。
 

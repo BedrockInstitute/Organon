@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2.1.0 — 2026-11-30
+
+- README 默认英文（`README.md`），中文版移到 `README.zh-CN.md`；构建同时更新两份统计。
+- 新增 lanxinge/YesMetaZFC、lanxinge/MylargeCardinals。
+- 新来源 `github-search`：GitHub 搜索采集器（逻辑 topic × 证明助手语言，周更），并人工筛选补入一批仓库。
+
 ## 2.0.0 — 2026-11-29
 
 数据格式与仓库结构重做，覆盖面从“2026 年 AI 参与的 Lean 工作”扩展到主要证明助手的传统库。

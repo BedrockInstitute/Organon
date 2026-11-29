@@ -31,6 +31,7 @@ jobs:
         env:
           MLF_WORKDIR: ${{ runner.temp }}/mlf-work
           MLF_ARXIV_DAYS: ${{ github.event.inputs.arxiv_days || '14' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -o pipefail
           python -m mlf collect ${{ github.event.inputs.collectors || '--all' }} 2>&1 | tee collect.log || echo "some collectors failed" >> collect.log

@@ -52,9 +52,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-11-29. **1144** records, merged into **1113** works (28 cross-source duplicate groups).
+Snapshot: 2026-11-30. **1266** records, merged into **1233** works (30 cross-source duplicate groups).
 
-Relevance: core 779, boundary 342, excluded 23
+Relevance: core 878, boundary 365, excluded 23
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -68,8 +68,9 @@ Relevance: core 779, boundary 342, excluded 23
 | [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 39 | 39 | 0 | 0 | 0 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
+| [GitHub search](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda, Lean 4 |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
-| [Other Lean libraries](https://reservoir.lean-lang.org) | library | 39 | 26 | 13 | 0 | 0 | Lean 4, Lean 3 |
+| [Other Lean libraries](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4, Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
 | [Cubical Agda library (agda/cubical)](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |
@@ -136,6 +137,7 @@ python -m mlf build                 # regenerate dist/, docs/columns.md and the 
 | `afp` | Isabelle AFP | every entry under the Logic topics, from AFP metadata |
 | `rocq_opam` | Rocq opam repository | packages whose category tags concern logic |
 | `metamath` | Metamath set.mm | refreshes per-section theorem counts |
+| `github_search` | GitHub search | repositories with logic topics (set-theory, model-theory, homotopy-type-theory, …) in Lean / Agda / Rocq / Isabelle that are not yet in the list |
 
 **Manual collection.** Sources without a collector (Mizar, the HOL family, Zenodo, Prove2Me, …) are curated by hand following [`docs/manual-collection.md`](docs/manual-collection.md).
 

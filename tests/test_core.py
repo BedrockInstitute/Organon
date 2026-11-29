@@ -194,3 +194,17 @@ class PalomarParserTest(unittest.TestCase):
         self.assertEqual(r["code_url"], "https://github.com/o/r/tree/" + "c" * 40 + "/formal")
         self.assertEqual(len(r["mirrors"]), 2)
         self.assertEqual(validate_record(r), [])
+
+
+class GithubSearchTest(unittest.TestCase):
+    def test_record(self):
+        from mlf.collectors.github_search import to_record
+        it = {"full_name": "o/forcing", "html_url": "https://github.com/o/forcing", "description": "Forcing in Lean",
+              "owner": {"login": "o"}, "created_at": "2026-01-02T00:00:00Z", "topics": ["forcing", "lean4"],
+              "language": "Lean", "default_branch": "main", "license": {"spdx_id": "MIT"},
+              "stargazers_count": 3, "pushed_at": "2026-11-01T00:00:00Z", "archived": False}
+        r = normalize(to_record(it, ["forcing"], "2026-11-30"))
+        self.assertEqual(r["id"], "github-search:o/forcing")
+        self.assertEqual(r["subfields"], ["set-theory"])
+        self.assertEqual(r["assistants"], ["lean4"])
+        self.assertEqual(validate_record(r), [])
