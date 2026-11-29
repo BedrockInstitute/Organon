@@ -22,7 +22,7 @@ jobs:
         run: |
           python -m mlf works
           python -m mlf build
-          git diff --stat --exit-code -- data dist docs README.md || {
+          git diff --stat --exit-code -- data dist docs README.md README.zh-CN.md || {
             echo "::error::Generated files are stale. Run 'python -m mlf works && python -m mlf build' and commit the result."
             exit 1
           }

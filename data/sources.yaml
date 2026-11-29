@@ -1,4 +1,5 @@
 # 来源登记表。每条记录的 `source` 必须是这里的一个 slug。
+# name_en: 英文名（name 为中文时填写，用于英文 README）
 # kind: platform（登记/众包平台）| repo（单个仓库）| library（大型形式化库）
 #       | archive（论文/数据档案）| catalogue（目录站）
 # granularity: 一行对应什么
@@ -49,6 +50,7 @@ sources:
     method: "检查 aiXiv/arXiv 中引用的 Zenodo 记录的文件列表"
   - slug: openai-math
     name: OpenAI math 仓库
+    name_en: OpenAI math repository
     kind: repo
     url: https://github.com/openai/math
     granularity: 一个结果家族（Lean 子目录）
@@ -99,6 +101,7 @@ sources:
     method: "Mathlib/ModelTheory、Computability、SetTheory、Logic、Order/Ordinal 等目录；按目录统计文件数"
   - slug: lean-ecosystem
     name: Lean 生态其他库
+    name_en: Other Lean libraries
     kind: library
     url: https://reservoir.lean-lang.org
     granularity: 一个仓库或其中的主题目录
@@ -125,6 +128,7 @@ sources:
     method: "src/ 下与逻辑、集合论、类型论、序数相关的命名空间"
   - slug: agda-cubical
     name: Cubical Agda 库（agda/cubical）
+    name_en: Cubical Agda library (agda/cubical)
     kind: library
     url: https://github.com/agda/cubical
     granularity: 一个模块目录
@@ -141,6 +145,7 @@ sources:
     method: "src/ 下 1Lab、Data、Logic、Order、Homotopy、Cat 等目录中与逻辑和类型论相关者"
   - slug: coq-hott
     name: Coq-HoTT 库
+    name_en: Coq-HoTT library
     kind: library
     url: https://github.com/HoTT/Coq-HoTT
     granularity: 一个模块目录
@@ -157,6 +162,7 @@ sources:
     method: "UniMath/ 下各包，取与基础、逻辑、类型论语义相关者"
   - slug: type-theory-libs
     name: 其他类型论与同伦类型论库
+    name_en: Other type theory / HoTT libraries
     kind: library
     url: https://github.com/HoTT
     granularity: 一个仓库或主题目录
@@ -167,6 +173,7 @@ sources:
   # ---------------------------------------------------------------- Rocq / Isabelle / 传统系统
   - slug: rocq
     name: Rocq/Coq 生态
+    name_en: Rocq/Coq ecosystem
     kind: library
     url: https://github.com/rocq-prover/opam
     granularity: 一个仓库、opam 包或库中的主题目录
@@ -175,6 +182,7 @@ sources:
     method: "opam 仓库中 category 含 Logic / Set theory / Computability 的包；coq-library-undecidability、hydra-battles、goedel 等仓库"
   - slug: afp
     name: Archive of Formal Proofs（Isabelle）
+    name_en: Archive of Formal Proofs (Isabelle)
     kind: library
     url: https://www.isa-afp.org
     granularity: 一个 AFP 条目
@@ -191,6 +199,7 @@ sources:
     method: "解析 set.mm、iset.mm 等数据库的章节标题，取逻辑与集合论部分"
   - slug: mizar
     name: Mizar 数学库（MML）
+    name_en: Mizar Mathematical Library (MML)
     kind: library
     url: https://mizar.uwb.edu.pl
     granularity: 一篇 MML 文章
@@ -199,6 +208,7 @@ sources:
     method: "Formalized Mathematics 中 MSC 03 的 MML 文章"
   - slug: hol
     name: HOL 系（HOL Light、HOL4 等）
+    name_en: HOL family (HOL Light, HOL4, ...)
     kind: library
     url: https://github.com/jrh13/hol-light
     granularity: 一个目录或项目

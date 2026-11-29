@@ -117,27 +117,56 @@ def write_columns_doc() -> None:
         out.append(f"| `{f['key']}` | {f['zh']} | {f['type']} | {'是' if f.get('required') else ''} | {doc.replace('|', '/')} |")
     out += ["", "## 词表", ""]
     for name, table in voc.items():
+        if name == "en":
+            continue
         out += [f"### `{name}`", "", "| 代号 | 含义 |", "| --- | --- |"]
         out += [f"| `{k}` | {v} |" for k, v in table.items()]
         out.append("")
     (ROOT / "docs" / "columns.md").write_text("\n".join(out), encoding="utf-8")
 
 
-def update_readme(stats: str) -> None:
-    """Put the headline numbers and the per-source table of STATS.md into README.md."""
-    readme = ROOT / "README.md"
-    if not readme.exists():
+def english_summary(recs) -> str:
+    voc, en = vocab(), vocab().get("en", {})
+    works = read_jsonl(DIST_DIR / "works.jsonl") if (DIST_DIR / "works.jsonl").exists() else []
+    rel = Counter(r["relevance"] for r in recs)
+    lines = [f"**{len(recs)}** records, merged into **{len(works)}** works "
+             f"({sum(1 for w in works if len(w['records']) > 1)} cross-source duplicate groups).", "",
+             "Relevance: " + ", ".join(f"{en.get('relevance', {}).get(k, k)} {rel[k]}" for k in voc["relevance"] if rel[k]), "",
+             "| Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |",
+             "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+    by_src = defaultdict(list)
+    for r in recs:
+        by_src[r["source"]].append(r)
+    for s, meta in sources().items():
+        rs = by_src.get(s, [])
+        if not rs:
+            continue
+        c = Counter(r["relevance"] for r in rs)
+        a = Counter(x for r in rs for x in r.get("assistants", []))
+        top = ", ".join(en.get("assistants", {}).get(k) or voc["assistants"].get(k, k) for k, _ in a.most_common(2))
+        lines.append(f"| [{meta.get('name_en') or meta['name']}]({meta['url']}) | {meta['kind']} | {len(rs)} | "
+                     f"{c['core']} | {c['boundary']} | {c['unscreened']} | {c['excluded']} | {top} |")
+    return "\n".join(lines)
+
+
+def _inject(path, body: str) -> None:
+    if not path.exists():
         return
-    text = readme.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8")
     start, end = "<!-- stats:start -->", "<!-- stats:end -->"
     if start not in text or end not in text:
         return
-    body = stats.split("\n## 按子方向")[0].replace("# 统计\n\n", "").replace("## 按来源\n\n", "")
-    snap = max((r.get("snapshot_date", "") for r in all_records()), default="")
-    body = f"数据快照：{snap}。" + body.strip()
     pre, rest = text.split(start, 1)
     post = rest.split(end, 1)[1]
-    readme.write_text(f"{pre}{start}\n{body}\n{end}{post}", encoding="utf-8")
+    path.write_text(f"{pre}{start}\n{body}\n{end}{post}", encoding="utf-8")
+
+
+def update_readme(stats: str, recs) -> None:
+    """Put headline numbers and the per-source table into README.md (en) and README.zh-CN.md."""
+    snap = max((r.get("snapshot_date", "") for r in recs), default="")
+    zh = stats.split("\n## 按子方向")[0].replace("# 统计\n\n", "").replace("## 按来源\n\n", "")
+    _inject(ROOT / "README.zh-CN.md", f"数据快照：{snap}。" + zh.strip())
+    _inject(ROOT / "README.md", f"Snapshot: {snap}. " + english_summary(recs))
 
 
 def build() -> None:
@@ -178,5 +207,5 @@ def build() -> None:
     stats = write_stats(recs)
     (DIST_DIR / "STATS.md").write_text(stats, encoding="utf-8")
     write_columns_doc()
-    update_readme(stats)
+    update_readme(stats, recs)
     print(f"built dist/ from {len(recs)} records")

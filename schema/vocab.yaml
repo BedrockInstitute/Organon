@@ -80,3 +80,13 @@ ai_involvement:
   ai-generated: AI 生成为主
   mixed: 人机混合（无法区分主次）
   unknown: 未知
+
+# 英文标签（只用于英文 README 的统计表；缺省时用上面的中文标签或代号）
+en:
+  relevance: {core: core, boundary: boundary, unscreened: unscreened, excluded: excluded}
+  assistants:
+    isabelle: Isabelle (logic unspecified)
+    sat-certificate: SAT + certificate (LRAT/DRAT)
+    nqthm: Nqthm (Boyer–Moore)
+    other: other
+    none: none (paper/docs only)

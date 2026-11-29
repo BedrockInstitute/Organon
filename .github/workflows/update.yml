@@ -53,3 +53,4 @@ jobs:
             dist
             docs/columns.md
             README.md
+            README.zh-CN.md
