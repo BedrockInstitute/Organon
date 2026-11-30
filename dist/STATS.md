@@ -1,35 +1,35 @@
 # 统计
 
-记录总数 **1276**；合并后成果数 **1243**（跨来源重复 30 组）。
+记录总数 **2474**；合并后成果数 **2437**（跨来源重复 33 组）。
 
-相关度：核心 886，边缘 367，已排除 23
+相关度：核心 886，边缘 367，未筛选 1198，已排除 23
 
 ## 按来源
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Palomar](https://palomar-registry.org) | platform | 99 | 88 | 11 | 0 | 0 | Lean 4、Metamath |
-| [Hexagon](https://hexagonmath.org) | platform | 9 | 5 | 4 | 0 | 0 | Lean 4、Rocq/Coq |
+| [Palomar](https://palomar-registry.org) | platform | 133 | 88 | 11 | 34 | 0 | Lean 4、Metamath |
+| [Hexagon](https://hexagonmath.org) | platform | 112 | 5 | 4 | 103 | 0 | Lean 4、Isabelle（逻辑未区分） |
 | [aiXiv](https://aixiv.online) | archive | 7 | 3 | 4 | 0 | 0 | Lean 4、Agda |
-| [arXiv](https://arxiv.org) | archive | 113 | 64 | 49 | 0 | 0 | Agda、Lean 4 |
+| [arXiv](https://arxiv.org) | archive | 144 | 64 | 49 | 31 | 0 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
-| [OpenAI math 仓库](https://github.com/openai/math) | repo | 14 | 8 | 6 | 0 | 0 | Lean 4 |
-| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 71 | 48 | 23 | 0 | 0 | Lean 4 |
-| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 39 | 39 | 0 | 0 | 0 | Lean 4 |
+| [OpenAI math 仓库](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
+| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 79 | 48 | 23 | 8 | 0 | Lean 4 |
+| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 45 | 39 | 0 | 6 | 0 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
+| [GitHub 搜索](https://github.com/search) | catalogue | 1038 | 97 | 23 | 918 | 0 | Lean 4、Agda |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4、Lean 3 |
-| [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
-| [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
-| [Cubical Agda 库（agda/cubical）](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |
-| [1Lab](https://github.com/the1lab/1lab) | library | 23 | 11 | 12 | 0 | 0 | Agda |
-| [Coq-HoTT 库](https://github.com/HoTT/Coq-HoTT) | library | 22 | 13 | 9 | 0 | 0 | Rocq/Coq |
-| [UniMath](https://github.com/UniMath/UniMath) | library | 17 | 6 | 11 | 0 | 0 | Rocq/Coq |
+| [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 62 | 17 | 9 | 36 | 0 | Agda |
+| [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 41 | 8 | 10 | 23 | 0 | Agda |
+| [Cubical Agda 库（agda/cubical）](https://github.com/agda/cubical) | library | 42 | 18 | 16 | 8 | 0 | Agda |
+| [1Lab](https://github.com/the1lab/1lab) | library | 27 | 11 | 12 | 4 | 0 | Agda |
+| [Coq-HoTT 库](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
+| [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [其他类型论与同伦类型论库](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda、Lean 4 |
 | [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 94 | 74 | 20 | 0 | 0 | Rocq/Coq |
-| [Archive of Formal Proofs（Isabelle）](https://www.isa-afp.org) | library | 187 | 114 | 69 | 0 | 4 | Isabelle/HOL、Isabelle/ZF |
+| [Archive of Formal Proofs（Isabelle）](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL、Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar 数学库（MML）](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |
 | [HOL 系（HOL Light、HOL4 等）](https://github.com/jrh13/hol-light) | library | 16 | 14 | 2 | 0 | 0 | HOL Light、HOL4 |
@@ -38,17 +38,17 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| 集合论 | 270 | 239 |
-| 可计算性/递归论 | 205 | 148 |
-| 一般逻辑（命题/一阶/高阶逻辑） | 171 | 135 |
-| 类型论 | 165 | 129 |
-| 证明论 | 139 | 125 |
-| 模型论 | 134 | 120 |
-| 同伦类型论/单值基础 | 120 | 76 |
-| 非经典逻辑（模态/直觉主义/多值/时序等） | 118 | 95 |
+| 可计算性/递归论 | 360 | 148 |
+| 集合论 | 327 | 239 |
+| 类型论 | 264 | 129 |
+| 一般逻辑（命题/一阶/高阶逻辑） | 263 | 135 |
+| 证明论 | 175 | 125 |
+| 同伦类型论/单值基础 | 160 | 76 |
+| 模型论 | 139 | 120 |
+| λ演算/组合子逻辑 | 136 | 67 |
+| 非经典逻辑（模态/直觉主义/多值/时序等） | 130 | 95 |
 | 数学基础/形式系统元理论 | 98 | 64 |
-| λ演算/组合子逻辑 | 84 | 67 |
-| 构造数学/反推数学 | 70 | 50 |
+| 构造数学/反推数学 | 91 | 50 |
 | 范畴逻辑/拓扑斯 | 51 | 18 |
 | 重写系统 | 44 | 3 |
 | 程序语义/域理论 | 36 | 2 |
@@ -62,15 +62,15 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 522 | 378 |
-| Agda | 203 | 120 |
-| Isabelle/HOL | 185 | 114 |
-| Rocq/Coq | 185 | 133 |
-| Mizar | 75 | 70 |
-| Metamath | 40 | 34 |
+| Lean 4 | 1118 | 378 |
+| Agda | 507 | 120 |
+| Rocq/Coq | 444 | 133 |
+| Isabelle/HOL | 190 | 118 |
+| Mizar | 76 | 70 |
+| Isabelle（逻辑未区分） | 45 | 8 |
+| Metamath | 45 | 34 |
 | HOL Light | 10 | 8 |
-| Isabelle/ZF | 8 | 8 |
-| Isabelle（逻辑未区分） | 8 | 8 |
+| Isabelle/ZF | 4 | 4 |
 | HOL4 | 4 | 3 |
 | Lean 3 | 3 | 3 |
 | 其他 | 3 | 0 |
@@ -89,12 +89,12 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| 大型库中的模块目录 | 345 | 248 |
-| GitHub/GitLab 独立仓库 | 327 | 251 |
-| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 273 | 196 |
+| GitHub/GitLab 独立仓库 | 1321 | 251 |
+| 大型库中的模块目录 | 433 | 248 |
+| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 274 | 196 |
+| 未找到公开代码链接 | 169 | 53 |
 | 平台托管（无独立仓库） | 123 | 72 |
-| 未找到公开代码链接 | 88 | 53 |
-| 大型多成果仓库中的子目录 | 81 | 60 |
-| Zenodo 数据/代码包 | 8 | 4 |
+| 大型多成果仓库中的子目录 | 104 | 60 |
+| Zenodo 数据/代码包 | 19 | 4 |
 | 只有论文或文档，未见代码 | 6 | 2 |
 | arXiv 附属文件 | 2 | 0 |
