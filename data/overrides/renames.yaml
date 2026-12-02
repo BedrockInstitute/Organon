@@ -1,0 +1,9 @@
+description: 仓库改名或迁移后更新链接（记录 ID 不变）
+date: "2026-12-02"
+set:
+  # BedrockInstitute/Bedrock 改名为 BedrockInstitute/Textbook
+  github-search:BedrockInstitute/Bedrock:
+    record_url: https://github.com/BedrockInstitute/Textbook
+    repo: https://github.com/BedrockInstitute/Textbook
+    code_url: https://github.com/BedrockInstitute/Textbook
+    notes: 原名 BedrockInstitute/Bedrock，已改名为 BedrockInstitute/Textbook；stars 4；最近推送 2026-11-29；GitHub 主语言显示 Python（站点/检查脚本）；forcing 部分为目标而非成果
