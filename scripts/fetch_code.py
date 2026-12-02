@@ -4,6 +4,13 @@
   python3 scripts/fetch_code.py estimate [--relevance core,boundary]
   python3 scripts/fetch_code.py download --dest /Volumes/X/organon-code [--full] [--jobs 4]
 
+download is incremental: rerun it after the list or the upstream repos change.
+New items are fetched; existing clones are fast-forwarded (reset) to the remote
+default branch, keeping depth 1 unless --full (which also unshallows old clones);
+AFP / Mizar / arXiv files are re-downloaded only when the server's ETag or
+Last-Modified changed (recorded in <dest>/.organon-fetch.json). Items on disk that
+the list no longer names are reported; --prune deletes them.
+
 What gets fetched (one copy per repo / entry, deduplicated across records):
   github   every distinct `repo`; shallow clone of the default branch, plus every
            pinned `commit` fetched with depth 1 and tagged organon/<sha12>
@@ -32,6 +39,8 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import threading
+import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -237,102 +246,201 @@ def estimate(args) -> int:
 
 
 # ---------------------------------------------------------------- download
+class Manifest:
+    """<dest>/.organon-fetch.json: remote signature (ETag or Last-Modified+length) per download."""
+
+    def __init__(self, path: Path):
+        self.path = path
+        self.lock = threading.Lock()
+        self.data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+    def get(self, key: str):
+        with self.lock:
+            return self.data.get(key)
+
+    def set(self, key: str, value) -> None:
+        with self.lock:
+            self.data[key] = value
+            tmp = self.path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(self.data, indent=1, sort_keys=True), encoding="utf-8")
+            tmp.replace(self.path)
+
+
+def remote_sig(url: str) -> str | None:
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            h = resp.headers
+    except urllib.error.URLError:
+        return None
+    if h.get("ETag"):
+        return h["ETag"]
+    if h.get("Last-Modified"):
+        return f"{h['Last-Modified']}|{h.get('Content-Length', '')}"
+    return None
+
+
+def fetch_file(url: str, out: Path, ctx) -> str:
+    """Download url to out; when out exists, re-download only if the remote signature changed."""
+    key = str(out.relative_to(ctx.root))
+    if out.exists():
+        if not ctx.update:
+            return "exists"
+        sig = remote_sig(url)
+        if sig is None or sig == ctx.manifest.get(key):
+            return "up to date"
+        status = "updated"
+    else:
+        sig, status = remote_sig(url), "new"
+    download(url, out)
+    ctx.manifest.set(key, sig)
+    return status
+
+
 def git(*a, cwd=None):
     p = subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True)
     if p.returncode:
         raise RuntimeError(p.stderr.strip()[-500:])
-    return p.stdout
+    return p.stdout.strip()
 
 
-def fetch_github(repo: str, commits: set[str], root: Path, full: bool) -> str:
-    path = repo.removeprefix("https://github.com/")
-    dest = root / "github" / path
+def fetch_github(repo: str, commits: set[str], ctx) -> str:
+    """Clone, or bring an existing clone up to the remote default branch.
+
+    Shallow clones stay shallow (depth 1) unless --full, which unshallows them; full
+    clones are never made shallow. A clone with local edits is left alone."""
+    dest = ctx.root / "github" / repo.removeprefix("https://github.com/")
+    url = repo + ".git"
+    if (dest / ".git").exists():
+        # left over from an interrupted run: stale locks, or a clone that never got a HEAD
+        for lock in list((dest / ".git").glob("*.lock")) + list((dest / ".git" / "refs").rglob("*.lock")):
+            lock.unlink()
+        if subprocess.run(["git", "rev-parse", "-q", "--verify", "HEAD"], cwd=dest,
+                          capture_output=True).returncode != 0:
+            shutil.rmtree(dest)
     if not (dest / ".git").exists():
         if dest.exists():
             shutil.rmtree(dest)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        depth = [] if full else ["--depth", "1"]
-        git("clone", "--quiet", *depth, repo + ".git", str(dest))
+        git("clone", "--quiet", *([] if ctx.full else ["--depth", "1"]), url, str(dest))
+        status = "new"
+    elif not ctx.update:
+        status = "exists"
+    else:
+        git("remote", "set-url", "origin", url, cwd=dest)  # follows renames recorded in the list
+        if git("status", "--porcelain", "--untracked-files=no", cwd=dest):
+            return "skipped: local changes in working tree"
+        shallow = git("rev-parse", "--is-shallow-repository", cwd=dest) == "true"
+        depth = ["--unshallow"] if shallow and ctx.full else ["--depth", "1"] if shallow else []
+        before = git("rev-parse", "HEAD", cwd=dest)
+        git("fetch", "--quiet", *depth, "origin", "HEAD", cwd=dest)
+        after = git("rev-parse", "FETCH_HEAD", cwd=dest)
+        if before != after:
+            git("reset", "--quiet", "--hard", "FETCH_HEAD", cwd=dest)
+            status = f"updated {before[:7]}..{after[:7]}"
+        else:
+            status = "up to date" + (" (unshallowed)" if depth == ["--unshallow"] else "")
+    shallow = git("rev-parse", "--is-shallow-repository", cwd=dest) == "true"
     missing = []
     for sha in sorted(commits):
-        if subprocess.run(["git", "cat-file", "-e", f"{sha}^{{commit}}"], cwd=dest,
+        tag = f"organon/{sha[:12]}"
+        if subprocess.run(["git", "rev-parse", "-q", "--verify", f"refs/tags/{tag}"], cwd=dest,
                           capture_output=True).returncode == 0:
-            git("tag", "-f", f"organon/{sha[:12]}", sha, cwd=dest)
             continue
-        try:
-            git("fetch", "--quiet", *([] if full else ["--depth", "1"]), "origin", sha, cwd=dest)
-            git("tag", "-f", f"organon/{sha[:12]}", sha, cwd=dest)
-        except RuntimeError:
-            missing.append(sha[:12])
-    return f"ok{' (missing commits: ' + ','.join(missing) + ')' if missing else ''}"
+        if subprocess.run(["git", "cat-file", "-e", f"{sha}^{{commit}}"], cwd=dest,
+                          capture_output=True).returncode != 0:
+            try:
+                git("fetch", "--quiet", *(["--depth", "1"] if shallow else []), "origin", sha, cwd=dest)
+            except RuntimeError:
+                missing.append(sha[:12])
+                continue
+        git("tag", "-f", tag, sha, cwd=dest)
+    return status + (f" (missing commits: {','.join(missing)})" if missing else "")
 
 
-def fetch_afp(entry: str, root: Path) -> str:
-    dest = root / "afp" / entry
-    if dest.exists():
-        return "exists"
-    tgz = root / "afp" / ".tar" / f"{entry}.tar.gz"
-    if not tgz.exists():
-        download(afp_url(entry), tgz)
-    xdir = root / "afp" / ".x"
+def safe_extract(tgz: Path, into: Path) -> None:
     with tarfile.open(tgz) as t:
         if hasattr(tarfile, "data_filter"):
-            t.extractall(xdir, filter="data")
+            t.extractall(into, filter="data")
         else:  # Python < 3.11.4: refuse absolute paths, .. and links
             for m in t.getmembers():
                 if m.name.startswith("/") or ".." in Path(m.name).parts or m.issym() or m.islnk():
                     raise RuntimeError(f"unsafe tar member {m.name}")
-            t.extractall(xdir)
-    src = root / "afp" / ".x" / entry
-    if not src.exists():  # tarball layout differs: keep whatever it unpacked
-        src = root / "afp" / ".x"
+            t.extractall(into)
+
+
+def fetch_afp(entry: str, ctx) -> str:
+    dest = ctx.root / "afp" / entry
+    tgz = ctx.root / "afp" / ".tar" / f"{entry}.tar.gz"
+    key = str(dest.relative_to(ctx.root))
+    if dest.exists():
+        if not ctx.update:
+            return "exists"
+        sig = remote_sig(afp_url(entry))
+        if sig is None or sig == ctx.manifest.get(key):
+            return "up to date"
+        status = "updated"
+    else:
+        sig, status = remote_sig(afp_url(entry)), "new"
+    download(afp_url(entry), tgz)
+    xdir = ctx.root / "afp" / ".x" / entry
+    if xdir.exists():
+        shutil.rmtree(xdir)
+    safe_extract(tgz, xdir)
+    src = xdir / entry if (xdir / entry).is_dir() else xdir
+    if dest.exists():
+        shutil.rmtree(dest)
     shutil.move(str(src), dest)
+    shutil.rmtree(xdir, ignore_errors=True)
     tgz.unlink()
-    return "ok"
+    ctx.manifest.set(key, sig)
+    return status
 
 
-def fetch_zenodo(rid: str, wanted, root: Path, max_bytes: float) -> str:
-    real_id, files, big = zenodo_files(rid, wanted, max_bytes)
+def fetch_zenodo(rid: str, wanted, ctx) -> str:
+    """Zenodo record versions are immutable; a concept DOI resolving to a newer version
+    lands in a new zenodo/<id>/ folder."""
+    real_id, files, big = zenodo_files(rid, wanted, ctx.zenodo_max)
+    ctx.expected.add(ctx.root / "zenodo" / real_id)
+    new = 0
     for key, _, link in files:
-        out = root / "zenodo" / real_id / key
+        out = ctx.root / "zenodo" / real_id / key
         if not out.exists():
             download(link, out)
+            new += 1
     skipped = f"; skipped over limit: {', '.join(k for k, _ in big)}" if big else ""
-    return f"ok ({len(files)} file(s){skipped})"
-
-
-def fetch_mizar(art: str, root: Path) -> str:
-    out = root / "mizar" / f"{art}.miz"
-    if not out.exists():
-        download(mizar_url(art), out)
-    return "ok"
-
-
-def fetch_arxiv(aid: str, root: Path) -> str:
-    out = root / "arxiv" / f"{aid}.tar.gz"
-    if not out.exists():
-        download(f"https://arxiv.org/e-print/{aid}", out)
-    return "ok"
+    return (f"new ({new} file(s))" if new else "up to date") + skipped
 
 
 def run_download(args) -> int:
     root = Path(args.dest).expanduser().resolve()
     root.mkdir(parents=True, exist_ok=True)
     gh, afp, mizar, zen, arx, skipped = load_targets(args.relevance)
+    ctx = argparse.Namespace(root=root, full=args.full, update=not args.no_update,
+                             zenodo_max=args.zenodo_max_gb * 2**30, expected=set(),
+                             manifest=Manifest(root / ".organon-fetch.json"))
     jobs = []
     if "github" in args.only:
-        jobs += [("github", r, lambda r=r: fetch_github(r, gh[r], root, args.full)) for r in sorted(gh)]
+        jobs += [("github", r, lambda r=r: fetch_github(r, gh[r], ctx)) for r in sorted(gh)]
+        ctx.expected |= {root / "github" / r.removeprefix("https://github.com/") for r in gh}
     if "afp" in args.only:
-        jobs += [("afp", e, lambda e=e: fetch_afp(e, root)) for e in sorted(afp)]
+        jobs += [("afp", e, lambda e=e: fetch_afp(e, ctx)) for e in sorted(afp)]
+        ctx.expected |= {root / "afp" / e for e in afp}
     if "mizar" in args.only:
-        jobs += [("mizar", a, lambda a=a: fetch_mizar(a, root)) for a in sorted(mizar)]
+        jobs += [("mizar", a, lambda a=a: fetch_file(mizar_url(a), root / "mizar" / f"{a}.miz", ctx))
+                 for a in sorted(mizar)]
+        ctx.expected |= {root / "mizar" / f"{a}.miz" for a in mizar}
     if "zenodo" in args.only:
-        lim = args.zenodo_max_gb * 2**30
-        jobs += [("zenodo", z, lambda z=z: fetch_zenodo(z, zen[z], root, lim)) for z in zen]
+        jobs += [("zenodo", z, lambda z=z: fetch_zenodo(z, zen[z], ctx)) for z in zen]
     if "arxiv" in args.only:
-        jobs += [("arxiv", a, lambda a=a: fetch_arxiv(a, root)) for a in sorted(arx)]
+        jobs += [("arxiv", a, lambda a=a: fetch_file(f"https://arxiv.org/e-print/{a}",
+                                                     root / "arxiv" / f"{a}.tar.gz", ctx)) for a in sorted(arx)]
+        ctx.expected |= {root / "arxiv" / f"{a}.tar.gz" for a in arx}
+
     log = (root / "fetch.log").open("a", encoding="utf-8")
-    fails = 0
+    log.write(f"\n=== {time.strftime('%Y-%m-%d %H:%M:%S')} {' '.join(sys.argv[1:])}\n")
+    counts: dict[str, int] = defaultdict(int)
+    failed_kinds: set[str] = set()
     with cf.ThreadPoolExecutor(args.jobs) as ex:
         futs = {ex.submit(fn): (k, name) for k, name, fn in jobs}
         for i, fut in enumerate(cf.as_completed(futs), 1):
@@ -340,13 +448,36 @@ def run_download(args) -> int:
             try:
                 msg = fut.result()
             except Exception as e:  # noqa: BLE001
-                msg, fails = f"FAILED: {e}", fails + 1
+                msg = f"FAILED: {e}"
+                failed_kinds.add(k)
+            counts["up to date" if msg.startswith("up to date") else msg.split()[0].rstrip(":")] += 1
             line = f"[{i}/{len(jobs)}] {k} {name}: {msg}"
             print(line, flush=True)
             log.write(line + "\n")
-    du = subprocess.run(["du", "-sh", str(root)], capture_output=True, text=True).stdout.strip()
-    print(f"\n{len(jobs) - fails} ok, {fails} failed; disk use: {du}")
-    return 1 if fails else 0
+
+    # what is on disk but no longer in the list (removed, renamed, or filtered out)
+    stale = []
+    levels = {"github": 2, "afp": 1, "mizar": 1, "arxiv": 1, "zenodo": 1}
+    for kind, depth in levels.items():
+        if kind not in args.only or kind in failed_kinds or not (root / kind).is_dir():
+            continue
+        found = [p for p in (root / kind).glob("/".join(["*"] * depth)) if not p.name.startswith(".")]
+        stale += sorted(p for p in found if p not in ctx.expected)
+    if stale:
+        print(f"\n{len(stale)} item(s) on disk no longer in the list"
+              + (" — removing:" if args.prune else " (rerun with --prune to delete):"))
+        for p in stale:
+            print(f"  {p.relative_to(root)}")
+            log.write(f"stale{' (removed)' if args.prune else ''}: {p.relative_to(root)}\n")
+            if args.prune:
+                shutil.rmtree(p) if p.is_dir() else p.unlink()
+                if p.parent != root / "github" and p.parent.parent == root / "github" and not any(p.parent.iterdir()):
+                    p.parent.rmdir()
+    log.close()
+    du = subprocess.run(["du", "-sh", str(root)], capture_output=True, text=True).stdout.split("\t")[0]
+    summary = ", ".join(f"{n} {k}" for k, n in sorted(counts.items()))
+    print(f"\n{summary}; disk use: {du}")
+    return 1 if counts.get("FAILED") else 0
 
 
 # ---------------------------------------------------------------- main
@@ -365,6 +496,10 @@ def main() -> int:
     d.add_argument("--dest", required=True)
     d.add_argument("--full", action="store_true", help="full git history instead of depth 1")
     d.add_argument("--only", default="github,afp,mizar,zenodo,arxiv")
+    d.add_argument("--no-update", action="store_true",
+                   help="only fetch what is missing; leave existing clones and files as they are")
+    d.add_argument("--prune", action="store_true",
+                   help="delete items on disk that are no longer in the list")
     args = ap.parse_args()
     args.relevance = set(args.relevance.split(","))
     if args.cmd == "download":
