@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **1276**；合并后成果数 **1243**（跨来源重复 30 组）。
+记录总数 **1379**；合并后成果数 **1340**（跨来源重复 33 组）。
 
-相关度：核心 886，边缘 367，已排除 23
+相关度：核心 933，边缘 397，未筛选 26，已排除 23
 
 ## 按来源
 
@@ -19,8 +19,9 @@
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
+| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 94 | 39 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
-| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4、Lean 3 |
+| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
 | [Cubical Agda 库（agda/cubical）](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |
@@ -38,41 +39,41 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| 集合论 | 270 | 239 |
-| 可计算性/递归论 | 205 | 148 |
+| 集合论 | 286 | 252 |
+| 可计算性/递归论 | 225 | 154 |
+| 证明论 | 208 | 161 |
 | 一般逻辑（命题/一阶/高阶逻辑） | 171 | 135 |
 | 类型论 | 165 | 129 |
-| 证明论 | 139 | 125 |
-| 模型论 | 134 | 120 |
+| 模型论 | 135 | 121 |
 | 同伦类型论/单值基础 | 120 | 76 |
 | 非经典逻辑（模态/直觉主义/多值/时序等） | 118 | 95 |
 | 数学基础/形式系统元理论 | 98 | 64 |
 | λ演算/组合子逻辑 | 84 | 67 |
-| 构造数学/反推数学 | 70 | 50 |
+| 构造数学/反推数学 | 71 | 51 |
 | 范畴逻辑/拓扑斯 | 51 | 18 |
 | 重写系统 | 44 | 3 |
 | 程序语义/域理论 | 36 | 2 |
 | 代数逻辑 | 35 | 16 |
 | 计算复杂性/证明复杂性 | 35 | 15 |
 | 哲学逻辑 | 27 | 18 |
-| 其他 | 7 | 0 |
+| 其他 | 13 | 0 |
 | 非标准模型 | 1 | 1 |
 
 ## 按证明助手
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 522 | 378 |
-| Agda | 203 | 120 |
-| Isabelle/HOL | 185 | 114 |
-| Rocq/Coq | 185 | 133 |
+| Lean 4 | 595 | 410 |
+| Agda | 209 | 123 |
+| Rocq/Coq | 208 | 143 |
+| Isabelle/HOL | 188 | 116 |
 | Mizar | 75 | 70 |
 | Metamath | 40 | 34 |
 | HOL Light | 10 | 8 |
-| Isabelle/ZF | 8 | 8 |
-| Isabelle（逻辑未区分） | 8 | 8 |
+| Isabelle/ZF | 9 | 9 |
+| Isabelle（逻辑未区分） | 9 | 9 |
+| Lean 3 | 4 | 3 |
 | HOL4 | 4 | 3 |
-| Lean 3 | 3 | 3 |
 | 其他 | 3 | 0 |
 | Naproche | 2 | 2 |
 | Rzk | 2 | 1 |
@@ -89,9 +90,9 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
+| GitHub/GitLab 独立仓库 | 429 | 298 |
 | 大型库中的模块目录 | 345 | 248 |
-| GitHub/GitLab 独立仓库 | 327 | 251 |
-| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 273 | 196 |
+| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 274 | 196 |
 | 平台托管（无独立仓库） | 123 | 72 |
 | 未找到公开代码链接 | 88 | 53 |
 | 大型多成果仓库中的子目录 | 81 | 60 |

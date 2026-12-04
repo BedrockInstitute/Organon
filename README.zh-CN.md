@@ -47,9 +47,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-11-30。记录总数 **1276**；合并后成果数 **1243**（跨来源重复 30 组）。
+数据快照：2026-12-04。记录总数 **1379**；合并后成果数 **1340**（跨来源重复 33 组）。
 
-相关度：核心 886，边缘 367，已排除 23
+相关度：核心 933，边缘 397，未筛选 26，已排除 23
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -64,8 +64,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
+| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 94 | 39 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
-| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4、Lean 3 |
+| [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
 | [Cubical Agda 库（agda/cubical）](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |

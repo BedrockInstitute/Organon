@@ -100,6 +100,16 @@ sources:
     cadence: weekly
     method: "GitHub 搜索 API：逻辑相关 topic（set-theory、model-theory、homotopy-type-theory 等）× 证明助手语言（Lean、Agda、Rocq/Coq、Isabelle）及关键词；排除 fork 与清单中已有仓库，人工筛选"
 
+  - slug: googology
+    name: 大数数学（googology）专题检索
+    name_en: Googology search
+    kind: catalogue
+    url: https://googology.fandom.com
+    granularity: 一个仓库或 AFP 条目
+    collector: manual
+    cadence: static
+    method: "2026-12-04 GitHub 搜索与 README 阅读：序数记号（BMS、Y 序列、PSS、OCF、Veblen）、序数分析、Goodstein/hydra/Paris–Harrington、Kruskal/TREE、Laver 表、Busy Beaver、大数比较；排除清单中已有仓库与非证明助手代码（计算器、浏览器）"
+
   # ---------------------------------------------------------------- Lean 生态
   - slug: mathlib
     name: Mathlib

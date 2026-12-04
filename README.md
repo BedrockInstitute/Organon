@@ -52,9 +52,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-11-30. **1276** records, merged into **1243** works (30 cross-source duplicate groups).
+Snapshot: 2026-12-04. **1379** records, merged into **1340** works (33 cross-source duplicate groups).
 
-Relevance: core 886, boundary 367, excluded 23
+Relevance: core 933, boundary 397, unscreened 26, excluded 23
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -69,8 +69,9 @@ Relevance: core 886, boundary 367, excluded 23
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub search](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda, Lean 4 |
+| [Googology search](https://googology.fandom.com) | catalogue | 94 | 39 | 29 | 26 | 0 | Lean 4, Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
-| [Other Lean libraries](https://reservoir.lean-lang.org) | library | 41 | 28 | 13 | 0 | 0 | Lean 4, Lean 3 |
+| [Other Lean libraries](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4, Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 18 | 8 | 10 | 0 | 0 | Agda |
 | [Cubical Agda library (agda/cubical)](https://github.com/agda/cubical) | library | 34 | 18 | 16 | 0 | 0 | Agda |

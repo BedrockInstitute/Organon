@@ -11,6 +11,9 @@ W-b5b061e2fb,1Lab 模块目录 src/Logic/Propositional,核心,一般逻辑（命
 W-c2de245871,1Lab 模块目录 src/Order/Frame,核心,代数逻辑; 范畴逻辑/拓扑斯; 非经典逻辑（模态/直觉主义/多值/时序等）,Agda,1lab,1,1lab:src/Order/Frame,https://github.com/the1lab/1lab/tree/main/src/Order/Frame
 W-bd2163fe04,1Lab 模块目录 src/Realisability,核心,可计算性/递归论; 范畴逻辑/拓扑斯; 构造数学/反推数学,Agda,1lab,1,1lab:src/Realisability,https://github.com/the1lab/1lab/tree/main/src/Realisability
 W-51987b7323,1Lab 模块目录 src/Topoi,核心,范畴逻辑/拓扑斯,Agda,1lab,1,1lab:src/Topoi,https://github.com/the1lab/1lab/tree/main/src/Topoi
+W-ca58783164,1Y-Well-Ordering-Lean：1-Y 序列良序,核心,证明论,Lean 4,googology,1,googology:Phyrion1343/1Y-Well-Ordering-Lean,https://github.com/Phyrion1343/1Y-Well-Ordering-Lean
+W-599c9fd371,1y-expand-equiv：1-Y 展开两种定义等价,核心,证明论,Lean 4,googology,1,googology:koteitan/1y-expand-equiv,https://github.com/koteitan/1y-expand-equiv
+W-96840152fe,1y-wo-por：1-Y 序列的良序,核心,证明论,Lean 4,googology,1,googology:koteitan/1y-wo-por,https://github.com/koteitan/1y-wo-por
 W-7fed1c700c,A 364-State Binary Turing Machine with a Lean 4 Proof of Relative Correctness,核心,可计算性/递归论; 集合论,Lean 4,zenodo,1,zenodo:23122734,https://zenodo.org/records/23122734/files/bbzfc-submission-2026-10-03.zip
 W-b0d257edd2,A CH obstruction to a prescribed categoricity threshold,核心,模型论; 集合论,Lean 4,prove2me,1,prove2me:A_CH_obstruction_to_a_prescribed_categoricity_threshold,https://prove2.me/missions/A_CH_obstruction_to_a_prescribed_categoricity_threshold
 W-4ab1e9c5a6,A Classical First Order Language,核心,一般逻辑（命题/一阶/高阶逻辑）,Mizar,mizar,1,mizar:CQC_LANG,https://mizar.uwb.edu.pl/version/current/html/cqc_lang.html
@@ -76,6 +79,7 @@ W-0afcc3da53,Auto formalisation of Gödel's Second Incompleteness Theorem,核心
 W-bfeb82f2a8,Automating Public Announcement Logic and the Wise Men Puzzle in Isabelle/HOL,核心,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:PAL,https://www.isa-afp.org/browser_info/current/AFP/PAL/
 W-007a2bfee7,Automation of Boolos' Curious Inference in Isabelle/HOL,核心,证明论; 哲学逻辑,Isabelle/HOL,afp,1,afp:Boolos_Curious_Inference_Automated,https://www.isa-afp.org/browser_info/current/AFP/Boolos_Curious_Inference_Automated/
 W-8016500488,Axiomatic theory of hereditarily finite sets and its fragments,核心,集合论,Isabelle/HOL,afp,1,afp:ZF_finite,https://www.isa-afp.org/browser_info/current/AFP/ZF_finite/
+W-1c2a18221c,BMS-Well-Ordering-Lean：Bashicu 矩阵系统 BM4 的良序性,核心,证明论; 集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/BMS-Well-Ordering-Lean,https://github.com/EgoFakeFantasy/BMS-Well-Ordering-Lean/tree/3a4a945fd8dfc32e608189aa1d70d7e42912d353
 W-f1706dc6eb,Baby-Set-Theory：Coq 集合论中文教程,核心,集合论,Rocq/Coq,github-search,1,github-search:choukh/Baby-Set-Theory,https://github.com/choukh/Baby-Set-Theory
 W-07790a2d96,Baire-measurable regularization on comeagre G-delta subspaces,核心,集合论,Lean 4,palomar,1,palomar:PALOMAR-2026-10-28-000029,https://github.com/Arthur742Ramos/Math-Formalization/tree/cd0eda5641493e1cbfe3801a8f1cd3ec8f32b3fc/topology/baire-measurable-regularization
 W-4d23bbcf23,Baire-measurable rigidity of the truth-table degrees,核心,可计算性/递归论,Lean 4,leanpool,1,leanpool:truth-table-rigidity,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/TruthTableRigidity
@@ -160,6 +164,7 @@ W-1631ca7149,Continuum hypothesis independence: a Flypitch reproduction,核心,�
 W-d6997abc09,Coq Library for First-Order Logic,核心,一般逻辑（命题/一阶/高阶逻辑）; 证明论; 模型论,Rocq/Coq,rocq,1,rocq:uds-psl/coq-library-fol,https://github.com/uds-psl/coq-library-fol/tree/rocq-9.0/theories
 W-b3079d8ea1,Coq Library of Synthetic Computability,核心,可计算性/递归论; 构造数学/反推数学,Rocq/Coq,rocq,1,rocq:uds-psl/coq-synthetic-computability,https://github.com/uds-psl/coq-synthetic-computability/tree/main/theories
 W-c4561f16ab,Coq Library of Undecidability Proofs,核心,可计算性/递归论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:uds-psl/coq-library-undecidability,https://github.com/uds-psl/coq-library-undecidability/tree/rocq-9.2/theories
+W-b1e57af679,Coq-BB5：BB(5) 的 Coq 证明,核心,可计算性/递归论,Rocq/Coq,arxiv; googology,2,arxiv:2509.12337; googology:ccz181078/Coq-BB5,https://github.com/ccz181078/Coq-BB5
 W-a0819b2069,Coq-BBB4：Coq/Rocq：BB(4) 拟停机（Beeping Busy Beaver）机器检查,核心,可计算性/递归论,Rocq/Coq,github-search,1,github-search:carrino/Coq-BBB4,https://github.com/carrino/Coq-BBB4
 W-ad260140c3,Coq-HoTT Axioms,核心,同伦类型论/单值基础; 数学基础/形式系统元理论,Rocq/Coq,coq-hott,1,coq-hott:theories/Axioms,https://github.com/HoTT/Coq-HoTT/tree/master/theories/Axioms
 W-4c4c59ee75,Coq-HoTT Basics,核心,同伦类型论/单值基础; 类型论,Rocq/Coq,coq-hott,1,coq-hott:theories/Basics,https://github.com/HoTT/Coq-HoTT/tree/master/theories/Basics
@@ -214,7 +219,6 @@ W-bafd0afcc1,Density elimination for weakly commutative pseudo-uninorm logic: a 
 W-3780653912,Depth-labeled interpolation and substitution in Sacchetti's modal logics,核心,一般逻辑（命题/一阶/高阶逻辑）; 证明论,Lean 4,palomar,1,palomar:PALOMAR-2026-10-16-000009,https://github.com/JD-Jones-ASES/modal-depth/tree/8c5fc2afd424a0fc593c97031ada788befdc5b10
 W-c76af30377,Derivatives of Logical Formulas,核心,一般逻辑（命题/一阶/高阶逻辑）; 可计算性/递归论,Isabelle/HOL,afp,1,afp:Formula_Derivatives,https://www.isa-afp.org/browser_info/current/AFP/Formula_Derivatives/
 W-265012032d,Descriptive counting complexity and parsimonious completeness of #SAT,核心,模型论,Lean 4,leanpool,1,leanpool:descriptive-counting,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/DescriptiveCounting
-W-b1e57af679,Determination of the fifth Busy Beaver value,核心,可计算性/递归论,Rocq/Coq,arxiv,1,arxiv:2509.12337,
 W-c600d61794,Di- is for Directed: First-Order Directed Type Theory via Dinaturality,核心,类型论; 范畴逻辑/拓扑斯,Agda,arxiv,1,arxiv:2409.10237,
 W-34fd3fb4f2,"DialogueTreesHeight — dialogue trees of System T have height below epsilon_0, sharp",核心,证明论; 构造数学/反推数学,Agda,github-search,1,github-search:martinescardo/DialogueTreesHeight,https://github.com/martinescardo/DialogueTreesHeight
 W-64759a13f6,Diophantine Equations and the DPRM Theorem,核心,可计算性/递归论,Isabelle/HOL,afp,1,afp:DPRM_Theorem,https://www.isa-afp.org/browser_info/current/AFP/DPRM_Theorem/
@@ -295,6 +299,7 @@ W-89646c9fde,From Abstract to Concrete Gödel's Incompleteness Theorems—Part I
 W-38190d6738,FrontierMath Ramsey Hypergraphs,核心,集合论,Lean 4,leanpool,1,leanpool:frontiermath-open-hypergraphs,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/FrontierMathOpenHypergraphs
 W-8cf11b020c,Full beta lambda calculus and finite Turing machine computability,核心,λ演算/组合子逻辑,Lean 4,palomar,1,palomar:PALOMAR-2026-11-01-000026,https://github.com/Arthur742Ramos/Math-Formalization/tree/0160b1ea1af92434ad40e27f2fe84e4ea837a026/lambda-turing
 W-4878541cb1,Full beta normal-order normalization for untyped lambda terms,核心,λ演算/组合子逻辑,Lean 4,palomar,1,palomar:PALOMAR-2026-11-03-000014,https://github.com/Arthur742Ramos/Math-Formalization/tree/dacdaecaca4acb9927ad803bed44a6060731f80b/lambda-normal-order
+W-1e9c0a2964,FullMarkedBLP：I2 下普通完整标记 BLP 的自然截断良序,核心,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/FullMarkedBLP,https://github.com/EgoFakeFantasy/FullMarkedBLP/tree/832af28724c9897dfaf56248de662aee7b5a9b79
 W-d1543919c2,Gaia (Bourbaki in Coq),核心,集合论; 数学基础/形式系统元理论,Rocq/Coq,rocq,1,rocq:coq-community/gaia,https://github.com/coq-community/gaia
 W-95a5d770b8,Gamma0 (draft),核心,证明论,Rocq/Coq,rocq,1,rocq:coq-community/hydra-battles/ordinals/Gamma0,https://github.com/coq-community/hydra-battles/tree/master/theories/ordinals/Gamma0
 W-efd1c8bca8,General Construction of Strict Models in HoTT,核心,同伦类型论/单值基础; 类型论,Rocq/Coq,arxiv,1,arxiv:2610.28370,
@@ -303,6 +308,9 @@ W-117d106c94,Generic ergodicity and non-smoothness of E₀,核心,集合论,Lean
 W-6a194d78e5,Global Choice without Excluded Middle in Dependent Type Theory,核心,类型论; 构造数学/反推数学,Rocq/Coq; Lean 4,aixiv,1,aixiv:2610.02826,
 W-2eebdb33a1,Global completeness of one-sorted definedness-free matching logic,核心,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,leanpool; prove2me,2,leanpool:matching-logic-completeness; prove2me:Global_completeness_for_closed_one-sorted_definedness-free_matching_logic,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/MatchingLogic; https://prove2.me/missions/Global_completeness_for_closed_one-sorted_definedness-free_matching_logic
 W-d039bd85fc,Goedel's Completeness Theorem,核心,一般逻辑（命题/一阶/高阶逻辑）; 模型论,Mizar,mizar,1,mizar:GOEDELCP,https://mizar.uwb.edu.pl/version/current/html/goedelcp.html
+W-ae68376a60,Goodstein（Jxxxx-2001）：MK 集合论中的 Goodstein 定理,核心,证明论; 集合论,Rocq/Coq,googology,1,googology:Jxxxx-2001/Goodstein,https://github.com/Jxxxx-2001/Goodstein
+W-cd587d5939,Goodstein（WilliamAngus）：Goodstein 定理,核心,证明论,Lean 4,googology,1,googology:WilliamAngus/Goodstein,https://github.com/WilliamAngus/Goodstein
+W-f72e7c2e4a,Googology（choukh）：Coq 中的大数与大序数,核心,证明论,Rocq/Coq,googology,1,googology:choukh/Googology,https://github.com/choukh/Googology
 W-6966f7abf0,Grothendieck Universes,核心,集合论,Mizar,mizar,1,mizar:CLASSES3,https://mizar.uwb.edu.pl/version/current/html/classes3.html
 W-2c4d4c0d9d,Grothendieck universes,核心,集合论,Lean 4,leanpool,1,leanpool:grothendieck-universes,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/GrothendieckUniverses
 W-1ec96d5161,Ground Zero (Lean 4 HoTT),核心,同伦类型论/单值基础; 类型论,Lean 4,type-theory-libs,1,type-theory-libs:forked-from-1kasper/ground_zero,https://github.com/forked-from-1kasper/ground_zero
@@ -337,13 +345,16 @@ W-16461fb6e7,HoTT-Agda,核心,同伦类型论/单值基础; 类型论,Agda,type-
 W-0bbf7ab063,HoTT-UF-Agda-Lecture-Notes — Introduction to univalent foundations with Agda (literate Agda),核心,同伦类型论/单值基础; 类型论,Agda,github-search,1,github-search:martinescardo/HoTT-UF-Agda-Lecture-Notes,https://github.com/martinescardo/HoTT-UF-Agda-Lecture-Notes
 W-8adcf64dd7,HoTTLean,核心,同伦类型论/单值基础; 类型论; 范畴逻辑/拓扑斯,Lean 4,type-theory-libs,1,type-theory-libs:sinhp/HoTTLean,https://github.com/sinhp/HoTTLean
 W-1e1eb264f3,Hydra Battles and Co.,核心,证明论; 数学基础/形式系统元理论; 集合论,Rocq/Coq,rocq,1,rocq:coq-community/hydra-battles,https://github.com/coq-community/hydra-battles/tree/master/theories
+W-1690cb4473,Hydra（DmxLarchey）：九头蛇游戏终止,核心,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Hydra,https://github.com/DmxLarchey/Hydra
 W-82533cacbc,Hyperfiniteness of Borel actions of groups locally of finite Hirsch length,核心,集合论,Lean 4,prove2me,1,prove2me:Hyperfiniteness_of_Borel_actions_of_groups_locally_of_finite_Hirsch_length,https://prove2.me/missions/Hyperfiniteness_of_Borel_actions_of_groups_locally_of_finite_Hirsch_length
 W-4344aa65ce,I3-334 conditional independence from ZFC + I3,核心,证明论; 可计算性/递归论,Lean 4,palomar,1,palomar:PALOMAR-2026-11-24-000002,https://github.com/jamesyc/BusyBeaver/tree/e71174d78877133222a7784fa371ced827fa6aca/I3-334
+W-c5faa6bddd,IBLP-Wellfoundedness：I3 → IBLP 原始展开树良基,核心,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/IBLP-Wellfoundedness,https://github.com/EgoFakeFantasy/IBLP-Wellfoundedness/tree/34fb7ee1987fc4598b0ad396dbc405844e8a56a3
 W-7cdab52625,Implementing the Goodstein Function in λ-Calculus,核心,λ演算/组合子逻辑; 可计算性/递归论,Isabelle/HOL,afp,1,afp:Goodstein_Lambda,https://www.isa-afp.org/browser_info/current/AFP/Goodstein_Lambda/
 W-56429d3d45,Impredicativity in Linear Dependent Type Theory,核心,类型论,Rocq/Coq,arxiv,1,arxiv:2602.08846,
 W-6b093205fb,Increasing and Continuous Ordinal Sequences,核心,集合论,Mizar,mizar,1,mizar:ORDINAL4,https://mizar.uwb.edu.pl/version/current/html/ordinal4.html
 W-b1bb6275ce,"Inductive Grounded Arithmetic: Goodstein, the Hydra, and Γ0",核心,证明论,Isabelle（逻辑未区分）,arxiv,1,arxiv:2610.34548,
 W-e6b5388ca5,Infinitary logic and countable model theory,核心,模型论; 集合论,Lean 4,leanpool,1,leanpool:infinitary-logic,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/InfinitaryLogic
+W-ce09f4c7b7,InfinitaryCombinatorics：Lean 4 无穷组合基础库,核心,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/InfinitaryCombinatorics,https://github.com/EgoFakeFantasy/InfinitaryCombinatorics/tree/0281fcb2ad562376d0752b613ef3dfe075825ed0
 W-12ec4f0387,Injective padding and one-one completeness for closed lambda programs,核心,λ演算/组合子逻辑,Lean 4,palomar,1,palomar:PALOMAR-2026-11-03-000003,https://github.com/Arthur742Ramos/Math-Formalization/tree/93651789770ea5ed0501ccc5e04b5cd28dffcd04/lambda-oneone
 W-a14a87778b,Integration in algebraically closed valued fields,核心,模型论,Lean 4,palomar,1,palomar:PALOMAR-2026-11-17-000005,https://github.com/daviddhilbert/integration-in-ACVF/tree/cd36b96fe5f8c662950875a9edc646ad6290f28a
 W-da8594093d,"Internal Languages for Thin Epsilon-Hyperdoctrines: Soundness, Completeness, and Rocq Formalization",核心,非经典逻辑（模态/直觉主义/多值/时序等）; 范畴逻辑/拓扑斯,Rocq/Coq,arxiv,1,arxiv:2610.15080,https://github.com/mozow01/HyperLogic/tree/8d86e202886016097db383f932bc00a7f22c1cc0
@@ -370,6 +381,7 @@ W-d13a9fb0eb,Kuratowski - Zorn Lemma,核心,集合论,Mizar,mizar,1,mizar:ORDERS
 W-5eba1a5dd5,LabelledSystem：Lean 4 中模态逻辑的标签演算,核心,非经典逻辑（模态/直觉主义/多值/时序等）; 证明论,Lean 4,github-search,1,github-search:FormalizedFormalLogic/LabelledSystem,https://github.com/FormalizedFormalLogic/LabelledSystem
 W-9de8c3886b,Lambda-calculus problems (LambdaCalculus),核心,λ演算/组合子逻辑; 可计算性/递归论,Rocq/Coq,rocq,1,rocq:uds-psl/coq-library-undecidability/LambdaCalculus,https://github.com/uds-psl/coq-library-undecidability/tree/rocq-9.2/theories/LambdaCalculus
 W-48c45e02db,Large model constructions for second-order ZF (CPP 2018 Coq code),核心,集合论; 数学基础/形式系统元理论,Rocq/Coq,rocq,1,rocq:saarland/cpp18-sets,https://www.ps.uni-saarland.de/extras/cpp18-sets/
+W-774ddfaae7,LaverTable：Laver 函数的增长（以 I3 为前提）,核心,集合论; 可计算性/递归论,Lean 4,googology,1,googology:frenzymath/LaverTable,https://github.com/frenzymath/LaverTable
 W-5669a462e9,Lean4Lean,核心,类型论; 数学基础/形式系统元理论,Lean 4,lean-ecosystem; type-theory-libs,2,lean-ecosystem:digama0/lean4lean; type-theory-libs:digama0/lean4lean,https://github.com/digama0/lean4lean
 W-b825d4bf33,LeanIMT：Lean 中的内模型论,核心,集合论,Lean 4,github-search,1,github-search:JSMassmann/LeanIMT,https://github.com/JSMassmann/LeanIMT
 W-f8c46c0690,Lentil: Temporal Logic of Actions in Lean 4,核心,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,leanpool,1,leanpool:lentil,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/Lentil
@@ -461,6 +473,7 @@ W-1a27abceff,Nonhalting and ZF-independence for a 207-state Turing machine,核�
 W-cf0c715464,Notes on Gödel's and Scott's Variants of the Ontological Argument (Isabelle/HOL dataset),核心,哲学逻辑; 非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Notes_On_Goedels_Ontological_Argument,https://www.isa-afp.org/browser_info/current/AFP/Notes_On_Goedels_Ontological_Argument/
 W-659b1cc59d,NumberTheory/Dioph：Diophantine 集与 Matiyasevic,核心,可计算性/递归论,Lean 4,mathlib,1,mathlib:Mathlib/NumberTheory/Dioph,https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/NumberTheory/Dioph.lean
 W-f2cfc7d288,Numerical refinement and equivalence of closed lambda programs,核心,λ演算/组合子逻辑,Lean 4,palomar,1,palomar:PALOMAR-2026-11-02-000001,https://github.com/Arthur742Ramos/Math-Formalization/tree/9751493be3434d199e334f6283b2bbb2d1855f7f/lambda-refinement
+W-fbb635af0a,OCF（SanukiMiyatsuko）：序数坍缩函数的良基性,核心,证明论; 集合论,Lean 4,googology,1,googology:SanukiMiyatsuko/OCF,https://github.com/SanukiMiyatsuko/OCF
 W-9edf900396,OTT — observational type theory as an Agda library,核心,类型论,Agda,github-search,1,github-search:effectfully/OTT,https://github.com/effectfully/OTT
 W-f2a9ef13c7,On Powers of Cardinals,核心,集合论,Mizar,mizar,1,mizar:CARD_5,https://mizar.uwb.edu.pl/version/current/html/card_5.html
 W-20562a47c3,On Some Equivalents of Well-foundedness,核心,集合论,Mizar,mizar,1,mizar:WELLFND1,https://mizar.uwb.edu.pl/version/current/html/wellfnd1.html
@@ -477,11 +490,15 @@ W-d48cdeda6a,Ordinal Arithmetics,核心,集合论,Mizar,mizar,1,mizar:ORDINAL3,h
 W-645b6b4436,Ordinal Partitions,核心,集合论,Isabelle/HOL,afp,1,afp:Ordinal_Partitions,https://www.isa-afp.org/browser_info/current/AFP/Ordinal_Partitions/
 W-d4b9288460,Ordinal notations,核心,证明论; 集合论,Rocq/Coq,rocq,1,rocq:coq-community/hydra-battles/ordinals/OrdinalNotations,https://github.com/coq-community/hydra-battles/tree/master/theories/ordinals/OrdinalNotations
 W-dad68ca46d,Ordinal-Number：Coq：序数的形式化,核心,集合论,Rocq/Coq,github-search,1,github-search:Jxxxx-2001/Ordinal-Number,https://github.com/Jxxxx-2001/Ordinal-Number
+W-c40b7898fe,OrdinalAnalysis：Lean 4 中的 Peano 算术序数分析,核心,证明论,Lean 4; Rocq/Coq; Agda,googology,3,googology:MaxWellApexLab/OrdinalAnalysis; googology:aarondroidbryce/Gentzen; googology:coquand/agda-ordinal-analysis-id1,https://github.com/MaxWellApexLab/OrdinalAnalysis; https://github.com/aarondroidbryce/Gentzen; https://github.com/coquand/agda-ordinal-analysis-id1
+W-9fb3b5749f,OrdinalNotations：三种 ε₀ 以下序数记号的等价（Cubical Agda）,核心,证明论; 构造数学/反推数学,Agda,googology,1,googology:cj-xu/OrdinalNotations,https://github.com/cj-xu/OrdinalNotations
 W-1cbc9e3b71,Ordinals and Cardinals,核心,集合论,Isabelle/HOL,afp,1,afp:Ordinals_and_Cardinals,https://www.isa-afp.org/browser_info/current/AFP/Ordinals_and_Cardinals/
 W-9c72622250,Ordinal：Coq：序数及其运算与性质,核心,集合论,Rocq/Coq,github-search,1,github-search:imaxw/Ordinal,https://github.com/imaxw/Ordinal
 W-9426de737e,PCF Theory,核心,集合论,Lean 4,leanpool,1,leanpool:pcf-theory,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/PCFTheory
+W-d0d6055b38,PCFAlephOmega4：Shelah 的 PCF 上界 2^ℵ_ω < ℵ_{ω_4},核心,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/PCFAlephOmega4,https://github.com/EgoFakeFantasy/PCFAlephOmega4/tree/1425aaf31aa9168ccbde6a41bcf5a7d2302f4b1b
 W-f2eb92f36d,PCUIC metatheory,核心,类型论; λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:MetaRocq/metarocq/pcuic,https://github.com/MetaRocq/metarocq/tree/9.1/pcuic
 W-38906772d6,POPLmark Challenge Via de Bruijn Indices,核心,λ演算/组合子逻辑; 类型论,Isabelle/HOL,afp,1,afp:POPLmark-deBruijn,https://www.isa-afp.org/browser_info/current/AFP/POPLmark-deBruijn/
+W-4cd13e4602,PPAC-Formalization：划分原理不蕴含选择公理（移植到 YesMetaZFC）,核心,集合论; 模型论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/PPAC-Formalization,https://github.com/EgoFakeFantasy/PPAC-Formalization/tree/85c1f6322be6372ab94f9fd44488810af2f32626
 W-d415f6d86c,Pairwise rigidity of principal upper cones of Turing degrees,核心,可计算性/递归论,Lean 4,leanpool; palomar,2,leanpool:turing-cone-rigidity; palomar:PALOMAR-2026-11-09-000019,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/TuringConeRigidity; https://github.com/bjoernkjoshanssen/tt-auto/tree/99621af8867a5d272b16eb1454a15f59fb43e9ea
 W-dd44af9c08,Paraconsistency,核心,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Paraconsistency,https://www.isa-afp.org/browser_info/current/AFP/Paraconsistency/
 W-7989b6fc89,Parallelism and Adaptivity in Student-Teacher Witnessing,核心,证明论; 计算复杂性/证明复杂性,Lean 4,prove2me,1,prove2me:Parallelism_and_Adaptivity_in_Student-Teacher_Witnessing,https://prove2.me/missions/Parallelism_and_Adaptivity_in_Student-Teacher_Witnessing
@@ -515,6 +532,7 @@ W-0c6de4a671,QED-E095: First-order convergence law for random Latin squares,核�
 W-e103150c78,"QED-E127: Two colours, sums of at most two: does every solution compute the halting problem?",核心,可计算性/递归论,Lean 4,prove2me,1,"prove2me:QED-E127:_Two_colours,_sums_of_at_most_two:_does_every_solution_compute_the_halting_problem?",https://prove2.me/missions/QED-E127%3A_Two_colours%2C_sums_of_at_most_two%3A_does_every_solution_compute_the_halting_problem%3F
 W-de721e438a,QIITOrd — QIIT Brouwer-tree ordinals in Cubical Agda,核心,类型论; 集合论; 同伦类型论/单值基础,Agda,arxiv; github-search,2,arxiv:2208.03844; github-search:BedrockInstitute/QIITOrd,https://github.com/BedrockInstitute/QIITOrd
 W-61108c388b,Quantifier Elimination for Linear Arithmetic,核心,一般逻辑（命题/一阶/高阶逻辑）; 模型论,Isabelle/HOL,afp,1,afp:LinearQuantifierElim,https://www.isa-afp.org/browser_info/current/AFP/LinearQuantifierElim/
+W-511e594421,RankElementarity：秩初等包含的无界反射,核心,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/RankElementarity,https://github.com/EgoFakeFantasy/RankElementarity/tree/026f360d90bbd538a39f152d051b2b9b54227240
 W-ffbfe673af,Recursion Theorem in ZF,核心,集合论,Isabelle/ZF,afp,1,afp:Recursion-Addition,https://www.isa-afp.org/browser_info/current/AFP/Recursion-Addition/
 W-8885f36d60,Recursion Theory I,核心,可计算性/递归论,Isabelle/HOL,afp,1,afp:Recursion-Theory-I,https://www.isa-afp.org/browser_info/current/AFP/Recursion-Theory-I/
 W-54c627d053,Recursion and effective inseparability for closed lambda programs,核心,λ演算/组合子逻辑,Lean 4,palomar,1,palomar:PALOMAR-2026-11-03-000002,https://github.com/Arthur742Ramos/Math-Formalization/tree/0d60a72299f83786929a45a29a2ddc2dba921572/lambda-recursion
@@ -728,9 +746,16 @@ W-6e09c64768,agda-unimath src/trees,核心,类型论; 集合论,Agda,agda-unimat
 W-e1ce898e28,agda-unimath src/type-theories,核心,类型论; 范畴逻辑/拓扑斯,Agda,agda-unimath,1,agda-unimath:src/type-theories,https://github.com/UniMath/agda-unimath/tree/master/src/type-theories
 W-e6aaf7410a,agda-veblen — Veblen function in Agda,核心,证明论; 类型论,Agda,github-search,1,github-search:choukh/agda-veblen,https://github.com/choukh/agda-veblen
 W-9645c0a535,arend-lib,核心,同伦类型论/单值基础; 类型论; 构造数学/反推数学,Arend,type-theory-libs,1,type-theory-libs:JetBrains/arend-lib,https://github.com/JetBrains/arend-lib
+W-e42a08486d,bbchallenge-discoveries：Busy Beaver 若干结果,核心,可计算性/递归论,Rocq/Coq,googology,1,googology:Yeyito777/bbchallenge-discoveries,https://github.com/Yeyito777/bbchallenge-discoveries
+W-ab2a3da75c,bms-elem-pattern：BM4 停机,核心,证明论,Lean 4,googology,1,googology:koteitan/bms-elem-pattern,https://github.com/koteitan/bms-elem-pattern
+W-f9a371e9ce,bms-rathjen：BMS ↔ Rathjen 序数坍缩函数,核心,证明论,Lean 4,googology,1,googology:koteitan/bms-rathjen,https://github.com/koteitan/bms-rathjen
 W-40334ca974,bonak — indexed construction of semi-simplicial and semi-cubical sets,核心,同伦类型论/单值基础; 类型论,Rocq/Coq,github-search,1,github-search:artagnon/bonak,https://github.com/artagnon/bonak
 W-747f0f2b99,boolean-scott-spectral-gaps：Boolean 代数的 Scott 秩谱间隙（Lean 形式化）,核心,模型论,Lean 4,github-search,1,github-search:SerafimBatzoglou/boolean-scott-spectral-gaps,https://github.com/SerafimBatzoglou/boolean-scott-spectral-gaps
+W-6971c883c4,btbms-formalization：BTBMS 良序,核心,证明论; 集合论,Lean 4,googology,1,googology:zball-bz/btbms-formalization,https://github.com/zball-bz/btbms-formalization
+W-c4e9ecc17a,busy-beaver-7：BB(7) 剩余机器不停机证明,核心,可计算性/递归论,Rocq/Coq,googology,1,googology:visvirial/busy-beaver-7,https://github.com/visvirial/busy-beaver-7
+W-a26e9a263e,busycoq：Busy Beaver 不停机证书的 Coq 验证,核心,可计算性/递归论,Rocq/Coq,googology,1,googology:meithecatte/busycoq,https://github.com/meithecatte/busycoq
 W-f60f735556,church-rosser — Church-Rosser theorem for untyped lambda calculus,核心,λ演算/组合子逻辑,Agda,github-search,1,github-search:iwilare/church-rosser,https://github.com/iwilare/church-rosser
+W-8224ff9f5c,column-ordinal-notations-hzy：列式序数记号良序,核心,证明论,Lean 4,googology,1,googology:hzyhhzy/column-ordinal-notations-hzy,https://github.com/hzyhhzy/column-ordinal-notations-hzy
 W-a2ad30c92e,combinator-nbe — NbE of simply typed combinators,核心,λ演算/组合子逻辑; 类型论,Agda,github-search,1,github-search:Trebor-Huang/combinator-nbe,https://github.com/Trebor-Huang/combinator-nbe
 W-e641a44887,computable-analysis,核心,可计算性/递归论,Lean 4,leanpool,1,leanpool:candidate-computable-analysis,
 W-32b7caf6b0,computable-model-theory：Lean 4 中的有效一阶模型论,核心,模型论; 可计算性/递归论,Lean 4,github-search,1,github-search:cameronfreer/computable-model-theory,https://github.com/cameronfreer/computable-model-theory
@@ -754,6 +779,7 @@ W-f7fbb11e9c,cubicaltt,核心,同伦类型论/单值基础; 类型论,cubicaltt,
 W-c0ccec7e41,"cwfs — categories with families, set model, unityped CwFs",核心,类型论; 范畴逻辑/拓扑斯,Agda,github-search,1,github-search:ben-dickinson01/cwfs,https://github.com/ben-dickinson01/cwfs
 W-e29cd44379,definable-saturated,核心,模型论; 集合论,Lean 4,palomar,1,palomar:PALOMAR-2026-09-19-000005,https://github.com/elliotglazer/definable-saturated/tree/e683bba9e758323b43dd1d6206ed2f6fc9510f06
 W-7ae8526f4b,dependent-type-theory-syntax — raw syntax of dependent type theories in Agda,核心,类型论,Agda,github-search,1,github-search:andrejbauer/dependent-type-theory-syntax,https://github.com/andrejbauer/dependent-type-theory-syntax
+W-5ecd9bc758,dh-bms-wf-formal：DH 的 BM4 良基性证明,核心,证明论,Lean 4,googology,1,googology:koteitan/dh-bms-wf-formal,https://github.com/koteitan/dh-bms-wf-formal
 W-a4853f27ef,dinaturality — first-order directed type theory via dinaturality (POPL 2026),核心,类型论; 范畴逻辑/拓扑斯,Agda,github-search,1,github-search:iwilare/dinaturality,https://github.com/iwilare/dinaturality
 W-616dc0d457,ett-to-itt — translation from extensional to intensional type theory (Coq),核心,类型论,Rocq/Coq,github-search,1,github-search:TheoWinterhalter/ett-to-itt,https://github.com/TheoWinterhalter/ett-to-itt
 W-3e19606146,ett-to-wtt — translation from extensional to weak type theory (Coq),核心,类型论,Rocq/Coq,github-search,1,github-search:TheoWinterhalter/ett-to-wtt,https://github.com/TheoWinterhalter/ett-to-wtt
@@ -767,6 +793,8 @@ W-d581ee22d2,gluetn — normalization for Goedel's System T by glueing,核心,λ
 W-50bfbab60b,godel-loeb,核心,非经典逻辑（模态/直觉主义/多值/时序等）,Lean 4,leanpool,1,leanpool:candidate-godel-loeb,
 W-7584de466f,godel：Coq：Gödel 式算术化与第一不完全性定理,核心,证明论; 可计算性/递归论,Rocq/Coq,github-search,1,github-search:VincentSe/godel,https://github.com/VincentSe/godel
 W-2e090e1bdf,goodstein-independence：Kirby–Paris 定理,核心,证明论; 数学基础/形式系统元理论,Lean 4,lean-ecosystem,1,lean-ecosystem:FormalizedFormalLogic/goodstein-independence,https://github.com/FormalizedFormalLogic/goodstein-independence
+W-41c3833e3e,googology-lean：BMS 停机性,核心,证明论,Lean 4,googology,1,googology:koteitan/googology-lean,https://github.com/koteitan/googology-lean
+W-7a0a812443,googology（ccz181078）：Coq 中的增长层级与序数坍缩函数,核心,证明论,Rocq/Coq,googology,1,googology:ccz181078/googology,https://github.com/ccz181078/googology
 W-e1e5907571,"graded-type-theory — graded modal type theory with erasure, universes and logical relations",核心,类型论,Agda,github-search,1,github-search:graded-type-theory/graded-type-theory,https://github.com/graded-type-theory/graded-type-theory
 W-d9f7462eb3,ground_zero — Lean 4 HoTT library (archived),核心,同伦类型论/单值基础; 类型论,Lean 4,github-search,1,github-search:rzrn/ground_zero,https://github.com/rzrn/ground_zero
 W-5cc07ece63,hilbert10：Lean 4/Mathlib 中的 DPRM 定理与 Hilbert 第十问题,核心,可计算性/递归论,Lean 4,github-search,1,github-search:cameronfreer/hilbert10,https://github.com/cameronfreer/hilbert10
@@ -779,10 +807,12 @@ W-7d804136e5,intuitionistic-normalization — intuitionistic model constructions
 W-4240680df8,isabelle-gst：Isabelle/HOL：广义集合论（GST）,核心,集合论; 数学基础/形式系统元理论,Isabelle（逻辑未区分）,github-search,1,github-search:ultra-group/isabelle-gst,https://github.com/ultra-group/isabelle-gst
 W-7d9ebb2376,iset.mm: Intuitionistic Logic Explorer (IZF/CZF),核心,非经典逻辑（模态/直觉主义/多值/时序等）; 构造数学/反推数学; 集合论,Metamath,metamath,1,metamath:iset.mm,https://us.metamath.org/ileuni/mmil.html
 W-c29d3b2643,"kitcat — experimental univalent library for proof theory, category theory and CS",核心,同伦类型论/单值基础; 范畴逻辑/拓扑斯,Agda,github-search,1,github-search:biocini/kitcat,https://github.com/biocini/kitcat
+W-ab40170088,kp-1y-well-ordering：KPω 中的 1-Y 良序推导,核心,证明论; 集合论,Lean 4,googology,1,googology:zball-bz/kp-1y-well-ordering,https://github.com/zball-bz/kp-1y-well-ordering
 W-e81ff67502,lean-constructible-universe：Lean 4 中的可构造宇宙 L 及其 ZFC 模型,核心,集合论,Lean 4,github-search,1,github-search:05-02-07/lean-constructible-universe,https://github.com/05-02-07/lean-constructible-universe
 W-fee9e7fc80,lean-descriptive-set-theory：Lean 4/Mathlib 中的描述集合论,核心,集合论,Lean 4,github-search,1,github-search:Hilbert-beinghappy/lean-descriptive-set-theory,https://github.com/Hilbert-beinghappy/lean-descriptive-set-theory
 W-15309a862c,lean-logic-formalization：Lean 4 中 van den Dries《Logic Notes》的形式化,核心,一般逻辑（命题/一阶/高阶逻辑）; 模型论,Lean 4,github-search,1,github-search:a2435191/lean-logic-formalization,https://github.com/a2435191/lean-logic-formalization
 W-8ae86969e3,lean-modal-logic：模态逻辑 K 与 S5 的可靠性与完备性,核心,非经典逻辑（模态/直觉主义/多值/时序等）,Lean 4,lean-ecosystem; leanpool,2,lean-ecosystem:jamesj64/lean-modal-logic; leanpool:candidate-lean-modal-logic,https://github.com/jamesj64/lean-modal-logic
+W-fd5345746a,lean-ordinal-analysis：ε₀ 与 Γ₀ 的可执行记号,核心,证明论,Lean 4,googology,1,googology:SteveWmoc/lean-ordinal-analysis,https://github.com/SteveWmoc/lean-ordinal-analysis
 W-e45341eb4e,lean4-modallogic：Lean 4 中的模态逻辑与 Gödel/Löb,核心,证明论; 非经典逻辑（模态/直觉主义/多值/时序等）,Lean 4,github-search,1,github-search:SnO2WMaN/lean4-modallogic,https://github.com/SnO2WMaN/lean4-modallogic
 W-04a9c571bb,lean4-test-free-pdl-no-interpolation：Lean 4：无测试 PDL 不具 Craig 插值性,核心,非经典逻辑（模态/直觉主义/多值/时序等）,Lean 4,github-search,1,github-search:m4lvin/lean4-test-free-pdl-no-interpolation,https://github.com/m4lvin/lean4-test-free-pdl-no-interpolation
 W-9b30c448ba,local-comp — local computation rules in type theory,核心,类型论,Rocq/Coq,github-search,1,github-search:TheoWinterhalter/local-comp,https://github.com/TheoWinterhalter/local-comp
@@ -801,9 +831,15 @@ W-3b5f696f3a,nbe-weak-systemt — NbE for System T with combinatory weak convers
 W-84ccd84f62,nf.mm: New Foundations Explorer (Quine's NF),核心,集合论; 数学基础/形式系统元理论,Metamath,metamath,1,metamath:nf.mm,https://us.metamath.org/nfeuni/mmnf.html
 W-9575437e8f,no-exactly-three-dlo-lean：Lean 4 形式化：无集合恰好带有三个可数稠密线性序,核心,集合论; 模型论,Lean 4,github-search,1,github-search:lioristhmus/no-exactly-three-dlo-lean,https://github.com/lioristhmus/no-exactly-three-dlo-lean
 W-9cc6a1abb1,no-exactly-two-dlo-lean：Lean 4 形式化：无集合恰好带有两个可数稠密线性序,核心,集合论; 模型论,Lean 4,github-search,1,github-search:lioristhmus/no-exactly-two-dlo-lean,https://github.com/lioristhmus/no-exactly-two-dlo-lean
+W-7126a6f819,ocf-mahlo：弱 Mahlo 序数坍缩记号的良基性,核心,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/ocf-mahlo-cardinal-approach-06fa6f,https://github.com/SanukiMiyatsuko/ocf-mahlo-cardinal-approach-06fa6f
+W-a64b58f911,omega-Y-Well-Ordering-Lean：ω-Y 序列良序,核心,证明论,Lean 4,googology,1,googology:Phyrion1343/omega-Y-Well-Ordering-Lean,https://github.com/Phyrion1343/omega-Y-Well-Ordering-Lean
 W-1730934a30,ordinal-notation,核心,集合论,Lean 4,leanpool,1,leanpool:candidate-ordinal-notation,
+W-ef83e16448,ordinal-notation：Agda 中 Brouwer 序数、Veblen 与 Buchholz 记号,核心,证明论,Agda,googology,1,googology:hyperpolymath/ordinal-notation,https://github.com/hyperpolymath/ordinal-notation
+W-ad20590ddf,ordinals：Coq 中的大序数与序数记号,核心,证明论; 集合论,Rocq/Coq,googology,1,googology:robdockins/ordinals,https://github.com/robdockins/ordinals
 W-a85770b0d2,polynomial-model — polynomial model of MLTT with game semantics,核心,类型论; 范畴逻辑/拓扑斯,Agda,github-search,1,github-search:AndrasKovacs/polynomial-model,https://github.com/AndrasKovacs/polynomial-model
 W-daca502838,principia-mathematica-lean：Lean 4 中《Principia Mathematica》第一卷的深嵌入,核心,数学基础/形式系统元理论; 一般逻辑（命题/一阶/高阶逻辑）,Lean 4,github-search,1,github-search:willmcginnis/principia-mathematica-lean,https://github.com/willmcginnis/principia-mathematica-lean
+W-5dc7575bea,prss-proof：原始序列系统停机,核心,证明论,Isabelle/HOL,googology,1,googology:koteitan/prss-proof,https://github.com/koteitan/prss-proof
+W-aaaff187e4,pss-proof：Pair 序列系统停机,核心,证明论,Isabelle/HOL; Lean 4,googology,1,googology:koteitan/pss-proof,https://github.com/koteitan/pss-proof
 W-cc04696ae9,ql.mm: Quantum Logic Explorer (orthomodular lattices),核心,代数逻辑; 非经典逻辑（模态/直觉主义/多值/时序等）,Metamath,metamath,1,metamath:ql.mm,https://us.metamath.org/qleuni/mmql.html
 W-8edb853e0b,realizability — realizability in univalent type theory,核心,构造数学/反推数学; 范畴逻辑/拓扑斯,Agda,github-search,1,github-search:rahulc29/realizability,https://github.com/rahulc29/realizability
 W-c542d568f3,redtt (library/),核心,同伦类型论/单值基础; 类型论,redtt,type-theory-libs,1,type-theory-libs:RedPRL/redtt,https://github.com/RedPRL/redtt
@@ -846,11 +882,16 @@ W-7ac63ae842,system-F — polymorphic lambda calculus and parametricity in Coq,�
 W-6a2ec0fd1b,system-f-omega — System F-omega normalization by hereditary substitution,核心,λ演算/组合子逻辑; 类型论,Agda,github-search,1,github-search:AndrasKovacs/system-f-omega,https://github.com/AndrasKovacs/system-f-omega
 W-73bfcea3fb,takahashi-factorization — factorization via Takahashi's method,核心,λ演算/组合子逻辑,Rocq/Coq,github-search,1,github-search:yiyunliu/takahashi-factorization,https://github.com/yiyunliu/takahashi-factorization
 W-3d9f9e8b88,the failure of hypersmoothness for binary quadrant shifts and commuting maps,核心,集合论,Lean 4,prove2me,1,prove2me:the_failure_of_hypersmoothness_for_binary_quadrant_shifts_and_commuting_maps,https://prove2.me/missions/the_failure_of_hypersmoothness_for_binary_quadrant_shifts_and_commuting_maps
+W-8b8476dc05,trio：3 行 BM4 停机（未完成）,核心,证明论,Lean 4,googology,1,googology:koteitan/trio,https://github.com/koteitan/trio
 W-88e34738fa,tt-in-cubical — type theory in type theory using Cubical Agda,核心,类型论; 同伦类型论/单值基础,Agda,github-search,1,github-search:fsestini/tt-in-cubical,https://github.com/fsestini/tt-in-cubical
 W-4decc1e8c7,ttfpi-agda — Agda formalization of 'Type Theory and Formal Proof',核心,λ演算/组合子逻辑; 类型论,Agda,github-search,1,github-search:keilambda/ttfpi-agda,https://github.com/keilambda/ttfpi-agda
 W-56d42348f7,typical-antiphrasis — paradoxes of type theory in Agda,核心,类型论; 数学基础/形式系统元理论,Agda,github-search,1,github-search:zaklogician/typical-antiphrasis,https://github.com/zaklogician/typical-antiphrasis
 W-19b6df9eb2,ua_eq_prop — univalence is inconsistent with eq in Prop (Hurkens' paradox),核心,同伦类型论/单值基础; 类型论,Rocq/Coq,github-search,1,github-search:etanter/ua_eq_prop,https://github.com/etanter/ua_eq_prop
 W-d23ccb2bad,vopenka-without-choice：Lean 中无选择公理下的 Vopěnka 原理形式化,核心,集合论,Lean 4,github-search,1,github-search:Tomodovodoo/vopenka-without-choice,https://github.com/Tomodovodoo/vopenka-without-choice
+W-e7bc3a2535,wmwy-wo-por：ω-Y 变体的良序,核心,证明论,Lean 4,googology,1,googology:koteitan/wmwy-wo-por,https://github.com/koteitan/wmwy-wo-por
+W-e7dade77b8,wy-wo-por：ω-Y 序列的良序,核心,证明论,Lean 4,googology,1,googology:koteitan/wy-wo-por,https://github.com/koteitan/wy-wo-por
+W-f92483a94a,yet-another-pss-proof：PSS 停机的另一证明,核心,证明论,Isabelle（逻辑未区分）; Lean 4,googology,1,googology:koteitan/yet-another-pss-proof,https://github.com/koteitan/yet-another-pss-proof
+W-164ecebbe7,z2_eq_bm4：Z₂ 的证明论序数与 Bashicu 矩阵系统,核心,证明论; 可计算性/递归论,Lean 4; Isabelle/ZF,googology; lean-ecosystem,4,googology:Phyrion1343/0Y-Well-Ordering-Lean; googology:koteitan/bms-paper-formalization; googology:koteitan/bms-wo-sigma-1; lean-ecosystem:apgoucher/z2_eq_bm4,https://github.com/Phyrion1343/0Y-Well-Ordering-Lean; https://github.com/koteitan/bms-paper-formalization; https://github.com/koteitan/bms-wo-sigma-1; https://github.com/apgoucher/z2_eq_bm4/tree/fd800eccc0d345f9d23dddbe86781d92c0de86b0
 W-ffe1e7e71f,划分原理不蕴含选择公理：Con(ZF)→Con(ZF+PP+序数选择+¬AC),核心,集合论,Lean 4,openai-math,1,openai-math:family-244b,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/SetTheory/PartitionConsistency
 W-237c87918f,划分原理不蕴含选择公理：从可数传递基础模型构造,核心,集合论,Lean 4,openai-math,1,openai-math:family-244a,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/SetTheory/PartitionPrinciple
 W-2669ae81e8,单重 Diophantine 表示（single-fold 猜想）,核心,可计算性/递归论,Lean 4,openai-math; prove2me,2,openai-math:family-242; prove2me:Single-fold_Diophantine_representations,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/NumberTheory/SingleFold; https://prove2.me/missions/Single-fold_Diophantine_representations
@@ -898,6 +939,7 @@ W-9dbb7bc1ac,A dependency-free Lean 4 proof that the RUP and RAT rules of DRAT c
 W-ddf070b898,A proof that Z is Diophantine in Q through congruent-number twists,边缘,可计算性/递归论,Lean 4,hexagon,1,hexagon:2611.00331,https://github.com/elliotglazer/diophantine-z-q/tree/ebc772961adcfd9f0df0dbc5af719f7d3fa4860a/lean
 W-1d08e75fa4,A shallow embedding of HyperCTL*,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:HyperCTL,https://www.isa-afp.org/browser_info/current/AFP/HyperCTL/
 W-641c6c4a70,A trace costs one quantifier: the exact complexity of perfect play in nonlocal games,边缘,可计算性/递归论,Lean 4,arxiv,1,arxiv:2611.10481,https://github.com/Apsiape/perfect-play-arithmetical-hierarchy/tree/b4bf52f9c94f9fb9fd70713f450edbe2cfd6201b
+W-86076b0030,AFP Well_Quasi_Orders：良拟序与 Kruskal 树定理,边缘,证明论,Isabelle/HOL,googology,1,googology:afp/Well_Quasi_Orders,https://www.isa-afp.org/entries/Well_Quasi_Orders.html
 W-fe5b0d385d,APF Reconstruction — Research Archive (to 2026-10-02),已排除,,Lean 4,prove2me,1,prove2me:APF_Reconstruction_—_Research_Archive_(to_2026-10-02),https://prove2.me/missions/APF_Reconstruction_%E2%80%94_Research_Archive_%28to_2026-10-02%29
 W-25624abd97,Abstract Object Theory,边缘,哲学逻辑,Isabelle/HOL,afp,1,afp:AOT,https://www.isa-afp.org/browser_info/current/AFP/AOT/
 W-d4fcb636db,Abstract Rewriting,边缘,重写系统,Isabelle/HOL,afp,1,afp:Abstract-Rewriting,https://www.isa-afp.org/browser_info/current/AFP/Abstract-Rewriting/
@@ -907,6 +949,8 @@ W-462ed1718e,Addition chains,边缘,其他,Rocq/Coq,rocq,1,rocq:coq-community/hy
 W-37e78b164d,Agda standard library (logic parts),边缘,数学基础/形式系统元理论; 类型论,Agda,type-theory-libs,1,type-theory-libs:agda/agda-stdlib,https://github.com/agda/agda-stdlib/tree/master/src
 W-4206c6fde6,An Algebra for Higher-Order Terms,边缘,λ演算/组合子逻辑,Isabelle/HOL,afp,1,afp:Higher_Order_Terms,https://www.isa-afp.org/browser_info/current/AFP/Higher_Order_Terms/
 W-0f04e4297f,Autosubst,边缘,λ演算/组合子逻辑; 类型论,Rocq/Coq,rocq,1,rocq:rocq-community/autosubst,https://github.com/rocq-community/autosubst
+W-f52b5d0292,BB6（dcnconsult）：BB(6) 候选纸带规则,边缘,可计算性/递归论,Lean 4,googology,1,googology:dcnconsult/BB6,https://github.com/dcnconsult/BB6
+W-385a1cda6c,BBBTape：玩具语言的 Busy Beaver,边缘,可计算性/递归论,Lean 4,googology,1,googology:rlwq/BBBTape,https://github.com/rlwq/BBBTape
 W-6475c2960e,Backdoors for Quantified Boolean Formulas,边缘,计算复杂性/证明复杂性,Lean 4,prove2me,1,prove2me:Backdoors_for_Quantified_Boolean_Formulas,https://prove2.me/missions/Backdoors_for_Quantified_Boolean_Formulas
 W-fbe710c447,Barto-Kozik: Absorbing Subalgebras and Cyclic Terms,边缘,代数逻辑,Lean 4,prove2me,1,prove2me:Barto-Kozik:_Absorbing_Subalgebras_and_Cyclic_Terms,https://prove2.me/missions/Barto-Kozik%3A_Absorbing_Subalgebras_and_Cyclic_Terms
 W-239db2fc55,Bennett's Conjecture in Lean 4: Counter-Models for the PSR-Reducibility of Spinoza's Propositions V and XIV,边缘,哲学逻辑,Lean 4,arxiv,1,arxiv:2605.02331,https://github.com/Nakammura/spinoza-ethica-lean
@@ -915,6 +959,7 @@ W-c6b66a4f90,Boolean Expression Checkers,边缘,一般逻辑（命题/一阶/高
 W-2f0fa6a64a,Boolean Properties of Lattices,边缘,代数逻辑,Mizar,mizar,1,mizar:BOOLEALG,https://mizar.uwb.edu.pl/version/current/html/boolealg.html
 W-fe7f525f9f,Boone–Higman 嵌入与更高有限性,边缘,可计算性/递归论,Lean 4,openai-math,1,openai-math:family-250,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/GroupTheory/BooneHigman
 W-db248d90c1,Bridge to Gaia ordinals,边缘,集合论,Rocq/Coq,rocq,1,rocq:coq-community/hydra-battles/gaia,https://github.com/coq-community/hydra-battles/tree/master/theories/gaia
+W-8d7a4b09d9,Buchholz（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/Buchholz,https://github.com/SanukiMiyatsuko/Buchholz
 W-b2f7fcec71,CSLib Computability/Automata：自动机,边缘,可计算性/递归论,Lean 4,lean-ecosystem,1,lean-ecosystem:leanprover/cslib/Computability/Automata,https://github.com/leanprover/cslib/tree/main/Cslib/Computability/Automata
 W-2540c7a45e,CSLib Foundations/Logic,边缘,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,lean-ecosystem,1,lean-ecosystem:leanprover/cslib/Foundations/Logic,https://github.com/leanprover/cslib/tree/main/Cslib/Foundations/Logic
 W-ca37cd43e3,CSLib Foundations/Semantics：归约系统与 LTS,边缘,重写系统; 程序语义/域理论,Lean 4,lean-ecosystem,1,lean-ecosystem:leanprover/cslib/Foundations/Semantics,https://github.com/leanprover/cslib/tree/main/Cslib/Foundations/Semantics
@@ -934,6 +979,7 @@ W-c011f41518,Classification of Covering Spaces and Canonical Change of Basepoint
 W-6f555df855,Co-Decompositions and FO Model Checking,边缘,模型论; 计算复杂性/证明复杂性,Lean 4,prove2me,1,prove2me:Co-Decompositions_and_FO_Model_Checking,https://prove2.me/missions/Co-Decompositions_and_FO_Model_Checking
 W-955312279f,CoLoR,边缘,重写系统; λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:fblanqui/color,https://github.com/fblanqui/color
 W-514b918769,Compact totally separated types,边缘,构造数学/反推数学; 类型论,Agda,arxiv,1,arxiv:2609.10447,https://github.com/martinescardo/TypeTopology
+W-2fa2fbb2ec,Compact（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/Compact,https://github.com/SanukiMiyatsuko/Compact
 W-a0063be170,Completeness of Decreasing Diagrams for the Least Uncountable Cardinality,边缘,重写系统,Isabelle/HOL,afp,1,afp:Completeness_Decreasing_Diagrams_for_N1,https://www.isa-afp.org/browser_info/current/AFP/Completeness_Decreasing_Diagrams_for_N1/
 W-5303f11f94,Compositional Shape Analysis by Means of Bi-Abduction 1: The Best Abductive Solution for Points-To Symbolic Heaps Is a Computable Disjunction of Symbolic Heaps,已排除,,Lean 4,prove2me,1,prove2me:Compositional_Shape_Analysis_by_Means_of_Bi-Abduction_1:_The_Best_Abductive_Solution_for_Points-To_Symbolic_Heaps_Is_a_C,https://prove2.me/missions/Compositional_Shape_Analysis_by_Means_of_Bi-Abduction_1%3A_The_Best_Abductive_Solution_for_Points-To_Symbolic_Heaps_Is_a_Computable_Disjunction_of_Symbolic_Heaps
 W-bc10f97bf7,Computability 自动机与形式语言（DFA、NFA、正则表达式、CFG）,边缘,可计算性/递归论,Lean 4,mathlib,1,mathlib:Mathlib/Computability/(Automata-Language),https://github.com/leanprover-community/mathlib4/tree/master/Mathlib/Computability
@@ -991,6 +1037,7 @@ W-d2dbcf1c2c,Domain theory in univalent foundations I: Directed complete posets 
 W-dc39d11ed5,DomainTheory,边缘,程序语义/域理论; λ演算/组合子逻辑,Lean 4,leanpool,1,leanpool:domain-theory,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/DomainTheory
 W-16ff833bf4,Effros' theorem on transitive group actions with a glimpse into descriptive set theory,边缘,集合论,Lean 4,arxiv,1,arxiv:2512.00910,
 W-4e2a31dd05,Encoding orders and trees in real-valued functions,边缘,模型论,Lean 4,prove2me,1,prove2me:Encoding_orders_and_trees_in_real-valued_functions,https://prove2.me/missions/Encoding_orders_and_trees_in_real-valued_functions
+W-e6b3070a06,EpsilonOrdinals：ε₀ 以下序数编码,边缘,证明论,Rocq/Coq; Lean 3,googology,1,googology:Nolrai/EpsilonOrdinals,https://github.com/Nolrai/EpsilonOrdinals
 W-724b0e54a8,Equivalence of Scott's three presentations of domain theory,边缘,程序语义/域理论,Lean 4,palomar,1,palomar:PALOMAR-2026-08-25-000003,https://github.com/catskillsresearch/scott_models/tree/f0d6af25a06008457d399562ef6e26c11616ac51
 W-7249823e0c,"Erased Postulates, Identity Types and Quotients",边缘,类型论,Agda,arxiv,1,arxiv:2609.08578,
 W-15f547a3be,Exact Counting and Sampling of Labeled Graphs of Bounded Treewidth with MSO Properties,边缘,模型论; 计算复杂性/证明复杂性,Lean 4,prove2me,1,prove2me:Exact_Counting_and_Sampling_of_Labeled_Graphs_of_Bounded_Treewidth_with_MSO_Properties,https://prove2.me/missions/Exact_Counting_and_Sampling_of_Labeled_Graphs_of_Bounded_Treewidth_with_MSO_Properties
@@ -1008,6 +1055,7 @@ W-67e94b92e8,First-Order Terms,边缘,重写系统,Isabelle/HOL,afp,1,afp:First_
 W-963f13e4a0,First-Order Theory of Rewriting,边缘,重写系统; 证明论,Isabelle/HOL,afp,1,afp:FO_Theory_Rewriting,https://www.isa-afp.org/browser_info/current/AFP/FO_Theory_Rewriting/
 W-68f8bf84f3,Forcing layer on top of Coq,边缘,集合论; 类型论,Rocq/Coq,rocq,1,rocq:mattam82/Forcing,https://github.com/mattam82/Forcing
 W-bf5189a7df,Formal Verification of an Explicit Counterexample to the Jacobian Conjecture,已排除,其他,Isabelle/HOL,afp,1,afp:Jacobian_Counterexample,https://www.isa-afp.org/browser_info/current/AFP/Jacobian_Counterexample/
+W-4ec82575d3,Formalised-Paris-Harrington：Paris–Harrington（早期）,边缘,证明论,Lean 4,googology,1,googology:shakkiturtana/Formalised-Paris-Harrington,https://github.com/shakkiturtana/Formalised-Paris-Harrington
 W-25dce4340a,Formalising Inductive and Coinductive Containers,边缘,类型论,Agda,arxiv,1,arxiv:2409.02603,
 W-a1b385891a,Formalization of Generic Authenticated Data Structures,边缘,程序语义/域理论,Isabelle/HOL,afp,1,afp:LambdaAuth,https://www.isa-afp.org/browser_info/current/AFP/LambdaAuth/
 W-c72fd6a9b8,Formalization of Knuth–Bendix Orders for Lambda-Free Higher-Order Terms,边缘,重写系统,Isabelle/HOL,afp,1,afp:Lambda_Free_KBOs,https://www.isa-afp.org/browser_info/current/AFP/Lambda_Free_KBOs/
@@ -1026,10 +1074,12 @@ W-0738566002,Foundations and Limits of Essentially Ordered Causal Regress Argume
 W-eb005fedbf,From Regional Topology to Point-Class Topology in Tarski's Geometry of Solids,边缘,数学基础/形式系统元理论,Rocq/Coq,arxiv,1,arxiv:2607.18502,
 W-0dca245c8f,Function Algebras on Finite Sets I: Pol-Inv Galois Connection and the Baker-Pixley Theorem,边缘,代数逻辑,Lean 4,prove2me,1,prove2me:Function_Algebras_on_Finite_Sets_I:_Pol-Inv_Galois_Connection_and_the_Baker-Pixley_Theorem,https://prove2.me/missions/Function_Algebras_on_Finite_Sets_I%3A_Pol-Inv_Galois_Connection_and_the_Baker-Pixley_Theorem
 W-9dc5ece6d5,FwPython,边缘,类型论; 程序语义/域理论,Lean 4,leanpool,1,leanpool:candidate-fwpython,
+W-0821bbcff5,GBC（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/GBC,https://github.com/SanukiMiyatsuko/GBC
 W-c4d0d03ca8,Generalized Star Height at Most Three,边缘,可计算性/递归论,Lean 4,prove2me,1,prove2me:Generalized_Star_Height_at_Most_Three,https://prove2.me/missions/Generalized_Star_Height_at_Most_Three
 W-ca57dfd518,Given Clause Loops,边缘,一般逻辑（命题/一阶/高阶逻辑）,Isabelle/HOL,afp,1,afp:Given_Clause_Loops,https://www.isa-afp.org/browser_info/current/AFP/Given_Clause_Loops/
 W-7d326753c7,Global asymptotic stability of homogeneous polynomial vector fields is undecidable,边缘,可计算性/递归论,Lean 4,arxiv; prove2me,2,arxiv:2610.12434; prove2me:Global_asymptotic_stability_of_homogeneous_polynomial_vector_fields_is_undecidable,https://github.com/j49liu/gas_decidability_lean/tree/f913f5c0d3ad317e390afe064b74ac434246dbd9; https://prove2.me/missions/Global_asymptotic_stability_of_homogeneous_polynomial_vector_fields_is_undecidable
 W-5030d8b8a5,GodExistence：Lean 4：Gödel 本体论证明,边缘,哲学逻辑; 非经典逻辑（模态/直觉主义/多值/时序等）,Lean 4,github-search,1,github-search:FormalizedFormalLogic/GodExistence,https://github.com/FormalizedFormalLogic/GodExistence
+W-71ce4b4c36,Googology-Lean（SakuraEntropia）,边缘,其他,Lean 4,googology,1,googology:SakuraEntropia/Googology-Lean,https://github.com/SakuraEntropia/Googology-Lean
 W-fb3d3c2069,Graph Saturation,边缘,重写系统,Isabelle/HOL,afp,1,afp:Graph_Saturation,https://www.isa-afp.org/browser_info/current/AFP/Graph_Saturation/
 W-8f2b4e9d73,Grothendieck's Equality vs Voevodsky's Equality,边缘,同伦类型论/单值基础; 数学基础/形式系统元理论,其他,arxiv,1,arxiv:2604.00747,https://github.com/theckl/HoTT-Case-Study
 W-b2360fa303,"HOL Light Logic/ : verified automated-reasoning procedures (resolution, Skolemization, unification, prenex, given-clause, Prolog, LPO, linear, TRS)",边缘,一般逻辑（命题/一阶/高阶逻辑）; 重写系统,HOL Light,hol,1,hol:hol-light/Logic/atp,https://github.com/jrh13/hol-light/tree/master/Logic
@@ -1041,7 +1091,16 @@ W-9dec87b694,Hollom counterexample disproving the Aharoni-Korman conjecture,已�
 W-b392901edb,Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler–Leman and Hypertree Width,边缘,模型论,Lean 4,prove2me,1,prove2me:Homomorphism_Indistinguishability_Beyond_Graphs:_Relational_Weisfeiler–Leman_and_Hypertree_Width,https://prove2.me/missions/Homomorphism_Indistinguishability_Beyond_Graphs%3A_Relational_Weisfeiler%E2%80%93Leman_and_Hypertree_Width
 W-09ed3b601e,"Horn Maximum Satisfiability: Reductions, Algorithms and Applications: SAT reduces to Horn MaxSAT by dual-rail encoding",已排除,,Lean 4,prove2me,1,"prove2me:Horn_Maximum_Satisfiability:_Reductions,_Algorithms_and_Applications:_SAT_reduces_to_Horn_MaxSAT_by_dual-rail_encoding",https://prove2.me/missions/Horn_Maximum_Satisfiability%3A_Reductions%2C_Algorithms_and_Applications%3A_SAT_reduces_to_Horn_MaxSAT_by_dual-rail_encoding
 W-b3961b3713,Hybrid Multi-Lane Spatial Logic,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Hybrid_Multi_Lane_Spatial_Logic,https://www.isa-afp.org/browser_info/current/AFP/Hybrid_Multi_Lane_Spatial_Logic/
+W-2be8889ec4,Hydra（iehality）：序数分析的尝试,边缘,证明论,Lean 4,googology,1,googology:iehality/Hydra,https://github.com/iehality/Hydra
 W-3c75e29453,Independence of Playfair's axiom via Euclidean and Klein models,边缘,数学基础/形式系统元理论,Lean 4,leanpool,1,leanpool:parallel-postulate,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/ParallelPostulate
+W-a62800487b,Kruskal-AlmostFull（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-AlmostFull,https://github.com/DmxLarchey/Kruskal-AlmostFull
+W-4aab4815ed,Kruskal-Fan（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Fan,https://github.com/DmxLarchey/Kruskal-Fan
+W-80423cd0bd,Kruskal-Finite（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Finite,https://github.com/DmxLarchey/Kruskal-Finite
+W-d4584deb6a,Kruskal-Higman（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Higman,https://github.com/DmxLarchey/Kruskal-Higman
+W-d0cfe0df74,Kruskal-Theorems（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Theorems,https://github.com/DmxLarchey/Kruskal-Theorems
+W-997928d545,Kruskal-Trees（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Trees,https://github.com/DmxLarchey/Kruskal-Trees
+W-cca85cd31e,Kruskal-Veldman（DmxLarchey）,未筛选,证明论,Rocq/Coq,googology,1,googology:DmxLarchey/Kruskal-Veldman,https://github.com/DmxLarchey/Kruskal-Veldman
+W-b914e93065,Kruskal.lean4：Kruskal 树定理,边缘,证明论,Lean 4,googology,1,googology:minchaowu/Kruskal.lean4,https://github.com/minchaowu/Kruskal.lean4
 W-79b666ebe3,Lafont's interaction combinators,边缘,重写系统; λ演算/组合子逻辑,Lean 4,leanpool,1,leanpool:interaction-combinators,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/InteractionCombinators
 W-d5e0a0ad66,Language Partitioning for Mission-time Linear Temporal Logic,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Mission_Time_LTL_Language_Partition,https://www.isa-afp.org/browser_info/current/AFP/Mission_Time_LTL_Language_Partition/
 W-ab966760dc,Lattice of 456 semigroup varieties from equations of order up to 4,边缘,代数逻辑,Lean 4,arxiv,1,arxiv:2609.39872,
@@ -1052,9 +1111,11 @@ W-c606cca245,Logic/Relation、Relator：二元关系,边缘,数学基础/形式�
 W-485ff08a3b,Logic/Small：Small 类型,边缘,集合论; 数学基础/形式系统元理论,Lean 4,mathlib,1,mathlib:Mathlib/Logic/Small,https://github.com/leanprover-community/mathlib4/tree/master/Mathlib/Logic/Small
 W-9a69abb078,Logical Relations for PCF,边缘,程序语义/域理论; λ演算/组合子逻辑,Isabelle/HOL,afp,1,afp:PCF,https://www.isa-afp.org/browser_info/current/AFP/PCF/
 W-c369276b07,Logical Relations on Display,边缘,类型论,Agda,arxiv,1,arxiv:2611.21826,
+W-f08c97e708,MBeklemishev（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/MBeklemishev,https://github.com/SanukiMiyatsuko/MBeklemishev
 W-aa2527736c,MRiscX,边缘,程序语义/域理论,Lean 4,leanpool,1,leanpool:mriscx,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/MRiscX
 W-b361b10f6a,Making Arbitrary Relational Calculus Queries Safe-Range,边缘,一般逻辑（命题/一阶/高阶逻辑）,Isabelle/HOL,afp,1,afp:Safe_Range_RC,https://www.isa-afp.org/browser_info/current/AFP/Safe_Range_RC/
 W-d8ec09a043,MaxSNP-completeness and APX-completeness of MAX-3-SAT and 3-OCCURRENCE MAX-3-SAT (the PCP theorem and hardness of approximation) in Lean 4,边缘,计算复杂性/证明复杂性,Lean 4,palomar,1,palomar:PALOMAR-2026-10-09-000010,https://github.com/RBarish-UTokyo/Max3SAT-MaxSNP-APX-Lean4/tree/10079b2a14bd0df47d2a24364133f6008b9c207f
+W-4d60f988ab,Mbek（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/Mbek,https://github.com/SanukiMiyatsuko/Mbek
 W-75a22cf6c9,Metatheory：Lean 4 程序语言元理论库,边缘,λ演算/组合子逻辑; 重写系统,Lean 4,lean-ecosystem,1,lean-ecosystem:Arthur742Ramos/Metatheory,https://github.com/Arthur742Ramos/Metatheory
 W-0730e32522,Mission-time Linear Temporal Logic Formula Progression,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Mission_Time_LTL_Formula_Progression,https://www.isa-afp.org/browser_info/current/AFP/Mission_Time_LTL_Formula_Progression/
 W-9cc6cfc1bd,Mission-time Linear Temporal Logic to Regular Expressions,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Isabelle/HOL,afp,1,afp:Mission_Time_LTL_to_Regular_Expression,https://www.isa-afp.org/browser_info/current/AFP/Mission_Time_LTL_to_Regular_Expression/
@@ -1064,6 +1125,7 @@ W-c8d98c1045,Monad normalisation,边缘,重写系统,Isabelle/HOL,afp,1,afp:Mona
 W-7e88c2c3b8,Monadically Dependent Graph Classes Have Almost Bounded Merge-Width,边缘,模型论,Lean 4,prove2me,1,prove2me:Monadically_Dependent_Graph_Classes_Have_Almost_Bounded_Merge-Width,https://prove2.me/missions/Monadically_Dependent_Graph_Classes_Have_Almost_Bounded_Merge-Width
 W-838bd9712d,"Monitoring Metric First-Order Temporal Properties: The Monitor M_Φ Outputs Exactly the Violations (¬Φ)^(D̄,τ̄,i) of a Bounded MFOTL Formula Φ, as Regular Sets, at Every Time Point i",已排除,,Lean 4,prove2me,1,"prove2me:Monitoring_Metric_First-Order_Temporal_Properties:_The_Monitor_M_Φ_Outputs_Exactly_the_Violations_(¬Φ)^(D̄,τ̄,i)_of_a_Bo",https://prove2.me/missions/Monitoring_Metric_First-Order_Temporal_Properties%3A_The_Monitor_M_%CE%A6_Outputs_Exactly_the_Violations_%28%C2%AC%CE%A6%29%5E%28D%CC%84%2C%CF%84%CC%84%2Ci%29_of_a_Bounded_MFOTL_Formula_%CE%A6%2C_as_Regular_Sets%2C_at_Every_Time_Point_i
 W-cfe4e64f76,Multivariate Amortised Resource Analysis for Term Rewrite Systems,已排除,,Lean 4,prove2me,1,prove2me:Multivariate_Amortised_Resource_Analysis_for_Term_Rewrite_Systems,https://prove2.me/missions/Multivariate_Amortised_Resource_Analysis_for_Term_Rewrite_Systems
+W-c9cc8826d4,Multi（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/Multi,https://github.com/SanukiMiyatsuko/Multi
 W-7b078d35a2,Naimark 问题的 ZFC 反例,边缘,集合论,Lean 4,openai-math,1,openai-math:family-297,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/Naimark
 W-4da41a6fa7,Napoleon's Theorem,已排除,其他,Isabelle/HOL,afp,1,afp:Napoleon,https://www.isa-afp.org/browser_info/current/AFP/Napoleon/
 W-4ac1baf8c4,Native Lean equality-saturation certificate checking,边缘,重写系统; 一般逻辑（命题/一阶/高阶逻辑）,Lean 4,palomar,1,palomar:PALOMAR-2026-09-01-000007,https://github.com/Arthur742Ramos/equality-saturation-checker-lean/tree/e74222fe2591b15837d1bc239b58a14170d4bccc
@@ -1078,12 +1140,15 @@ W-3f99adf506,On efficient global updates in first-order logic,边缘,模型论; 
 W-ed20a12765,On the (Im)possibility of Obfuscating Programs 1: A Decidable Promise Problem Closed under Functional Equivalence Is Decided by a Simulator Given Only Oracle Access to ⟨M⟩ and the Size 1^|M|,已排除,,Lean 4,prove2me,1,prove2me:On_the_(Im)possibility_of_Obfuscating_Programs_1:_A_Decidable_Promise_Problem_Closed_under_Functional_Equivalence_Is_Dec,https://prove2.me/missions/On_the_%28Im%29possibility_of_Obfuscating_Programs_1%3A_A_Decidable_Promise_Problem_Closed_under_Functional_Equivalence_Is_Decided_by_a_Simulator_Given_Only_Oracle_Access_to_%E2%9F%A8M%E2%9F%A9_and_the_Size_1%5E%7CM%7C
 W-8da762fde9,On the (Im)possibility of Obfuscating Programs 2: Without the Size 1^|M| a Simulator with Oracle Access to ⟨M⟩ Cannot Decide Every Decidable Promise Problem Closed under Functional Equivalence,已排除,,Lean 4,prove2me,1,prove2me:On_the_(Im)possibility_of_Obfuscating_Programs_2:_Without_the_Size_1^|M|_a_Simulator_with_Oracle_Access_to_⟨M⟩_Cannot_De,https://prove2.me/missions/On_the_%28Im%29possibility_of_Obfuscating_Programs_2%3A_Without_the_Size_1%5E%7CM%7C_a_Simulator_with_Oracle_Access_to_%E2%9F%A8M%E2%9F%A9_Cannot_Decide_Every_Decidable_Promise_Problem_Closed_under_Functional_Equivalence
 W-78865f63e2,Online problems as Abramsky–Jagadeesan games: memoryless 2-taxi is not competitive,已排除,,Lean 4,prove2me,1,prove2me:Online_problems_as_Abramsky–Jagadeesan_games:_memoryless_2-taxi_is_not_competitive,https://prove2.me/missions/Online_problems_as_Abramsky%E2%80%93Jagadeesan_games%3A_memoryless_2-taxi_is_not_competitive
+W-ccdda77bcf,OpenProblemFormalizations：开问题的局部形式化与核验记录,边缘,集合论,Lean 4,lean-ecosystem,1,lean-ecosystem:EgoFakeFantasy/OpenProblemFormalizations,https://github.com/EgoFakeFantasy/OpenProblemFormalizations/tree/909ef71fc42cec60a7b0123da0ca3a7619acf480
 W-00a826e637,Order/BooleanAlgebra：布尔代数,边缘,代数逻辑,Lean 4,mathlib,1,mathlib:Mathlib/Order/BooleanAlgebra,https://github.com/leanprover-community/mathlib4/tree/master/Mathlib/Order/BooleanAlgebra
 W-ea29929505,Order/Booleanisation：广义布尔代数的布尔化,边缘,代数逻辑,Lean 4,mathlib,1,mathlib:Mathlib/Order/Booleanisation,https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Order/Booleanisation.lean
 W-d28fa8eaf0,Order/KonigLemma：Kőnig 引理,边缘,其他,Lean 4,mathlib,1,mathlib:Mathlib/Order/KonigLemma,https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Order/KonigLemma.lean
 W-2d9eaef003,Order/OrderIsoNat：与 ℕ 序同构及良基,边缘,集合论,Lean 4,mathlib,1,mathlib:Mathlib/Order/OrderIsoNat,https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Order/OrderIsoNat.lean
 W-ebdeb68934,Order/PrimeSeparator、PrimeIdeal：素理想与分离,边缘,代数逻辑,Lean 4,mathlib,1,mathlib:Mathlib/Order/(PrimeSeparator-PrimeIdeal),https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Order/PrimeSeparator.lean
 W-5d9c5a0dbc,Ordered resource algebras and the Iris recursive domain model,边缘,程序语义/域理论; 证明论,Lean 4,leanpool,1,leanpool:iris-algebra,https://github.com/LeanPool/lean-pool/tree/51e2b07080185555c036e1567d6936113873dc70/LeanPool/IrisAlgebra
+W-f1abd96942,OrdinalNotation（SeanYuiHiranuma）,未筛选,证明论,Lean 4,googology,1,googology:SeanYuiHiranuma/OrdinalNotation,https://github.com/SeanYuiHiranuma/OrdinalNotation
+W-54888432da,ParisHarringtonPrinciple（sosudo）,未筛选,证明论,Lean 4,googology,1,googology:sosudo/ParisHarringtonPrinciple,https://github.com/sosudo/ParisHarringtonPrinciple
 W-df458f9330,PlutusCoreBlaster,边缘,程序语义/域理论; λ演算/组合子逻辑,Lean 4,leanpool,1,leanpool:candidate-plutuscoreblaster,
 W-23c2344805,Polynomial Interpolation for Sherali-Adams Lower Bounds,边缘,计算复杂性/证明复杂性,Lean 4,prove2me,1,prove2me:Polynomial_Interpolation_for_Sherali-Adams_Lower_Bounds,https://prove2.me/missions/Polynomial_Interpolation_for_Sherali-Adams_Lower_Bounds
 W-2d2669bc5b,Polynomial constraints (PolynomialConstraints),边缘,可计算性/递归论,Rocq/Coq,rocq,1,rocq:uds-psl/coq-library-undecidability/PolynomialConstraints,https://github.com/uds-psl/coq-library-undecidability/tree/rocq-9.2/theories/PolynomialConstraints
@@ -1120,6 +1185,7 @@ W-7f7ae28c12,Rzk: a proof assistant for simplicial type theory,边缘,同伦类�
 W-52216124be,SAT is Not Solvable in Constant Time,边缘,计算复杂性/证明复杂性; 可计算性/递归论,Isabelle/HOL,afp,1,afp:SAT_Not_Const_Time,https://www.isa-afp.org/browser_info/current/AFP/SAT_Not_Const_Time/
 W-a9ad0aa4a0,SCL Simulates Nonredundant Ground Resolution,边缘,一般逻辑（命题/一阶/高阶逻辑）,Isabelle/HOL,afp,1,afp:SCL_Simulates_Ground_Resolution,https://www.isa-afp.org/browser_info/current/AFP/SCL_Simulates_Ground_Resolution/
 W-f6fad69c44,"SNARGs from any Witness Encryption, and More",已排除,,Lean 4,prove2me,1,"prove2me:SNARGs_from_any_Witness_Encryption,_and_More",https://prove2.me/missions/SNARGs_from_any_Witness_Encryption%2C_and_More
+W-4fa112b160,Sam-Altmans-Number,边缘,其他,Lean 4,googology,1,googology:NoahWLono/Sam-Altmans-Number,https://github.com/NoahWLono/Sam-Altmans-Number
 W-fa824cc5ef,Scott 1976 Data Types as Lattices,边缘,程序语义/域理论,Lean 4,palomar,1,palomar:PALOMAR-2026-08-25-000004,https://github.com/catskillsresearch/scott1976/tree/2081973122a631d34dc74f83cfc3f7495991415b
 W-7a4acce1c6,"Scott 1981 — D ⊴ U (Theorem 8.8, first sentence + two corollaries)",边缘,程序语义/域理论,Lean 4,palomar,1,palomar:PALOMAR-2026-08-24-000001,https://github.com/catskillsresearch/scott1980/tree/ef6c05671582b7883ecd40b7081b642ce5351963
 W-b5264ea02d,Scott 1982 — Theorem 7.2 (function-space elements),边缘,程序语义/域理论,Lean 4,palomar,1,palomar:PALOMAR-2026-08-24-000005,https://github.com/catskillsresearch/scott1982/tree/d3221eec09505aa75e1b818aabc73f1f04339bdc
@@ -1192,8 +1258,10 @@ W-b3ae170a45,Verified QBF Solving,边缘,一般逻辑（命题/一阶/高阶逻�
 W-6667778507,Verifying a Decision Procedure for Pattern Completeness,边缘,重写系统,Isabelle/HOL,afp,1,afp:Pattern_Completeness,https://www.isa-afp.org/browser_info/current/AFP/Pattern_Completeness/
 W-72fe53119a,Well-Scoped Locally Nameless Representation,边缘,λ演算/组合子逻辑,Agda,arxiv,1,arxiv:2605.08990,
 W-1f447ad0a8,ZfcSetTheory：Lean 4（无 Mathlib）：ZFC 式集合论与基础算术,边缘,集合论; 数学基础/形式系统元理论,Lean 4,github-search,1,github-search:julian1c2a/ZfcSetTheory,https://github.com/julian1c2a/ZfcSetTheory
+W-95cdf88929,ackermann（bmillwood）,未筛选,可计算性/递归论,Agda,googology,1,googology:bmillwood/ackermann,https://github.com/bmillwood/ackermann
 W-709b118266,agda-algebras — Agda Universal Algebra Library (Birkhoff HSP),边缘,数学基础/形式系统元理论; 类型论,Agda,github-search,1,github-search:ualib/agda-algebras,https://github.com/ualib/agda-algebras
 W-54ca940d83,"agda-googology — formalized googology in Agda (Veblen, OCF)",边缘,证明论,Agda,github-search,1,github-search:choukh/agda-googology,https://github.com/choukh/agda-googology
+W-d5198fa4ec,agda-ordinals（ashinkarov）,未筛选,证明论,Agda,googology,1,googology:ashinkarov/agda-ordinals,https://github.com/ashinkarov/agda-ordinals
 W-73b76241fd,agda-unimath src/category-theory,边缘,范畴逻辑/拓扑斯,Agda,agda-unimath,1,agda-unimath:src/category-theory,https://github.com/UniMath/agda-unimath/tree/master/src/category-theory
 W-29ebcb5d64,agda-unimath src/domain-theory,边缘,程序语义/域理论,Agda,agda-unimath,1,agda-unimath:src/domain-theory,https://github.com/UniMath/agda-unimath/tree/master/src/domain-theory
 W-9cb532ca0e,agda-unimath src/literature,边缘,数学基础/形式系统元理论; 同伦类型论/单值基础,Agda,agda-unimath,1,agda-unimath:src/literature,https://github.com/UniMath/agda-unimath/tree/master/src/literature
@@ -1206,13 +1274,25 @@ W-abed348f2f,agda-unimath src/universal-algebra,边缘,代数逻辑; 模型论,A
 W-3a92198d83,agda-unimath src/wild-category-theory,边缘,范畴逻辑/拓扑斯,Agda,agda-unimath,1,agda-unimath:src/wild-category-theory,https://github.com/UniMath/agda-unimath/tree/master/src/wild-category-theory
 W-830520a866,avg_case_mls,边缘,集合论; 一般逻辑（命题/一阶/高阶逻辑）,Lean 4,leanpool,1,leanpool:candidate-avg-case-mls,
 W-d83c353b24,axgroth,边缘,模型论,Lean 4,leanpool,1,leanpool:candidate-axgroth,
+W-df8f0e8d26,bb-tree-eventual-bound：BB 与 TREE 的比较,边缘,可计算性/递归论,Lean 4,googology,1,googology:Bojun-Feng/bb-tree-eventual-bound,https://github.com/Bojun-Feng/bb-tree-eventual-bound
 W-1b1f82074a,bb9-gt-g64-lean：Lean 4：BB(9) 超过 Graham 数,边缘,可计算性/递归论,Lean 4,github-search,1,github-search:Teruhashisama/bb9-gt-g64-lean,https://github.com/Teruhashisama/bb9-gt-g64-lean
+W-c8ccb50c80,bbbb,未筛选,可计算性/递归论,Lean 4,googology,1,googology:calr3/bbbb,https://github.com/calr3/bbbb
+W-778bdcb019,bbchallenge（rwst）,未筛选,可计算性/递归论,Lean 4,googology,1,googology:rwst/bbchallenge,https://github.com/rwst/bbchallenge
+W-cb9c01b0a5,bms-vs-taranovskys-c：BMS 与 Taranovsky C 记号,边缘,证明论,Lean 4,googology,1,googology:koteitan/bms-vs-taranovskys-c,https://github.com/koteitan/bms-vs-taranovskys-c
+W-c421e84264,busy-beaver-6（KnotTheory-ai-Inc）,边缘,可计算性/递归论,Lean 4,googology,1,googology:KnotTheory-ai-Inc/busy-beaver-6,https://github.com/KnotTheory-ai-Inc/busy-beaver-6
+W-c93fbd8aa8,busy-beaver-explorer-repo,未筛选,可计算性/递归论,Lean 4,googology,1,googology:busy-beaver-explorer/busy-beaver-explorer-repo,https://github.com/busy-beaver-explorer/busy-beaver-explorer-repo
+W-d7f76f9821,busy-beaver-explorer：BB(6) 剩余机器,边缘,可计算性/递归论,Lean 4,googology,1,googology:fractal-geometry-explorer/busy-beaver-explorer,https://github.com/fractal-geometry-explorer/busy-beaver-explorer
+W-069809eddd,busy-beaver-llm-experiment,未筛选,可计算性/递归论,Lean 4,googology,1,googology:FireflySentinel/busy-beaver-llm-experiment,https://github.com/FireflySentinel/busy-beaver-llm-experiment
+W-1b2e9637d2,busy-beaver-research,未筛选,可计算性/递归论,Lean 4,googology,1,googology:maxilism/busy-beaver-research,https://github.com/maxilism/busy-beaver-research
 W-6d5656cb13,cat — categorical semantics library in Agda,边缘,范畴逻辑/拓扑斯; 类型论,Agda,github-search,1,github-search:xieyuheng/cat,https://github.com/xieyuheng/cat
 W-0ef3dc160b,cook-levin-lean,边缘,计算复杂性/证明复杂性; 可计算性/递归论,Lean 4,leanpool,1,leanpool:candidate-cook-levin-lean-breuker,
 W-1d162bd471,coq-higman-cf,边缘,构造数学/反推数学,Rocq/Coq,rocq,1,rocq:opam/coq-higman-cf,https://github.com/coq-contribs/higman-cf
 W-53ced89859,coq-lc (modules over monads and lambda-calculi),边缘,λ演算/组合子逻辑; 范畴逻辑/拓扑斯,Rocq/Coq,rocq,1,rocq:opam/coq-lc,https://github.com/coq-contribs/lc
 W-bcc05b5fb9,coq-topology,边缘,数学基础/形式系统元理论,Rocq/Coq,rocq,1,rocq:opam/coq-topology,https://github.com/coq-community/topology
+W-19059f2332,cryptid-verifier：Cryptid 机器的等价性,边缘,可计算性/递归论,Lean 4,googology,1,googology:Dojo-1/cryptid-verifier,https://github.com/Dojo-1/cryptid-verifier
 W-a63a747d2e,cubical-categorical-logic — categorical logic and type theory in cubical Agda,边缘,范畴逻辑/拓扑斯; 类型论,Agda,github-search,1,github-search:um-catlab/cubical-categorical-logic,https://github.com/um-catlab/cubical-categorical-logic
+W-9cc8257803,dead-bms：BMS 错误变体的不停机,边缘,证明论,Lean 4,googology,1,googology:koteitan/dead-bms,https://github.com/koteitan/dead-bms
+W-26719d8e5f,dekatlas：Rocq 大数论,边缘,证明论,Rocq/Coq,googology,1,googology:Hexirp/dekatlas,https://github.com/Hexirp/dekatlas
 W-c5e5d5efa8,dipsy — display calculus in Agda,边缘,证明论; 非经典逻辑（模态/直觉主义/多值/时序等）,Agda,github-search,1,github-search:wenkokke/dipsy,https://github.com/wenkokke/dipsy
 W-c96421d5bd,div2 — division by 2 in cubical Agda,边缘,同伦类型论/单值基础; 集合论,Agda,github-search,1,github-search:smimram/div2,https://github.com/smimram/div2
 W-31712b3a86,eq-checking-abstract-interpretation-lean,边缘,程序语义/域理论,Lean 4,leanpool,1,leanpool:candidate-eq-checking-abstract-interpretation-lean,
@@ -1221,13 +1301,27 @@ W-47b44ef982,fixed-point-formalization,边缘,范畴逻辑/拓扑斯; 数学基�
 W-67e02f73ff,formal-conjectures：猜想陈述库（仅陈述）,边缘,集合论; 其他,Lean 4,lean-ecosystem,1,lean-ecosystem:google-deepmind/formal-conjectures,https://github.com/google-deepmind/formal-conjectures
 W-4c47169fde,formal-topology-in-UF — formal topology in univalent foundations,边缘,构造数学/反推数学; 同伦类型论/单值基础,Agda,github-search,1,github-search:ayberkt/formal-topology-in-UF,https://github.com/ayberkt/formal-topology-in-UF
 W-75c259350c,foundations-of-computation-lean：Lean 4 中《Foundations of Computation》的形式化,边缘,可计算性/递归论; 一般逻辑（命题/一阶/高阶逻辑）,Lean 4,github-search,1,github-search:kmehltretter82/foundations-of-computation-lean,https://github.com/kmehltretter82/foundations-of-computation-lean
+W-19ea0ad20c,goodstein-largest-exact-index：快速 Goodstein 游走,边缘,证明论,Lean 4,googology,1,googology:maxilism/goodstein-largest-exact-index,https://github.com/maxilism/goodstein-largest-exact-index
+W-b18496f093,goodsteins-theorem：Goodstein 定理（Coq）,边缘,证明论,Rocq/Coq,googology,1,googology:MichaelBurge/goodsteins-theorem,https://github.com/MichaelBurge/goodsteins-theorem
+W-05a4ac16a2,grahams-number-in-proof-assistants：Graham 数练习,边缘,其他,Agda; Lean 4; Rocq/Coq,googology,1,googology:MatthiasHu/grahams-number-in-proof-assistants,https://github.com/MatthiasHu/grahams-number-in-proof-assistants
 W-bd5eb43cc7,here-and-there-agda — logic of here-and-there for answer set programming,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Agda,github-search,1,github-search:janheuer/here-and-there-agda,https://github.com/janheuer/here-and-there-agda
 W-51fa014b59,hott-reals — Cauchy reals as a HIT in Cubical Agda,边缘,同伦类型论/单值基础; 构造数学/反推数学,Agda,github-search,1,github-search:utahplt/hott-reals,https://github.com/utahplt/hott-reals
+W-f2fb2f3522,hydra-co（f-ttanaka）,未筛选,证明论,Lean 4,googology,1,googology:f-ttanaka/hydra-co,https://github.com/f-ttanaka/hydra-co
+W-ae4ce2f03c,hyper-tamari：超运算括号序,边缘,证明论,Lean 4,googology,1,googology:turahigashi/hyper-tamari,https://github.com/turahigashi/hyper-tamari
+W-db7ee25c25,kruskal-tree-theorem（TuriMath）,边缘,证明论,Lean 4,googology,1,googology:TuriMath/kruskal-tree-theorem,https://github.com/TuriMath/kruskal-tree-theorem
+W-1841eb0ff8,laver-compatible-orders：Laver 表相容序计数,边缘,集合论,Lean 4,googology,1,googology:ArneBewersdorff/laver-compatible-orders,https://github.com/ArneBewersdorff/laver-compatible-orders
+W-d8796534a2,laver-table-results：Laver 表的数值界,边缘,集合论,Lean 4,googology,1,googology:hzyhhzy/laver-table-results,https://github.com/hzyhhzy/laver-table-results
 W-875676f7b8,lean-cwf,边缘,类型论; 范畴逻辑/拓扑斯,Lean 4,leanpool,1,leanpool:candidate-lean-cwf,
+W-f67df63344,lean-formalizations（gotrevor）：含 Goodstein 定理的合集,边缘,证明论,Lean 4,googology,1,googology:gotrevor/lean-formalizations,https://github.com/gotrevor/lean-formalizations
 W-6d907d4ff8,lean-subst,边缘,λ演算/组合子逻辑; 重写系统,Lean 4,leanpool,1,leanpool:candidate-lean-subst,
 W-a70e9267c8,ledger-calculus：Rocq：线性未来的割消去（线性逻辑片段）,边缘,证明论,Rocq/Coq,github-search,1,github-search:rickyraz/ledger-calculus,https://github.com/rickyraz/ledger-calculus
 W-3f0f9cb87c,lia — old experiments in intuitionistic logic,边缘,非经典逻辑（模态/直觉主义/多值/时序等）,Agda,github-search,1,github-search:dogsleg/lia,https://github.com/dogsleg/lia
+W-c3ba902cf7,m_beklemishev_lean4（SanukiMiyatsuko）,未筛选,证明论,Lean 4,googology,1,googology:SanukiMiyatsuko/m_beklemishev_lean4,https://github.com/SanukiMiyatsuko/m_beklemishev_lean4
+W-81492ba748,name-the-biggest-number（Coq）,边缘,其他,Rocq/Coq,googology,1,googology:codyroux/name-the-biggest-number,https://github.com/codyroux/name-the-biggest-number
+W-f3499d960a,name-the-biggest-number（Lean）,边缘,其他,Lean 4,googology,1,googology:kim-em/name-the-biggest-number,https://github.com/kim-em/name-the-biggest-number
 W-0d262679ce,rice-verified：Coq：Rice 定理（程序行为性质的不可判定性）,边缘,可计算性/递归论,Rocq/Coq,github-search,1,github-search:CharlesCNorton/rice-verified,https://github.com/CharlesCNorton/rice-verified
+W-2aa0cd592d,rocq-busy-beaver,未筛选,可计算性/递归论,Rocq/Coq,googology,1,googology:ahmetergin04/rocq-busy-beaver,https://github.com/ahmetergin04/rocq-busy-beaver
+W-ce4e5b793d,roros-busy-beaver-researchings,未筛选,可计算性/递归论,Lean 4,googology,1,googology:rorogamin/roros-busy-beaver-researchings,https://github.com/rorogamin/roros-busy-beaver-researchings
 W-11a06cdb18,rust_constraining_lean,边缘,程序语义/域理论; 类型论,Lean 4,leanpool,1,leanpool:candidate-rust-constraining-lean,
 W-d25a59ff35,set.mm 5.1 Construction and axiomatization of real and complex numbers (from ZF),边缘,数学基础/形式系统元理论; 集合论,Metamath,metamath,1,metamath:set.mm/5.1-real-number-construction,https://us.metamath.org/mpeuni/mmtheorems110.html#mm10979b
 W-b01fbd1b85,set.mm 5.12 Cardinality of real and complex number subsets (uncountability of the reals),边缘,集合论,Metamath,metamath,1,metamath:set.mm/5.12-cardinality-reals,https://us.metamath.org/mpeuni/mmtheorems165.html#mm16435b
@@ -1237,7 +1331,10 @@ W-ce568b7ec1,set.mm Mathbox Richard Penner: set theory and ordinals; Begriffssch
 W-4c78ac4446,simulation-undecidability：Lean 4：不可判定性定理并不排除模拟宇宙,边缘,可计算性/递归论; 哲学逻辑,Lean 4,github-search,1,github-search:jrslotkin/simulation-undecidability,https://github.com/jrslotkin/simulation-undecidability
 W-93571bb86c,"stuff-in-agda — hobby collection of Agda proofs in logic, set theory, type theory",边缘,一般逻辑（命题/一阶/高阶逻辑）; 类型论; 集合论,Agda,github-search,1,github-search:Lolirofle/stuff-in-agda,https://github.com/Lolirofle/stuff-in-agda
 W-688e98f950,tenet-zfc：Lean 证明到 Metamath set.mm（ZFC）证明的翻译器,边缘,数学基础/形式系统元理论; 集合论,Metamath,github-search,1,github-search:keithadler/tenet-zfc,https://github.com/keithadler/tenet-zfc
+W-41f4486645,tree-hardy：TREE(n) 的序数刻画界,边缘,证明论,Lean 4,googology,1,googology:yhay81/tree-hardy,https://github.com/yhay81/tree-hardy
+W-fa9259b381,tree4-lower-bound：tree(4) 的下界,边缘,证明论,Lean 4,googology,1,googology:Delta-Eta/tree4-lower-bound,https://github.com/Delta-Eta/tree4-lower-bound
 W-453d7eabe1,universe-abstractions,边缘,数学基础/形式系统元理论,Lean 4,leanpool,1,leanpool:candidate-universe-abstractions,
+W-0c15c36bec,weak-tree3：tree(3) = 3·2^48 − 8,边缘,其他,Lean 4,googology,1,googology:Dstty/weak-tree3,https://github.com/Dstty/weak-tree3
 W-2b16134cea,受迫 Navier–Stokes 流中的通用计算,边缘,可计算性/递归论,Lean 4,openai-math,1,openai-math:family-376,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/MathematicalPhysics/NavierStokes
 W-f346a21c6a,可分商问题的独立性：CH 下的反例,边缘,集合论,Lean 4,openai-math,1,openai-math:family-323,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/SeparableQuotients
 W-5d9ce097a0,有限格表示与不可判定性：有限同余格的有色图刻画,边缘,可计算性/递归论; 代数逻辑,Lean 4,openai-math,1,openai-math:family-206,https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Algebra/Universal
