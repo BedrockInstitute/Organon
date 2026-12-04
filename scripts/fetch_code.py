@@ -437,6 +437,9 @@ def run_download(args) -> int:
                                                      root / "arxiv" / f"{a}.tar.gz", ctx)) for a in sorted(arx)]
         ctx.expected |= {root / "arxiv" / f"{a}.tar.gz" for a in arx}
 
+    if args.match:
+        pats = [m.lower() for m in args.match.split(",")]
+        jobs = [j for j in jobs if any(m in j[1].lower() for m in pats)]
     log = (root / "fetch.log").open("a", encoding="utf-8")
     log.write(f"\n=== {time.strftime('%Y-%m-%d %H:%M:%S')} {' '.join(sys.argv[1:])}\n")
     counts: dict[str, int] = defaultdict(int)
@@ -459,7 +462,7 @@ def run_download(args) -> int:
     stale = []
     levels = {"github": 2, "afp": 1, "mizar": 1, "arxiv": 1, "zenodo": 1}
     for kind, depth in levels.items():
-        if kind not in args.only or kind in failed_kinds or not (root / kind).is_dir():
+        if args.match or kind not in args.only or kind in failed_kinds or not (root / kind).is_dir():
             continue
         found = [p for p in (root / kind).glob("/".join(["*"] * depth)) if not p.name.startswith(".")]
         stale += sorted(p for p in found if p not in ctx.expected)
@@ -496,6 +499,8 @@ def main() -> int:
     d.add_argument("--dest", required=True)
     d.add_argument("--full", action="store_true", help="full git history instead of depth 1")
     d.add_argument("--only", default="github,afp,mizar,zenodo,arxiv")
+    d.add_argument("--match", help="only items whose repo URL / entry name contains one of these "
+                   "comma-separated substrings (case-insensitive), e.g. EgoFakeFantasy,z2_eq_bm4")
     d.add_argument("--no-update", action="store_true",
                    help="only fetch what is missing; leave existing clones and files as they are")
     d.add_argument("--prune", action="store_true",
