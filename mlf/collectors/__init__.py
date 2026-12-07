@@ -34,7 +34,7 @@ from pathlib import Path
 
 from ..core import RECORDS_DIR, merge_collected, read_jsonl, today, validate_record, write_jsonl
 
-COLLECTORS = ["palomar", "arxiv", "aixiv", "hexagon", "openai_math", "leanpool", "lib_dirs", "afp", "rocq_opam", "metamath", "github_search"]
+COLLECTORS = ["palomar", "arxiv", "aixiv", "hexagon", "openai_math", "leanpool", "lib_dirs", "afp", "rocq_opam", "metamath", "github_search", "deepmind_formal_papers"]
 
 UA = "math-logic-formalizations-collector/1.0 (+https://github.com/BedrockInstitute)"
 

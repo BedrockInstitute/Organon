@@ -208,3 +208,43 @@ class GithubSearchTest(unittest.TestCase):
         self.assertEqual(r["subfields"], ["set-theory"])
         self.assertEqual(r["assistants"], ["lean4"])
         self.assertEqual(validate_record(r), [])
+
+
+class DeepMindFormalPapersTest(unittest.TestCase):
+    from mlf.collectors import deepmind_formal_papers as D
+
+    P = {"slug": "arxiv-2612.00001", "arxiv_id": "2612.00001", "year": 2026, "repo_name": "formal-papers-2026",
+         "repo_subdir": "arxiv/2612.00001/", "title": "Forcing over models of ZF", "authors": "A. B, C. D and E. F",
+         "primary_category": "math.LO", "license_name": "CC BY 4.0", "loc": 10, "lean_files": 2,
+         "theorem_count": 3, "axiom_tier": "standard", "megatheorem_count": 0, "has_errata": 0,
+         "is_disproof": 0, "errata_count": 0}
+
+    def test_classify(self):
+        c = self.D.classify
+        self.assertEqual(c(self.P, {"primary": "math.LO", "cats": ["math.LO"]}, "")[0], "core")
+        p = dict(self.P, primary_category="math.GN", title="Spaces of functions")
+        self.assertEqual(c(p, {"primary": "math.GN", "cats": ["math.GN", "math.LO"]}, "")[0], "boundary")
+        p = dict(self.P, primary_category="math.GN", title="Cardinal invariants of the continuum")
+        self.assertEqual(c(p, {"primary": "math.GN", "cats": ["math.GN", "math.LO"]}, "")[0], "core")
+        p = dict(self.P, primary_category="cs.FL", title="Fast DFA minimisation")
+        self.assertEqual(c(p, {"primary": "cs.FL", "cats": ["cs.FL", "cs.LO"]}, p["title"])[0], "unscreened")
+        self.assertEqual(c(p, {"primary": "cs.FL", "cats": ["cs.FL", "cs.LO"]}, "modal logic of DFAs")[0], "boundary")
+        self.assertIsNone(c(dict(self.P, primary_category="cs.CV"), {"primary": "cs.CV", "cats": ["cs.CV"]}, ""))
+
+    def test_record_is_valid(self):
+        r = self.D.paper_record(self.P, {"primary": "math.LO", "cats": ["math.LO"], "abstract": "We force."},
+                                "core", "x", "leanprover/lean4:v4.36.0", "2026-12-07")
+        self.assertEqual(validate_record(r), [])
+        self.assertEqual(r["authors"], ["A. B", "C. D", "E. F"])
+        self.assertIn("set-theory", r["subfields"])
+        self.assertEqual(r["permitted_axioms"], ["propext", "Classical.choice", "Quot.sound"])
+
+    def test_parse_arxiv(self):
+        xml = (b'<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">'
+               b'<entry><id>http://arxiv.org/abs/math/0512416v2</id><summary> a\n b </summary>'
+               b'<arxiv:primary_category term="math.LO"/><category term="math.LO"/><category term="math.GN"/>'
+               b'<arxiv:journal_ref>J. Symb. Log.</arxiv:journal_ref></entry></feed>')
+        got = self.D.parse_arxiv(xml)
+        self.assertEqual(got["math/0512416"]["cats"], ["math.LO", "math.GN"])
+        self.assertEqual(got["math/0512416"]["abstract"], "a b")
+        self.assertEqual(got["math/0512416"]["journal_ref"], "J. Symb. Log.")

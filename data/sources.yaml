@@ -86,8 +86,8 @@ sources:
     kind: repo
     url: https://github.com/google-deepmind/formal-papers
     granularity: 一篇论文（年份仓库 formal-papers-<年> 中的 arxiv/<id>/ 目录）或一个 PaperLib 领域目录
-    collector: manual
-    cadence: monthly
+    collector: deepmind_formal_papers
+    cadence: weekly
     method: "站点目录 google-deepmind.github.io/formal-papers/data/catalog/opensource.json（2026-12-06 构建，24205 篇）× export.arxiv.org 分类：含 math.LO 者为核心（交叉列入且主分类非逻辑者为边缘，标题为集合论者仍为核心），仅 cs.LO 者按逻辑关键词定边缘/待筛；另人工挑选其他分类中的集合论论文；PaperLib 的 SetTheory、Logic、ModelTheory、Computability、Order 目录"
   - slug: postcutoff
     name: postcutoff / ai-math-catalogue

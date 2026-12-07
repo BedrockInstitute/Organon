@@ -140,6 +140,7 @@ python -m mlf build                 # regenerate dist/, docs/columns.md and the 
 | `rocq_opam` | Rocq opam repository | packages whose category tags concern logic |
 | `metamath` | Metamath set.mm | refreshes per-section theorem counts |
 | `github_search` | GitHub search | repositories with logic topics (set-theory, model-theory, homotopy-type-theory, …) in Lean / Agda / Rocq / Isabelle that are not yet in the list |
+| `deepmind_formal_papers` | DeepMind formal-papers | new papers in the site catalog whose arXiv classes include math.LO / cs.LO (categories cached in `data/cache/`, so only new ids hit arXiv); relevance is set by the classification rule, not left `unscreened`; refreshes per-paper statistics and flags papers that left the catalog |
 
 **Manual collection.** Sources without a collector (Mizar, the HOL family, Zenodo, Prove2Me, …) are curated by hand following [`docs/manual-collection.md`](docs/manual-collection.md).
 

@@ -51,6 +51,7 @@ jobs:
           labels: data-update
           add-paths: |
             data/records
+            data/cache
             dist
             docs/columns.md
             README.md

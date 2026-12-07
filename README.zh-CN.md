@@ -134,6 +134,7 @@ python -m mlf build                 # 生成 dist/、docs/columns.md 与 README 
 | `rocq_opam` | Rocq opam 仓库 | category 标签与逻辑相关的包 |
 | `metamath` | Metamath set.mm | 刷新各章节的定理数 |
 | `github_search` | GitHub 搜索 | 逻辑相关 topic（set-theory、model-theory、homotopy-type-theory 等）下、Lean / Agda / Rocq / Isabelle 语言、清单中还没有的仓库 |
+| `deepmind_formal_papers` | DeepMind formal-papers | 站点目录中新出现、arXiv 分类含 math.LO / cs.LO 的论文（分类缓存在 `data/cache/`，只为新编号查询 arXiv）；相关度按分类规则直接给出，不标 `unscreened`；刷新每篇的统计字段，标出已从目录移除的论文 |
 
 **手工采集。** 没有采集器的来源（Mizar、HOL 系、Zenodo、Hexagon、Prove2Me 等）按 [`docs/manual-collection.md`](docs/manual-collection.md) 的规范补充。
 
