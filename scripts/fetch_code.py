@@ -14,7 +14,10 @@ the list no longer names are reported; --prune deletes them.
 What gets fetched (one copy per repo / entry, deduplicated across records):
   github   every distinct `repo`; shallow clone of the default branch, plus every
            pinned `commit` fetched with depth 1 and tagged organon/<sha12>
-           (--full: complete history instead)
+           (--full: complete history instead). Repos in SPARSE_REPOS (very large
+           multi-paper repos such as google-deepmind/formal-papers-<year>) are cloned
+           blobless and sparse: only the `subdir`s the list names (plus top-level
+           files) are checked out; the checkout set is refreshed on every run
   afp      per-entry release tarball isa-afp.org/release/afp-<entry>-current.tar.gz
   mizar    the referenced MML articles, mizar.uwb.edu.pl/version/current/mml/<art>.miz
            (MizarProject/mml is not a public GitHub repo)
@@ -49,11 +52,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / "dist" / "records.jsonl"
 UA = "organon-fetch-code/1.0"
+# repos too large to check out whole: only the subdirs named by the records are fetched
+SPARSE_REPOS = re.compile(r"^https://github\.com/google-deepmind/formal-papers(-[\w.-]+)?$")
 
 
 # ---------------------------------------------------------------- targets
 def load_targets(relevance: set[str]):
     gh: dict[str, set[str]] = defaultdict(set)          # repo url -> pinned commits
+    sparse: dict[str, set[str]] = defaultdict(set)      # sparse repo url -> subdirs
     afp: set[str] = set()
     mizar: set[str] = set()
     zenodo: dict[str, set[str] | None] = {}             # record id -> file names (None = all)
@@ -69,9 +75,12 @@ def load_targets(relevance: set[str]):
         if host == "mizar.uwb.edu.pl" or repo == "https://github.com/MizarProject/mml":
             mizar.add(r["source_record_id"].lower())
         elif repo.startswith("https://github.com/"):
-            gh[repo.rstrip("/")]
+            repo = repo.rstrip("/")
+            gh[repo]
             if r.get("commit"):
-                gh[repo.rstrip("/")].add(r["commit"])
+                gh[repo].add(r["commit"])
+            if SPARSE_REPOS.match(repo):
+                sparse[repo].add((r.get("subdir") or "").strip("/"))
         elif host == "isa-afp.org":
             m = re.search(r"/(?:entries|AFP)/([A-Za-z0-9_\-]+)", url)
             afp.add(m.group(1) if m else r["source_record_id"])
@@ -95,7 +104,9 @@ def load_targets(relevance: set[str]):
                 arxiv.add(m.group(1))
         else:
             skipped[f"{host or '-'} / {kind}"] += 1
-    return gh, afp, mizar, zenodo, arxiv, skipped
+    # a record without subdir means "the whole repo": drop sparseness for that repo
+    sparse = {k: v for k, v in sparse.items() if "" not in v}
+    return gh, sparse, afp, mizar, zenodo, arxiv, skipped
 
 
 def mizar_url(art: str) -> str:
@@ -174,7 +185,7 @@ def fmt(n: float | None) -> str:
 
 
 def estimate(args) -> int:
-    gh, afp, mizar, zen, arx, skipped = load_targets(args.relevance)
+    gh, sparse, afp, mizar, zen, arx, skipped = load_targets(args.relevance)
     too_big: list[tuple[str, str, int]] = []
     if not gh_token():
         print("warning: no GitHub token (GITHUB_TOKEN or `gh auth login`); "
@@ -190,7 +201,10 @@ def estimate(args) -> int:
     rows: list[tuple[str, str, int | None, str]] = []
     with cf.ThreadPoolExecutor(args.jobs) as ex:
         for repo, size, err in ex.map(gh_size, sorted(gh)):
-            rows.append(("github", repo, size, err or f"{len(gh[repo])} pinned commit(s)"))
+            note = err or f"{len(gh[repo])} pinned commit(s)"
+            if repo in sparse and not err:
+                note += f"; sparse, {len(sparse[repo])} subdir(s): whole-repo size, actual download far smaller"
+            rows.append(("github", repo, size, note))
         for entry, size in zip(sorted(afp), ex.map(lambda e: http_size(afp_url(e)), sorted(afp))):
             rows.append(("afp", entry, size, "tar.gz (unpacked ≈ 3-5x)"))
         for art, size in zip(sorted(mizar), ex.map(lambda a: http_size(mizar_url(a)), sorted(mizar))):
@@ -304,11 +318,12 @@ def git(*a, cwd=None):
     return p.stdout.strip()
 
 
-def fetch_github(repo: str, commits: set[str], ctx) -> str:
+def fetch_github(repo: str, commits: set[str], ctx, subdirs: set[str] | None = None) -> str:
     """Clone, or bring an existing clone up to the remote default branch.
 
     Shallow clones stay shallow (depth 1) unless --full, which unshallows them; full
-    clones are never made shallow. A clone with local edits is left alone."""
+    clones are never made shallow. A clone with local edits is left alone.
+    With subdirs: blobless clone with a cone-mode sparse checkout of just those dirs."""
     dest = ctx.root / "github" / repo.removeprefix("https://github.com/")
     url = repo + ".git"
     if (dest / ".git").exists():
@@ -322,12 +337,22 @@ def fetch_github(repo: str, commits: set[str], ctx) -> str:
         if dest.exists():
             shutil.rmtree(dest)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        git("clone", "--quiet", *([] if ctx.full else ["--depth", "1"]), url, str(dest))
+        if subdirs:
+            git("clone", "--quiet", "--filter=blob:none", "--no-checkout",
+                *([] if ctx.full else ["--depth", "1"]), url, str(dest))
+            git("sparse-checkout", "set", "--cone", *sorted(subdirs), cwd=dest)
+            git("checkout", "--quiet", cwd=dest)
+        else:
+            git("clone", "--quiet", *([] if ctx.full else ["--depth", "1"]), url, str(dest))
         status = "new"
     elif not ctx.update:
         status = "exists"
+        if subdirs:  # newly listed papers still get checked out
+            git("sparse-checkout", "set", "--cone", *sorted(subdirs), cwd=dest)
     else:
-        git("remote", "set-url", "origin", url, cwd=dest)  # follows renames recorded in the list
+        git("remote", "set-url", "origin", url, cwd=dest)
+        if subdirs:
+            git("sparse-checkout", "set", "--cone", *sorted(subdirs), cwd=dest)  # follows renames recorded in the list
         if git("status", "--porcelain", "--untracked-files=no", cwd=dest):
             return "skipped: local changes in working tree"
         shallow = git("rev-parse", "--is-shallow-repository", cwd=dest) == "true"
@@ -415,13 +440,13 @@ def fetch_zenodo(rid: str, wanted, ctx) -> str:
 def run_download(args) -> int:
     root = Path(args.dest).expanduser().resolve()
     root.mkdir(parents=True, exist_ok=True)
-    gh, afp, mizar, zen, arx, skipped = load_targets(args.relevance)
+    gh, sparse, afp, mizar, zen, arx, skipped = load_targets(args.relevance)
     ctx = argparse.Namespace(root=root, full=args.full, update=not args.no_update,
                              zenodo_max=args.zenodo_max_gb * 2**30, expected=set(),
                              manifest=Manifest(root / ".organon-fetch.json"))
     jobs = []
     if "github" in args.only:
-        jobs += [("github", r, lambda r=r: fetch_github(r, gh[r], ctx)) for r in sorted(gh)]
+        jobs += [("github", r, lambda r=r: fetch_github(r, gh[r], ctx, sparse.get(r))) for r in sorted(gh)]
         ctx.expected |= {root / "github" / r.removeprefix("https://github.com/") for r in gh}
     if "afp" in args.only:
         jobs += [("afp", e, lambda e=e: fetch_afp(e, ctx)) for e in sorted(afp)]
