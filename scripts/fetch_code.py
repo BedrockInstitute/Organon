@@ -502,9 +502,19 @@ def run_download(args) -> int:
                 if p.parent != root / "github" and p.parent.parent == root / "github" and not any(p.parent.iterdir()):
                     p.parent.rmdir()
     log.close()
-    du = subprocess.run(["du", "-sh", str(root)], capture_output=True, text=True).stdout.split("\t")[0]
     summary = ", ".join(f"{n} {k}" for k, n in sorted(counts.items()))
-    print(f"\n{summary}; disk use: {du}")
+    if args.match:
+        # du over the whole destination takes minutes on a large external disk: only the matched items
+        where = {"github": lambda n: root / "github" / n.removeprefix("https://github.com/"),
+                 "afp": lambda n: root / "afp" / n, "mizar": lambda n: root / "mizar" / f"{n}.miz",
+                 "arxiv": lambda n: root / "arxiv" / f"{n}.tar.gz", "zenodo": lambda n: root / "zenodo" / n}
+        paths = [str(p) for k, n, _ in jobs if (p := where[k](n)).exists()]
+        out = subprocess.run(["du", "-shc", *paths], capture_output=True, text=True).stdout if paths else ""
+        print(f"\n{summary}; size of matched items: {out.splitlines()[-1].split()[0] if out else '0'}")
+    else:
+        print(f"\n{summary}; computing disk use of {root} (may take minutes; Ctrl-C is safe now) ...", flush=True)
+        du = subprocess.run(["du", "-sh", str(root)], capture_output=True, text=True).stdout.split("\t")[0]
+        print(f"disk use: {du}")
     return 1 if counts.get("FAILED") else 0
 
 
