@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **2470**；合并后成果数 **2412**（跨来源重复 52 组）。
+记录总数 **2471**；合并后成果数 **2413**（跨来源重复 52 组）。
 
-相关度：核心 1341，边缘 910，未筛选 196，已排除 23
+相关度：核心 1342，边缘 910，未筛选 196，已排除 23
 
 ## 按来源
 
@@ -20,7 +20,7 @@
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1091 | 408 | 513 | 170 | 0 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
-| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 94 | 39 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
+| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 40 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
@@ -41,8 +41,8 @@
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
 | 一般逻辑（命题/一阶/高阶逻辑） | 593 | 261 |
-| 证明论 | 438 | 275 |
-| 集合论 | 415 | 334 |
+| 证明论 | 439 | 276 |
+| 集合论 | 416 | 335 |
 | 非经典逻辑（模态/直觉主义/多值/时序等） | 367 | 242 |
 | 可计算性/递归论 | 344 | 199 |
 | 模型论 | 278 | 198 |
@@ -66,7 +66,7 @@
 | --- | ---: | ---: |
 | Lean 4 | 1686 | 818 |
 | Agda | 209 | 123 |
-| Rocq/Coq | 208 | 143 |
+| Rocq/Coq | 209 | 144 |
 | Isabelle/HOL | 188 | 116 |
 | Mizar | 75 | 70 |
 | Metamath | 40 | 34 |
@@ -92,7 +92,7 @@
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
 | 大型多成果仓库中的子目录 | 1167 | 464 |
-| GitHub/GitLab 独立仓库 | 429 | 298 |
+| GitHub/GitLab 独立仓库 | 430 | 299 |
 | 大型库中的模块目录 | 350 | 252 |
 | 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 274 | 196 |
 | 平台托管（无独立仓库） | 123 | 72 |

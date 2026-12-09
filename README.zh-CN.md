@@ -47,9 +47,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-12-07。记录总数 **2470**；合并后成果数 **2412**（跨来源重复 52 组）。
+数据快照：2026-12-09。记录总数 **2471**；合并后成果数 **2413**（跨来源重复 52 组）。
 
-相关度：核心 1341，边缘 910，未筛选 196，已排除 23
+相关度：核心 1342，边缘 910，未筛选 196，已排除 23
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -65,7 +65,7 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1091 | 408 | 513 | 170 | 0 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub 搜索](https://github.com/search) | catalogue | 120 | 97 | 23 | 0 | 0 | Agda、Lean 4 |
-| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 94 | 39 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
+| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 40 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 26 | 17 | 9 | 0 | 0 | Agda |
