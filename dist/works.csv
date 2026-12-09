@@ -1358,7 +1358,6 @@ W-92e65b0698,1Lab 模块目录 src/Homotopy,边缘,同伦类型论/单值基础,
 W-470ebf53d6,1Lab 模块目录 src/Order,边缘,代数逻辑; 范畴逻辑/拓扑斯,Agda,1lab,1,1lab:src/Order,https://github.com/the1lab/1lab/tree/d45acb1d16acb2472ade6f1cfbad4ba00867ad1c/src/Order
 W-ce5c4105fe,1Lab 模块目录 src/Order/DCPO,边缘,程序语义/域理论,Agda,1lab,1,1lab:src/Order/DCPO,https://github.com/the1lab/1lab/tree/d45acb1d16acb2472ade6f1cfbad4ba00867ad1c/src/Order/DCPO
 W-6d8b95ea04,1jkunz1/Agda-Projects — Programming Language Concepts,未筛选,类型论,Agda,github-search,1,github-search:1jkunz1/Agda-Projects,https://github.com/1jkunz1/Agda-Projects
-W-f445753c62,2406.12540,边缘,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,deepmind-formal-papers,1,deepmind-formal-papers:arxiv-2406.12540,https://github.com/google-deepmind/formal-papers-2024/tree/main/arxiv/2406.12540
 W-0bf1a48b2d,"44yyyy/cantor-schroder-bernstein-lean4 — Final project for CSCI 1715: Formal Proof and Verification @ Brown University. Lean 4 formalization of ZFC set theory, proving Cantor's theorem and Cantor-Schröder-Bernstein.",未筛选,,Lean 4,github-search,1,github-search:44yyyy/cantor-schroder-bernstein-lean4,https://github.com/44yyyy/cantor-schroder-bernstein-lean4
 W-5540690cdc,7654321s/zero-forcing-recovery,未筛选,集合论,Lean 4,github-search,1,github-search:7654321s/zero-forcing-recovery,https://github.com/7654321s/zero-forcing-recovery
 W-fa2300cf14,792 Minimally Infinitesimally Rigid Real Embeddings of G_1664 in R^3 and a Formally Verified Omega(2.70987^|V|) Spatial Lower Bound,未筛选,,Lean 4,hexagon,1,hexagon:2612.00798,https://github.com/ivan-fr/spatial-g1664-records-v2
@@ -2169,6 +2168,7 @@ W-ae95fadc11,HaskDev0/Linear-Logic-Cat-semantics — Categorical Semantics of In
 W-d0eb412b39,"HaveMindHive/shared-now — A precise shared now from Turaq Rayn-McLean's observer/operator construction, computed exactly",未筛选,可计算性/递归论,Lean 4,github-search,1,github-search:HaveMindHive/shared-now,https://github.com/HaveMindHive/shared-now
 W-c3ba22c201,"Hennessy-Milner Logic in CSLib, the Lean Computer Science Library",未筛选,程序语义/域理论,Lean 4,deepmind-formal-papers,1,deepmind-formal-papers:arxiv-2602.15409,https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2602.15409
 W-275c82d507,Hereditarily rigid relations,边缘,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,deepmind-formal-papers,1,deepmind-formal-papers:arxiv-1505.02691,https://github.com/google-deepmind/formal-papers-2015/tree/main/arxiv/1505.02691
+W-f445753c62,Heritability of Kőnig's Property from finite edge sets,边缘,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,deepmind-formal-papers,1,deepmind-formal-papers:arxiv-2406.12540,https://github.com/google-deepmind/formal-papers-2024/tree/main/arxiv/2406.12540
 W-b84f65b7b1,HermesBDD: A Multi-Core and Multi-Platform Binary Decision Diagram Package,边缘,一般逻辑（命题/一阶/高阶逻辑）,Lean 4,deepmind-formal-papers,1,deepmind-formal-papers:arxiv-2305.00039,https://github.com/google-deepmind/formal-papers-2023/tree/main/arxiv/2305.00039
 W-4f1339eb2d,"HevisNico/kernel-R — Analog networks whose learning ends by itself, in a state computed before they run. Proved in Lean 4 on the models: learning stops, memory freezes, inverter cells give every Boolean function. Preregistered SKY130 simulations: 168 new networks (not, and-or, xor), all 128 counted predictions held.",未筛选,可计算性/递归论,Lean 4,github-search,1,github-search:HevisNico/kernel-R,https://github.com/HevisNico/kernel-R
 W-f59f0946b0,Hexirp/combinatory-type-theory,未筛选,,Rocq/Coq,github-search,1,github-search:Hexirp/combinatory-type-theory,https://github.com/Hexirp/combinatory-type-theory
@@ -3151,15 +3151,12 @@ W-c055c273c5,columbia/VIA — Mirror of Artifact for OSDI 22 Paper: Design and V
 W-275eba46f5,columbia/osdi-paper196-ae — Artifact for OSDI 22 Paper: Design and Verification of the Arm Confidential Compute Architecture,未筛选,可计算性/递归论,Rocq/Coq,github-search,1,github-search:columbia/osdi-paper196-ae,https://github.com/columbia/osdi-paper196-ae
 W-0ef3dc160b,cook-levin-lean,边缘,计算复杂性/证明复杂性; 可计算性/递归论,Lean 4,leanpool,1,leanpool:candidate-cook-levin-lean-breuker,
 W-9a0d99a399,coq-autosubst — Coq library for parallel de Bruijn substitutions,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-autosubst,https://github.com/coq-community/autosubst
-W-f0b7c790fa,coq-bonsai — Generate a fresh Bonsai on your terminal,未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-bonsai,https://github.com/foobar-land/coq-bonsai
 W-a73bfbc348,coq-cats-in-zfc — Category theory in ZFC,未筛选,集合论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,github-search; rocq,2,github-search:rocq-archive/cats-in-zfc; rocq:opam/coq-cats-in-zfc,https://github.com/rocq-archive/cats-in-zfc; https://github.com/coq-contribs/cats-in-zfc
 W-356b29c336,coq-cds4ltl — A Calculational Deductive System for Linear Temporal Logic,未筛选,非经典逻辑（模态/直觉主义/多值/时序等）; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-cds4ltl,https://github.com/jwiegley/coq-cds4ltl
 W-e209f09306,coq-cfgv — Generic Proofs about Alpha Equality and Substitution,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-cfgv,https://github.com/coq-contribs/cfgv
-W-ca31a37afc,coq-checker — The Mutilated Checkerboard,未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-checker,https://github.com/coq-contribs/checker
 W-37ba1a4684,coq-classical-realizability — Krivine's classical realizability,未筛选,数学基础/形式系统元理论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-classical-realizability,https://github.com/coq-contribs/classical-realizability
 W-d828e7b7b4,coq-color — A library on rewriting theory and termination,未筛选,λ演算/组合子逻辑; 类型论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-color,https://github.com/fblanqui/color/
 W-25a8c112ee,"coq-comp-dec-modal — Constructive proofs of soundness and completeness for K, K*, CTL, PDL, and PDL with converse",未筛选,非经典逻辑（模态/直觉主义/多值/时序等）; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-comp-dec-modal,https://github.com/coq-community/comp-dec-modal
-W-d9f64c0730,coq-coqoban — Coqoban (Sokoban in Coq),未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-coqoban,https://github.com/coq-community/coqoban
 W-78c3f8e75c,coq-coqrel — Binary logical relations library for the Coq proof assistant,未筛选,类型论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-coqrel,https://github.com/CertiKOS/coqrel
 W-a2f2604095,coq-dblib — Dblib,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-dblib,https://github.com/coq-contribs/dblib
 W-27817270ef,coq-domain-theory — Elements of Domain Theory,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-domain-theory,https://github.com/coq-contribs/domain-theory
@@ -3197,9 +3194,7 @@ W-1d5c4a2406,coq-pts — A formalisation of Pure Type Systems,未筛选,λ演算
 W-40e3118e93,coq-ptsf — Explicit Convertibility Proofs in Pure Type Systems,未筛选,类型论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-ptsf,https://github.com/coq-contribs/ptsf
 W-d3ed3196b7,coq-ramsey — Ramsey Theory,未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-ramsey,https://github.com/coq-contribs/ramsey
 W-a10fe6f8b5,coq-schroeder — The Theorem of Schroeder-Bernstein,未筛选,集合论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-schroeder,https://github.com/coq-contribs/schroeder
-W-8e3da84737,coq-shuffle — Gilbreath's card trick,未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-shuffle,https://github.com/coq-contribs/shuffle
 W-5fa919220e,coq-subst — The confluence of Hardin-Lévy lambda-sigma-lift-calcul,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-subst,https://github.com/coq-contribs/subst
-W-e43f89ed27,coq-sudoku — Sudoku solver certified in Coq,未筛选,一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-sudoku,https://github.com/coq-community/sudoku
 W-bcc05b5fb9,coq-topology,边缘,数学基础/形式系统元理论,Rocq/Coq,rocq,1,rocq:opam/coq-topology,https://github.com/coq-community/topology
 W-71a0c62588,coq-tree-calculus — A Coq library for tree calculus,未筛选,λ演算/组合子逻辑,Rocq/Coq,rocq,1,rocq:opam/coq-tree-calculus,https://github.com/barry-jay-personal/tree-calculus
 W-7adeb28eb6,coq-yalla — Yalla library,未筛选,数学基础/形式系统元理论; 一般逻辑（命题/一阶/高阶逻辑）,Rocq/Coq,rocq,1,rocq:opam/coq-yalla,https://github.com/olaure01/yalla

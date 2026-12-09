@@ -52,9 +52,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-12-09. **4003** records, merged into **3881** works (106 cross-source duplicate groups).
+Snapshot: 2026-12-09. **3998** records, merged into **3876** works (106 cross-source duplicate groups).
 
-Relevance: core 1381, boundary 921, unscreened 1678, excluded 23
+Relevance: core 1381, boundary 921, unscreened 1673, excluded 23
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -80,7 +80,7 @@ Relevance: core 1381, boundary 921, unscreened 1678, excluded 23
 | [Coq-HoTT library](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
 | [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [Other type theory / HoTT libraries](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda, Lean 4 |
-| [Rocq/Coq ecosystem](https://github.com/rocq-prover/opam) | library | 148 | 74 | 20 | 54 | 0 | Rocq/Coq |
+| [Rocq/Coq ecosystem](https://github.com/rocq-prover/opam) | library | 143 | 74 | 20 | 49 | 0 | Rocq/Coq |
 | [Archive of Formal Proofs (Isabelle)](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL, Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar Mathematical Library (MML)](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |

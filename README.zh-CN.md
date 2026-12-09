@@ -47,9 +47,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-12-09。记录总数 **4003**；合并后成果数 **3881**（跨来源重复 106 组）。
+数据快照：2026-12-09。记录总数 **3998**；合并后成果数 **3876**（跨来源重复 106 组）。
 
-相关度：核心 1381，边缘 921，未筛选 1678，已排除 23
+相关度：核心 1381，边缘 921，未筛选 1673，已排除 23
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -75,7 +75,7 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [Coq-HoTT 库](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
 | [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [其他类型论与同伦类型论库](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda、Lean 4 |
-| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 148 | 74 | 20 | 54 | 0 | Rocq/Coq |
+| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 143 | 74 | 20 | 49 | 0 | Rocq/Coq |
 | [Archive of Formal Proofs（Isabelle）](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL、Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar 数学库（MML）](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |

@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **4003**；合并后成果数 **3881**（跨来源重复 106 组）。
+记录总数 **3998**；合并后成果数 **3876**（跨来源重复 106 组）。
 
-相关度：核心 1381，边缘 921，未筛选 1678，已排除 23
+相关度：核心 1381，边缘 921，未筛选 1673，已排除 23
 
 ## 按来源
 
@@ -30,7 +30,7 @@
 | [Coq-HoTT 库](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
 | [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [其他类型论与同伦类型论库](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda、Lean 4 |
-| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 148 | 74 | 20 | 54 | 0 | Rocq/Coq |
+| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 143 | 74 | 20 | 49 | 0 | Rocq/Coq |
 | [Archive of Formal Proofs（Isabelle）](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL、Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar 数学库（MML）](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |
@@ -40,7 +40,7 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| 一般逻辑（命题/一阶/高阶逻辑） | 748 | 267 |
+| 一般逻辑（命题/一阶/高阶逻辑） | 743 | 267 |
 | 可计算性/递归论 | 524 | 208 |
 | 集合论 | 512 | 348 |
 | 证明论 | 487 | 285 |
@@ -65,7 +65,7 @@
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
 | Lean 4 | 2548 | 857 |
-| Rocq/Coq | 526 | 144 |
+| Rocq/Coq | 521 | 144 |
 | Agda | 519 | 123 |
 | Isabelle/HOL | 189 | 116 |
 | Mizar | 77 | 70 |
@@ -94,7 +94,7 @@
 | GitHub/GitLab 独立仓库 | 1561 | 320 |
 | 大型多成果仓库中的子目录 | 1224 | 482 |
 | 大型库中的模块目录 | 445 | 252 |
-| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 329 | 196 |
+| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 324 | 196 |
 | 未找到公开代码链接 | 258 | 53 |
 | 平台托管（无独立仓库） | 123 | 72 |
 | Zenodo 数据/代码包 | 32 | 4 |
