@@ -9959,3 +9959,8 @@ set:
     relevance_basis: 代理筛选 2026-12-10（仅依据标题）；采集依据：目录自动发现，待人工判断
     subfields: []
     subfield_note: UniMath 中的一般拓扑（滤子、拓扑空间、度量等），非集合论拓扑或逻辑。
+  github-search:UCLA-SEAL/DualVeri:
+    relevance: excluded
+    relevance_basis: 人工筛选 2026-12-10（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 数据密集型计算中的智能体证明与基于性质的测试（Lean 4），属软件验证，非逻辑

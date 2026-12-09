@@ -2,7 +2,7 @@
 
 记录总数 **3999**；合并后成果数 **3877**（跨来源重复 106 组）。
 
-相关度：核心 1890，边缘 1539，未筛选 4，已排除 566
+相关度：核心 1890，边缘 1539，未筛选 3，已排除 567
 
 ## 按来源
 
@@ -19,7 +19,7 @@
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub 搜索](https://github.com/search) | catalogue | 1079 | 460 | 362 | 2 | 255 | Lean 4、Agda |
+| [GitHub 搜索](https://github.com/search) | catalogue | 1079 | 460 | 362 | 1 | 256 | Lean 4、Agda |
 | [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 51 | 44 | 0 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
@@ -45,7 +45,7 @@
 | 一般逻辑（命题/一阶/高阶逻辑） | 551 | 285 |
 | 证明论 | 533 | 347 |
 | 非经典逻辑（模态/直觉主义/多值/时序等） | 459 | 302 |
-| 可计算性/递归论 | 440 | 258 |
+| 可计算性/递归论 | 439 | 258 |
 | 模型论 | 326 | 234 |
 | 程序语义/域理论 | 318 | 103 |
 | 同伦类型论/单值基础 | 283 | 167 |
@@ -64,7 +64,7 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 2116 | 1064 |
+| Lean 4 | 2115 | 1064 |
 | Rocq/Coq | 474 | 292 |
 | Agda | 466 | 261 |
 | Isabelle/HOL | 189 | 116 |
@@ -91,7 +91,7 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| GitHub/GitLab 独立仓库 | 1204 | 709 |
+| GitHub/GitLab 独立仓库 | 1203 | 709 |
 | 大型多成果仓库中的子目录 | 1144 | 491 |
 | 大型库中的模块目录 | 404 | 266 |
 | 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 324 | 225 |
