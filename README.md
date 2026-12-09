@@ -52,15 +52,15 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-12-09. **3848** records, merged into **3777** works (62 cross-source duplicate groups).
+Snapshot: 2026-12-09. **4003** records, merged into **3881** works (106 cross-source duplicate groups).
 
-Relevance: core 1381, boundary 921, unscreened 1523, excluded 23
+Relevance: core 1381, boundary 921, unscreened 1678, excluded 23
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | [Palomar](https://palomar-registry.org) | platform | 168 | 109 | 11 | 48 | 0 | Lean 4, Metamath |
 | [Hexagon](https://hexagonmath.org) | platform | 94 | 5 | 4 | 85 | 0 | Lean 4, Rocq/Coq |
-| [aiXiv](https://aixiv.online) | archive | 7 | 3 | 4 | 0 | 0 | Lean 4, Agda |
+| [aiXiv](https://aixiv.online) | archive | 162 | 3 | 4 | 155 | 0 | Lean 4, Isabelle (logic unspecified) |
 | [arXiv](https://arxiv.org) | archive | 171 | 64 | 49 | 58 | 0 | Lean 4, Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4, Rocq/Coq |
 | [OpenAI math repository](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
