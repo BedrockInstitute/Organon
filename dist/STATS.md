@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **3848**；合并后成果数 **3777**（跨来源重复 62 组）。
+记录总数 **4003**；合并后成果数 **3881**（跨来源重复 106 组）。
 
-相关度：核心 1381，边缘 921，未筛选 1523，已排除 23
+相关度：核心 1381，边缘 921，未筛选 1678，已排除 23
 
 ## 按来源
 
@@ -10,7 +10,7 @@
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | [Palomar](https://palomar-registry.org) | platform | 168 | 109 | 11 | 48 | 0 | Lean 4、Metamath |
 | [Hexagon](https://hexagonmath.org) | platform | 94 | 5 | 4 | 85 | 0 | Lean 4、Rocq/Coq |
-| [aiXiv](https://aixiv.online) | archive | 7 | 3 | 4 | 0 | 0 | Lean 4、Agda |
+| [aiXiv](https://aixiv.online) | archive | 162 | 3 | 4 | 155 | 0 | Lean 4、Isabelle（逻辑未区分） |
 | [arXiv](https://arxiv.org) | archive | 171 | 64 | 49 | 58 | 0 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
 | [OpenAI math 仓库](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
@@ -64,16 +64,16 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 2407 | 857 |
-| Rocq/Coq | 521 | 144 |
-| Agda | 515 | 123 |
+| Lean 4 | 2548 | 857 |
+| Rocq/Coq | 526 | 144 |
+| Agda | 519 | 123 |
 | Isabelle/HOL | 189 | 116 |
-| Mizar | 76 | 70 |
-| Isabelle（逻辑未区分） | 46 | 9 |
-| Metamath | 45 | 34 |
-| HOL Light | 10 | 8 |
+| Mizar | 77 | 70 |
+| Isabelle（逻辑未区分） | 53 | 9 |
+| Metamath | 49 | 34 |
+| HOL Light | 12 | 8 |
 | Isabelle/ZF | 9 | 9 |
-| HOL4 | 5 | 3 |
+| HOL4 | 6 | 3 |
 | Lean 3 | 4 | 3 |
 | 其他 | 3 | 0 |
 | Naproche | 2 | 2 |
@@ -91,11 +91,11 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| GitHub/GitLab 独立仓库 | 1514 | 320 |
+| GitHub/GitLab 独立仓库 | 1561 | 320 |
 | 大型多成果仓库中的子目录 | 1224 | 482 |
 | 大型库中的模块目录 | 445 | 252 |
 | 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 329 | 196 |
-| 未找到公开代码链接 | 150 | 53 |
+| 未找到公开代码链接 | 258 | 53 |
 | 平台托管（无独立仓库） | 123 | 72 |
 | Zenodo 数据/代码包 | 32 | 4 |
 | 只有论文或文档，未见代码 | 6 | 2 |

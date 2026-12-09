@@ -47,15 +47,15 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-12-09。记录总数 **3848**；合并后成果数 **3777**（跨来源重复 62 组）。
+数据快照：2026-12-09。记录总数 **4003**；合并后成果数 **3881**（跨来源重复 106 组）。
 
-相关度：核心 1381，边缘 921，未筛选 1523，已排除 23
+相关度：核心 1381，边缘 921，未筛选 1678，已排除 23
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | [Palomar](https://palomar-registry.org) | platform | 168 | 109 | 11 | 48 | 0 | Lean 4、Metamath |
 | [Hexagon](https://hexagonmath.org) | platform | 94 | 5 | 4 | 85 | 0 | Lean 4、Rocq/Coq |
-| [aiXiv](https://aixiv.online) | archive | 7 | 3 | 4 | 0 | 0 | Lean 4、Agda |
+| [aiXiv](https://aixiv.online) | archive | 162 | 3 | 4 | 155 | 0 | Lean 4、Isabelle（逻辑未区分） |
 | [arXiv](https://arxiv.org) | archive | 171 | 64 | 49 | 58 | 0 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
 | [OpenAI math 仓库](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
