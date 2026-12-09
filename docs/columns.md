@@ -17,6 +17,7 @@
 | `authors` | 作者 | list[str] |  |  |
 | `summary` | 描述 | str |  |  |
 | `year` | 年份 | int |  | 首次发布或登记的年份 |
+| `published_date` | 发布日期 | date |  | 首次发布或登记的日期（YYYY-MM-DD）：arXiv/aiXiv/Hexagon 的首版日期、Palomar 登记日期、GitHub 仓库创建日期；采集器自动填写 |
 | `arxiv_classes` | arXiv分类 | list[str] |  |  |
 | `msc2020` | MSC2020 | list[str] |  |  |
 | `tags` | 标签 | list[str] |  | 自由标签，小写短横线，如 `forcing`、`incompleteness`、`cubical`、`statement-only` |

@@ -3,8 +3,9 @@
 Queries the export.arxiv.org Atom API for papers submitted in the last
 MLF_ARXIV_DAYS days (default 14) in math.LO or cs.LO whose abstract or comments
 mention a proof assistant. New papers are added with relevance `unscreened`;
-existing records are never modified (REFRESH_FIELDS is empty), so curated rows
-are safe. Code links are taken from the abstract and comments.
+existing records only get `published_date` filled in (REFRESH_FIELDS), so curated
+rows are safe; records older than the window that still lack it are looked up by
+id. Code links are taken from the abstract and comments.
 """
 from __future__ import annotations
 
@@ -16,7 +17,7 @@ import xml.etree.ElementTree as ET
 
 SOURCES = ["arxiv"]
 MODE = "update"
-REFRESH_FIELDS: set[str] = set()
+REFRESH_FIELDS = {"published_date"}
 
 API = "https://export.arxiv.org/api/query"
 NS = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
@@ -38,6 +39,12 @@ CODE_RE = re.compile(r"https?://(?:github\.com|gitlab\.[\w.]+|zenodo\.org|doi\.o
 # arXiv secondary class -> our subfield (rough first guess for unscreened rows)
 MSC_HINTS = {"03C": "model-theory", "03D": "computability", "03E": "set-theory", "03F": "proof-theory",
              "03B": "general-logic", "03G": "algebraic-logic", "03H": "nonstandard-analysis"}
+
+
+def day(s) -> str:
+    """'2026-12-03T17:59:59Z' -> '2026-12-03'; '' when it is not a date."""
+    s = str(s or "")[:10]
+    return s if re.match(r"^\d{4}-\d{2}-\d{2}$", s) else ""
 
 
 def build_query(days: int) -> str:
@@ -86,6 +93,7 @@ def to_record(p: dict, snapshot: str) -> dict | None:
         "authors": p["authors"],
         "summary": p["summary"][:800],
         "year": int(p["published"][:4]) if p["published"] else None,
+        "published_date": day(p["published"]),
         "arxiv_classes": p["cats"],
         "msc2020": msc,
         "assistants": assistants,
@@ -121,4 +129,28 @@ def collect(ctx) -> list[dict]:
         start += 100
         time.sleep(3)  # arXiv API etiquette
     ctx.log.append(f"query window {days} days: {len(out)} candidate papers")
+    out += backfill_dates(ctx, {r["id"] for r in out})
+    return out
+
+
+def backfill_dates(ctx, fresh: set[str]) -> list[dict]:
+    """Partial records {id, published_date} for existing arXiv rows that lack the date."""
+    from ..core import RECORDS_DIR, read_jsonl
+    path = RECORDS_DIR / "arxiv.jsonl"
+    todo = [r["source_record_id"] for r in (read_jsonl(path) if path.exists() else [])
+            if not r.get("published_date") and r["id"] not in fresh]
+    out = []
+    for i in range(0, len(todo), 100):
+        time.sleep(3)
+        try:
+            raw = ctx.get(API, {"id_list": ",".join(todo[i:i + 100]), "max_results": 100})
+        except Exception as e:  # noqa: BLE001 - a failed backfill must not lose the new papers
+            ctx.log.append(f"date backfill stopped: {e}")
+            break
+        for e in ET.fromstring(raw).findall("a:entry", NS):
+            p = parse_entry(e)
+            if day(p["published"]):
+                out.append({"id": f"arxiv:{p['aid']}", "published_date": day(p["published"])})
+    if todo:
+        ctx.log.append(f"published_date backfill: {len(out)}/{len(todo)} older papers")
     return out

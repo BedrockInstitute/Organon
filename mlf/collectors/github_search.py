@@ -17,9 +17,11 @@ import time
 import urllib.parse
 import urllib.request
 
+from .arxiv import day
+
 SOURCES = ["github-search"]
 MODE = "update"
-REFRESH_FIELDS = {"snapshot_date", "platform_status"}
+REFRESH_FIELDS = {"snapshot_date", "platform_status", "published_date"}
 
 API = "https://api.github.com/search/repositories"
 TOPICS = ["set-theory", "model-theory", "mathematical-logic", "computability-theory", "computability",
@@ -103,6 +105,7 @@ def to_record(it: dict, hits: list[str], snapshot: str) -> dict:
         "subfields": subs[:3], "title": full + (f" — {it['description']}" if it.get("description") else ""),
         "authors": [it["owner"]["login"]], "summary": it.get("description") or "",
         "year": int(it["created_at"][:4]) if it.get("created_at") else None, "tags": topics[:15],
+        "published_date": day(it.get("created_at")),
         "assistants": [assistant_of(it) or "other"],
         "assistant_evidence": "files" if it.get("language") in LANGUAGES else "claimed",
         "artifact_kind": "repo", "code_host": "github.com", "repo": it["html_url"],
@@ -117,7 +120,9 @@ def to_record(it: dict, hits: list[str], snapshot: str) -> dict:
 def collect(ctx) -> list[dict]:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     seen = known_repos()
+    own = _own_ids()
     found: dict[str, tuple[dict, list[str]]] = {}
+    dates: dict[str, str] = {}
     queries = [(f"topic:{t} language:\"{l}\" fork:false", t) for t in TOPICS for l in LANGUAGES]
     queries += [(f"topic:{t} topic:{a} fork:false", t) for t in TOPICS for a in ("agda", "lean4", "coq", "rocq")]
     queries += [(f"{k} in:name,description language:\"{l}\" fork:false", k.strip('"')) for k in KEYWORDS
@@ -133,7 +138,17 @@ def collect(ctx) -> list[dict]:
                 continue
             key = it["full_name"].lower()
             if key in seen:
+                if key in own and day(it.get("created_at")):
+                    dates[own[key]] = day(it.get("created_at"))
                 continue
             found.setdefault(key, (it, []))[1].append(hit)
     ctx.log.append(f"{len(queries)} queries, {len(found)} repositories not yet in the list")
-    return [to_record(it, hits, ctx.snapshot) for it, hits in found.values()]
+    return ([to_record(it, hits, ctx.snapshot) for it, hits in found.values()]
+            + [{"id": rid, "published_date": d} for rid, d in dates.items()])
+
+
+def _own_ids() -> dict[str, str]:
+    """lower-case owner/name -> id of this source's existing rows (to refresh their published_date)."""
+    from ..core import RECORDS_DIR, read_jsonl
+    path = RECORDS_DIR / "github-search.jsonl"
+    return {r["source_record_id"].lower(): r["id"] for r in (read_jsonl(path) if path.exists() else [])}

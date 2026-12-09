@@ -341,3 +341,40 @@ class CollectorFixes20261210Test(unittest.TestCase):
         r = D.paper_record(p, {"title": "Real title", "cats": ["math.LO"]}, "core", "x", "t", "2026-12-10")
         self.assertEqual(r["title"], "Real title")
         self.assertEqual(r["references"][0]["title"], "Real title")
+
+
+class PublishedDateTest(unittest.TestCase):
+    def test_day(self):
+        from mlf.collectors.arxiv import day
+        self.assertEqual(day("2026-12-03T17:59:59Z"), "2026-12-03")
+        self.assertEqual(day("2026-12-03"), "2026-12-03")
+        self.assertEqual(day(None), "")
+        self.assertEqual(day("Dec 2026"), "")
+
+    def test_collectors_fill_it(self):
+        from mlf.collectors import aixiv, github_search, palomar
+        r = aixiv.to_record({"aixiv_id": "2612.1", "title": "Lean 4 forcing", "published": "2026-12-04T08:00:00Z",
+                             "categories": ["math.LO"]}, "2026-12-10")
+        self.assertEqual(r["published_date"], "2026-12-04")
+        it = {"full_name": "a/b", "html_url": "https://github.com/a/b", "owner": {"login": "a"},
+              "created_at": "2026-12-05T01:02:03Z", "language": "Lean"}
+        self.assertEqual(github_search.to_record(it, ["zfc"], "2026-12-10")["published_date"], "2026-12-05")
+        self.assertEqual(palomar.registered("PALOMAR-2026-12-07-000004"), "2026-12-07")
+        self.assertIn("published_date", palomar.REFRESH_FIELDS)
+
+    def test_refresh_does_not_touch_curated_fields(self):
+        old = [{"id": "arxiv:1", "title": "kept", "relevance": "core", "manual_fields": ["relevance"]}]
+        new, added = _apply_update(old, [{"id": "arxiv:1", "published_date": "2026-12-01", "title": "x"}],
+                                   {"published_date"})
+        self.assertEqual((new[0]["published_date"], new[0]["title"], added), ("2026-12-01", "kept", []))
+
+    def test_recent_section(self):
+        from mlf.build import recent
+        recs = [{"id": "s:1", "source": "arxiv", "relevance": "core", "title": "A | B", "record_url": "https://x/1",
+                 "published_date": "2026-12-08", "snapshot_date": "2026-12-09"},
+                {"id": "s:2", "source": "arxiv", "relevance": "core", "title": "old", "record_url": "https://x/2",
+                 "published_date": "2026-11-01", "snapshot_date": "2026-12-09"}]
+        out = "\n".join(recent(recs))
+        self.assertIn("2026-12-03 至 2026-12-09", out)
+        self.assertIn("A \\| B", out)
+        self.assertNotIn("old", out)

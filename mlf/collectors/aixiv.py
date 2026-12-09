@@ -10,11 +10,11 @@ from __future__ import annotations
 
 import re
 
-from .arxiv import ASSISTANT_PATTERNS, CODE_RE
+from .arxiv import ASSISTANT_PATTERNS, CODE_RE, day
 
 SOURCES = ["aixiv"]
 MODE = "update"
-REFRESH_FIELDS: set[str] = set()
+REFRESH_FIELDS = {"published_date"}
 
 API = "https://aixiv.online/api/v1/papers"
 CATEGORIES = ["math.LO", "cs.LO"]
@@ -56,6 +56,7 @@ def to_record(p: dict, snapshot: str) -> dict | None:
         "title": p.get("title", aid), "authors": p.get("authors") or [],
         "summary": re.sub(r"\s+", " ", p.get("abstract") or "")[:800],
         "year": int(str(p["published"])[:4]) if p.get("published") else None,
+        "published_date": day(p.get("published")),
         "arxiv_classes": p.get("categories") or [],
         "msc2020": re.findall(r"\b0[0-9][A-Z]\d\d\b", p.get("msc_class") or ""),
         "assistants": assistants, "assistant_evidence": "claimed",

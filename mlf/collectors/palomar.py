@@ -8,16 +8,19 @@ title, authors[{name}], abstract, classification{arxiv, msc2020}, formalization
 [{fork_repository}]}, published_at, status, trust{level}.
 
 Rule (as in the first collection): an MSC 03 code other than 03B35/03B70 -> core;
-otherwise unscreened. Existing rows only get status/version refreshed.
+otherwise unscreened. Existing rows only get status/version and published_date refreshed.
 """
 from __future__ import annotations
 
 import datetime as dt
 import os
+import re
+
+from .arxiv import day
 
 SOURCES = ["palomar"]
 MODE = "update"
-REFRESH_FIELDS = {"platform_status", "source_record_id", "record_url", "snapshot_date"}
+REFRESH_FIELDS = {"platform_status", "source_record_id", "record_url", "snapshot_date", "published_date"}
 
 API = "https://data.palomar-registry.org/api/v1/results"
 FILTERS = [{"msc": "03"}, {"arxiv": "math.LO"}, {"arxiv": "cs.LO"}]
@@ -32,6 +35,12 @@ def classify(msc: list[str]) -> tuple[str, str, list[str]]:
     if logic:
         return "core", "MSC " + ", ".join(logic), subs
     return "unscreened", "Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断", subs
+
+
+def registered(pid: str) -> str:
+    """First registration date from the id (PALOMAR-2026-12-07-000004); published_at is per version."""
+    m = re.match(r"PALOMAR-(\d{4}-\d{2}-\d{2})-", pid)
+    return m.group(1) if m else ""
 
 
 def to_record(e: dict, snapshot: str) -> dict:
@@ -53,6 +62,7 @@ def to_record(e: dict, snapshot: str) -> dict:
         "authors": [a.get("name") for a in e.get("authors") or [] if a.get("name")],
         "summary": (e.get("abstract") or "")[:800],
         "year": int(e["published_at"][:4]) if e.get("published_at") else None,
+        "published_date": registered(pid) or day(e.get("published_at")),
         "arxiv_classes": cls.get("arxiv") or [], "msc2020": msc,
         "assistants": ["lean4"], "assistant_evidence": "files",
         "artifact_kind": "repo", "artifact_note": "GitHub 仓库（固定提交快照）", "code_host": "github.com",

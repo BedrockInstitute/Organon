@@ -100,3 +100,46 @@
 | Zenodo 数据/代码包 | 23 | 8 |
 | 只有论文或文档，未见代码 | 6 | 2 |
 | arXiv 附属文件 | 2 | 0 |
+
+## 近 7 天发布（2026-12-03 至 2026-12-09）
+
+按 `published_date`（首版、登记或仓库创建日期）统计；只有 arXiv、aiXiv、Hexagon、Palomar、GitHub 搜索记录这个日期。
+
+| 来源 | 核心 | 边缘 | 未筛 | 排除 |
+| --- | ---: | ---: | ---: | ---: |
+| Palomar | 22 | 10 | 0 | 34 |
+
+| 日期 | 相关度 | 记录 |
+| --- | --- | --- |
+| 2026-12-09 | 核心 | [Conditional two-sided ZF independence of the exact 171-state machine](https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000036&version=1) |
+| 2026-12-09 | 核心 | [Definability of the Turing jump](https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000015&version=1) |
+| 2026-12-08 | 核心 | [The dominating number and universal growth comparisons for entire functions](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000076&version=1) |
+| 2026-12-08 | 核心 | [Erdős 514: paths of entire functions and universal growth comparisons](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000043&version=1) |
+| 2026-12-08 | 边缘 | [Equation 677 Does Not Imply Equation 255 in General Magmas](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000041&version=1) |
+| 2026-12-08 | 核心 | [Erdős Problem 623: the Erdős–Hajnal set-mapping theorem below ℵ_ω](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000007&version=1) |
+| 2026-12-07 | 边缘 | [Deterministic discrete logarithms in every finite field in time 2^{O(b/sqrt(log b))} and polynomial space](https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000047&version=1) |
+| 2026-12-07 | 核心 | [Formalized Disproof of Erdős Problem 740 in Lean 4](https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000014&version=1) |
+| 2026-12-07 | 核心 | [On the Inexpressibility of Maximum Latency in TPTL and LHA](https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000004&version=2) |
+| 2026-12-06 | 核心 | [Baumgartner's relation for Erdős Problem 597 is independent of ZFC](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000080&version=1) |
+| 2026-12-06 | 边缘 | [Complexity of explicit finite dynamical system division](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000040&version=1) |
+| 2026-12-06 | 核心 | [A Dowker P-space of cardinality ℵ₂ in ZFC](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000026&version=1) |
+| 2026-12-06 | 边缘 | [Quotient classes in the prime-square interval construction](https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000001&version=1) |
+| 2026-12-05 | 边缘 | [The general interval realization lemma for permutation division](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000097&version=1) |
+| 2026-12-05 | 核心 | [Every 2-CNF Encoding of AtMostOne Has at Least 2n + 4 sqrt(n) - o(sqrt(n)) Clauses (Krapivin-Przybocki-Subercaseaux 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000094&version=1) |
+| 2026-12-05 | 边缘 | [GoubaultLarrecq21 — FS-domains under continuous valuations (Problem 2.1)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000089&version=1) |
+| 2026-12-05 | 核心 | [Erdős Problem 1218: negative partition relations in ZFC](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000069&version=1) |
+| 2026-12-05 | 核心 | [A Sharpened Degree–Size Relation for Resolution over Parities](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000048&version=1) |
+| 2026-12-05 | 核心 | [Erdős Problem 1173](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000026&version=1) |
+| 2026-12-05 | 核心 | [Eventual binary and ternary Goldbach independence over open induction](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000023&version=1) |
+| 2026-12-05 | 核心 | [Lean 4 formalization of “The Trolley Retrieval Problem”](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000018&version=1) |
+| 2026-12-04 | 边缘 | [Zero-Mathlib Lean 4.35.0 Formalization of the Baker-Gill-Solovay Relativization Barrier](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000018&version=1) |
+| 2026-12-04 | 边缘 | [Real polynomial evaluation of exact degree thirty with six products](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000007&version=1) |
+| 2026-12-03 | 核心 | [Standalone Lean 4 Formalization of the Infinite Milliken–Taylor Theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000123&version=1) |
+| 2026-12-03 | 核心 | [Proof-Hierarchy Separations, Width Lifting, and Integer Coefficient Cliffs](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000103&version=1) |
+| 2026-12-03 | 边缘 | [Cohomological k-Consistency Decides Coset CSPs over All Finite Solvable Groups](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068&version=1) |
+| 2026-12-03 | 核心 | [Conditional ZFC + I₀ independence for a 469-state Turing machine](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000029&version=1) |
+| 2026-12-03 | 核心 | [A fixed Diophantine verifier for native binary bitwise inclusion](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000028&version=1) |
+| 2026-12-03 | 核心 | [Nonhalting and ZF independence for a 180-state Turing machine](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000026&version=1) |
+| 2026-12-03 | 边缘 | [The textbook Weak ETH implies OpenAI's multitape WeakETH](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000020&version=1) |
+| 2026-12-03 | 核心 | [Lower Bounds for Algebraic, Space-Bounded, and Semidefinite Proof Systems](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000017&version=1) |
+| 2026-12-03 | 核心 | [Undecidability of the Periodic Domino Problem when south and east are indistinguishable](https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000003&version=1) |

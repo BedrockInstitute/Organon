@@ -15,7 +15,7 @@ from .arxiv import NS, parse_entry, to_record as arxiv_record
 
 SOURCES = ["hexagon"]
 MODE = "update"
-REFRESH_FIELDS: set[str] = set()
+REFRESH_FIELDS = {"published_date"}
 
 API = "https://hexagonmath.org/api/query"
 

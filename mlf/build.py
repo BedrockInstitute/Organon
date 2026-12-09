@@ -10,6 +10,7 @@ dist/STATS.md                          统计
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import json
 from collections import Counter, defaultdict
 
@@ -103,7 +104,33 @@ def write_stats(recs) -> str:
     lines += table("按子方向", "subfields", "subfields")
     lines += table("按证明助手", "assistants", "assistants")
     lines += table("按代码形式", "artifact_kind", "artifact_kind")
+    lines += recent(recs)
     return "\n".join(lines) + "\n"
+
+
+def recent(recs, days: int = 7) -> list[str]:
+    """Records first published in the `days` days up to the snapshot date (by published_date)."""
+    snap = max((r.get("snapshot_date", "") for r in recs), default="")
+    if not snap:
+        return []
+    since = (dt.date.fromisoformat(snap) - dt.timedelta(days=days - 1)).isoformat()
+    rs = sorted((r for r in recs if since <= r.get("published_date", "") <= snap),
+                key=lambda r: (r["published_date"], r["id"]), reverse=True)
+    voc, src = vocab(), sources()
+    out = ["", f"## 近 {days} 天发布（{since} 至 {snap}）", "",
+           "按 `published_date`（首版、登记或仓库创建日期）统计；只有 arXiv、aiXiv、Hexagon、Palomar、GitHub 搜索记录这个日期。", ""]
+    if not rs:
+        return out + ["无。"]
+    c = Counter((r["source"], r["relevance"]) for r in rs)
+    out += ["| 来源 | 核心 | 边缘 | 未筛 | 排除 |", "| --- | ---: | ---: | ---: | ---: |"]
+    for s in dict.fromkeys(r["source"] for r in sorted(rs, key=lambda r: r["source"])):
+        out.append(f"| {src.get(s, {}).get('name', s)} | {c[s, 'core']} | {c[s, 'boundary']} | {c[s, 'unscreened']} | {c[s, 'excluded']} |")
+    out += ["", "| 日期 | 相关度 | 记录 |", "| --- | --- | --- |"]
+    for r in rs:
+        if r["relevance"] != "excluded":
+            title = r["title"].replace("|", "\\|").replace("\n", " ")[:120]
+            out.append(f"| {r['published_date']} | {voc['relevance'][r['relevance']]} | [{title}]({r['record_url']}) |")
+    return out
 
 
 def write_columns_doc() -> None:

@@ -28,6 +28,8 @@
 - {key: summary, zh: 描述, type: str}
 - {key: year, zh: 年份, type: int,
    doc: "首次发布或登记的年份"}
+- {key: published_date, zh: 发布日期, type: date,
+   doc: "首次发布或登记的日期（YYYY-MM-DD）：arXiv/aiXiv/Hexagon 的首版日期、Palomar 登记日期、GitHub 仓库创建日期；采集器自动填写"}
 - {key: arxiv_classes, zh: arXiv分类, type: "list[str]"}
 - {key: msc2020, zh: MSC2020, type: "list[str]"}
 - {key: tags, zh: 标签, type: "list[str]",
