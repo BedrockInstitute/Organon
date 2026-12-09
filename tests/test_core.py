@@ -248,3 +248,31 @@ class DeepMindFormalPapersTest(unittest.TestCase):
         self.assertEqual(got["math/0512416"]["cats"], ["math.LO", "math.GN"])
         self.assertEqual(got["math/0512416"]["abstract"], "a b")
         self.assertEqual(got["math/0512416"]["journal_ref"], "J. Symb. Log.")
+
+
+class AfpHexagonTest(unittest.TestCase):
+    def test_zf_ancestry(self):
+        from mlf.collectors.afp import SESSION, is_zf
+        roots = ('session "Transitive_Models" (AFP) = "ZF-Constructible" +\n'
+                 'session Forcing (AFP) = Transitive_Models +\n'
+                 'session "Independence_CH" (AFP) in "." = "Forcing" +\n'
+                 'session Incompleteness (AFP) = "HOL-Library" +\n'
+                 'session Loop = Loop +\n')
+        parents = dict(SESSION.findall(roots))
+        self.assertTrue(is_zf("Independence_CH", parents))
+        self.assertTrue(is_zf("ZF", parents))
+        self.assertFalse(is_zf("Incompleteness", parents))
+        self.assertFalse(is_zf("Loop", parents))  # cycles terminate
+
+    def test_names_and_entities(self):
+        from mlf.collectors.afp import clean, person
+        self.assertEqual(person("Kim, Yong-Dock"), "Yong-Dock Kim")
+        self.assertEqual(person("Lawrence C. Paulson"), "Lawrence C. Paulson")
+        self.assertEqual(clean("<p>G&ouml;del &mdash;  &lambda;</p>"), "Gödel — λ")
+
+    def test_hexagon_cs_lo_filter(self):
+        from mlf.collectors.hexagon import logic_listed
+        self.assertTrue(logic_listed(["math.NT", "math.LO"]))
+        self.assertTrue(logic_listed(["cs.LO", "math.OC"]))
+        self.assertFalse(logic_listed(["math.NT", "cs.LO"]))
+        self.assertFalse(logic_listed([]))

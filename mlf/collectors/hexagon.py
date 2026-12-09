@@ -2,7 +2,8 @@
 
 Uses Hexagon's arXiv-compatible Atom endpoint https://hexagonmath.org/api/query
 (search_query=cat:math.LO, start, max_results) and the same parser as the arXiv
-collector. Hexagon also has a JSON API (/api/v1/works, spec at /api/v1/openapi.json);
+collector. Hexagon authors often add cs.LO merely to flag "formalized", so a work
+listed only under cs.LO is kept only when cs.LO is its primary class. Hexagon also has a JSON API (/api/v1/works, spec at /api/v1/openapi.json);
 switch to it once its parameters are confirmed. New works are added as `unscreened`.
 """
 from __future__ import annotations
@@ -19,6 +20,10 @@ REFRESH_FIELDS: set[str] = set()
 API = "https://hexagonmath.org/api/query"
 
 
+def logic_listed(cats: list[str]) -> bool:
+    return "math.LO" in cats or (bool(cats) and cats[0] == "cs.LO")
+
+
 def collect(ctx) -> list[dict]:
     out, seen = [], set()
     for cat in ("math.LO", "cs.LO"):
@@ -31,6 +36,8 @@ def collect(ctx) -> list[dict]:
                 if p["aid"] in seen:
                     continue
                 seen.add(p["aid"])
+                if not logic_listed(p["cats"]):
+                    continue
                 rec = arxiv_record(p, ctx.snapshot)
                 if not rec:
                     continue

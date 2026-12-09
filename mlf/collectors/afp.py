@@ -7,7 +7,9 @@ the topic makes the decision obvious). Needs Python >= 3.11 (tomllib).
 """
 from __future__ import annotations
 
+import html
 import re
+from pathlib import Path
 
 SOURCES = ["afp"]
 MODE = "update"
@@ -37,6 +39,47 @@ TOPIC_SUBFIELD = [
 
 LICENSE = {"bsd": "BSD-3-Clause", "lgpl": "LGPL-2.1"}
 
+# `session Name (groups) in "dir" = Parent +`; names may be quoted
+SESSION = re.compile(r'^\s*session\s+"?([\w.\-]+)"?[^=\n]*=\s*"?([\w.\-]+)"?', re.M)
+
+
+def session_parents(roots: list[Path]) -> dict[str, str]:
+    """session name -> parent session, over every AFP ROOT file."""
+    out = {}
+    for f in roots:
+        for name, parent in SESSION.findall(f.read_text(errors="ignore")):
+            out[name] = parent
+    return out
+
+
+def is_zf(session: str, parents: dict[str, str]) -> bool:
+    """True if the session's ancestry reaches an Isabelle/ZF base session (ZF, ZF-Constructible, ...)."""
+    seen = set()
+    while session and session not in seen:
+        if session == "ZF" or session.startswith("ZF-"):
+            return True
+        seen.add(session)
+        session = parents.get(session)
+    return False
+
+
+def entry_logic(rootfile: Path, parents: dict[str, str]) -> str:
+    if rootfile.exists():
+        for name, parent in SESSION.findall(rootfile.read_text(errors="ignore")):
+            if is_zf(parent, parents):
+                return "isabelle-zf"
+    return "isabelle-hol"
+
+
+def person(name: str) -> str:
+    """AFP sometimes stores "Last, First"; the list uses "First Last"."""
+    parts = [x.strip() for x in name.split(",")]
+    return f"{parts[1]} {parts[0]}" if len(parts) == 2 and all(parts) else name
+
+
+def clean(text: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", text or ""))).strip()
+
 
 def collect(ctx) -> list[dict]:
     import tomllib
@@ -44,6 +87,7 @@ def collect(ctx) -> list[dict]:
     root = ctx.clone(MIRROR, sparse=["metadata/", "thys/*/ROOT"])
     commit, date = ctx.head(root)
     authors = tomllib.loads((root / "metadata" / "authors.toml").read_text(encoding="utf-8"))
+    parents = session_parents(sorted((root / "thys").glob("*/ROOT")))
     out = []
     for p in sorted((root / "metadata" / "entries").glob("*.toml")):
         meta = tomllib.loads(p.read_text(encoding="utf-8"))
@@ -51,10 +95,7 @@ def collect(ctx) -> list[dict]:
         if not any(t.startswith(TOPIC_PREFIXES) for t in topics):
             continue
         name = p.stem
-        rootfile = root / "thys" / name / "ROOT"
-        logic = "isabelle-hol"
-        if rootfile.exists() and re.search(r"=\s*\"?ZF\"?\s*\+|=\s*ZF\b", rootfile.read_text(errors="ignore")):
-            logic = "isabelle-zf"
+        logic = entry_logic(root / "thys" / name / "ROOT", parents)
         subfields, rel = [], None
         for t in topics:
             for prefix, sf, r in TOPIC_SUBFIELD:
@@ -63,8 +104,10 @@ def collect(ctx) -> list[dict]:
                         subfields.append(sf)
                     rel = rel or r
                     break
-        names = [authors.get(a, {}).get("name", a) for a in (meta.get("authors") or {})]
-        abstract = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", meta.get("abstract", ""))).strip()
+        # authors, then contributors (AFP lists later co-authors of an entry as contributors)
+        keys = list(meta.get("authors") or {}) + list(meta.get("contributors") or {})
+        names = list(dict.fromkeys(person(authors.get(a, {}).get("name", a)) for a in keys))
+        abstract = clean(meta.get("abstract", ""))
         d = meta.get("date")
         out.append({
             "id": f"afp:{name}", "source": "afp", "source_record_id": name,
@@ -72,7 +115,7 @@ def collect(ctx) -> list[dict]:
             "relevance": rel or "unscreened",
             "relevance_basis": "AFP 主题 " + "; ".join(topics),
             "subfields": subfields,
-            "title": meta.get("title", name), "authors": names,
+            "title": clean(meta.get("title", name)), "authors": names,
             "summary": abstract[:800] + ("…" if len(abstract) > 800 else ""),
             "year": d.year if hasattr(d, "year") else (int(str(d)[:4]) if d else None),
             "assistants": [logic], "assistant_evidence": "library", "artifact_kind": "library-entry",
