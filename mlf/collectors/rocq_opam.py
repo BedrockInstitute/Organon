@@ -39,7 +39,8 @@ def _list(field: str, text: str) -> list[str]:
 
 
 def _vkey(v: str):
-    return [int(x) if x.isdigit() else x for x in re.split(r"[.\-+~]", v)]
+    # numeric parts sort before textual ones ("8.20" > "8.dev"); never compare int with str
+    return [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.\-+~]", v)]
 
 
 def collect(ctx) -> list[dict]:

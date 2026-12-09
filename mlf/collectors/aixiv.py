@@ -22,12 +22,18 @@ AI_LEVEL = {"ai-assisted": "ai-assisted", "ai-generated": "ai-generated", "human
             "mixed": "mixed", "ai-led": "ai-generated", "fully-ai": "ai-generated"}
 
 
+def _strs(x) -> list[str]:
+    """API fields that are sometimes a string, sometimes a list (or null)."""
+    if not x:
+        return []
+    return [str(i) for i in x if i] if isinstance(x, list) else [str(x)]
+
+
 def to_record(p: dict, snapshot: str) -> dict | None:
-    text = " ".join(str(p.get(k) or "") for k in ("title", "abstract", "comments", "repository"))
+    text = " ".join(" ".join(_strs(p.get(k))) for k in ("title", "abstract", "comments", "repository"))
     assistants = [code for code, pat in ASSISTANT_PATTERNS if re.search(pat, text)]
     codes = list(dict.fromkeys(u.rstrip(".") for u in CODE_RE.findall(text)))
-    if p.get("repository"):
-        codes.insert(0, p["repository"])
+    codes = list(dict.fromkeys(_strs(p.get("repository")) + codes))
     if not assistants or p.get("withdrawn"):
         return None
     repo = next((u for u in codes if "github.com" in u or "gitlab" in u), "")
@@ -52,7 +58,7 @@ def to_record(p: dict, snapshot: str) -> dict | None:
         "code_host": re.sub(r"^https?://([^/]+)/.*$", r"\1", repo) if repo else "",
         "repo": repo, "code_url": codes[0] if codes else "",
         "ai_involvement": AI_LEVEL.get(str(ai.get("contribution_level", "")).lower(), "unknown"),
-        "ai_note": "; ".join(x for x in [ai.get("models") or "", ai.get("statement") or ""] if x)[:500],
+        "ai_note": "; ".join(x for x in [", ".join(_strs(ai.get("models"))), " ".join(_strs(ai.get("statement")))] if x)[:500],
         "review_status": f"aiXiv reproduction_status: {p['reproduction_status']}" if p.get("reproduction_status") else "",
         "related_records": [f"{src.get('name')}: {src.get('url')}"] if src.get("url") else [],
         "notes": "自动采集，待人工筛选",

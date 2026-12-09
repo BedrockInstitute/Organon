@@ -22,6 +22,7 @@ from __future__ import annotations
 import json
 import re
 import time
+import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -42,6 +43,8 @@ STD3 = ["propext", "Classical.choice", "Quot.sound"]
 AI_NOTE = "formalization.yaml：automation method autonomous，模型 Gemini 4；README：全部由 AI 系统自主生成"
 REVIEW = "agent-reviewed（仅 AI 代理审查；author_endorsement: not-contacted）"
 NS = {"a": "http://www.w3.org/2005/Atom", "x": "http://arxiv.org/schemas/atom"}
+MAX_IDS_PER_RUN = 3000     # the rest waits for next week's run (arXiv rate-limits shared CI IPs)
+PAUSE = 5                  # seconds between arXiv requests
 
 SUB_RULES = [(k, re.compile(p, re.I)) for k, p in [
     ("set-theory", r"large cardinal|forcing|\bZFC?\b|ultrafilter|inaccessible|measurable cardinal|supercompact|Woodin|"
@@ -194,6 +197,19 @@ def arxiv_links() -> dict[str, list[str]]:
     return out
 
 
+def arxiv_query(ctx, ids: list[str]) -> bytes | None:
+    """One id_list request; backs off on HTTP 429/503 and gives up (None) after ~5 minutes."""
+    url = ARXIV_API + "?" + urllib.parse.urlencode({"id_list": ",".join(ids), "max_results": len(ids)})
+    for wait in (0, 30, 60, 90, 120):
+        time.sleep(wait)
+        try:
+            return ctx.get(url, retries=1)
+        except Exception as e:  # noqa: BLE001  (ctx.get wraps urllib errors in RuntimeError)
+            if not re.search(r"HTTP Error (429|503)", str(e)):
+                raise
+    return None
+
+
 def collect(ctx) -> list[dict]:
     manifest = ctx.get_json(SITE + "manifest.json")
     toolchain = manifest.get("toolchain") or "leanprover/lean4:v4.36.0"
@@ -203,16 +219,23 @@ def collect(ctx) -> list[dict]:
     existing = {r["id"]: r for r in read_jsonl(path)} if path.exists() else {}
 
     cache = load_cache()
-    todo = sorted({p["arxiv_id"] for p in catalog} - set(cache))
+    missing = sorted({p["arxiv_id"] for p in catalog} - set(cache))
+    todo = missing[:MAX_IDS_PER_RUN]
     fresh: dict[str, dict] = {}
+    asked = 0
     for i in range(0, len(todo), 100):
         batch = todo[i:i + 100]
-        got = parse_arxiv(ctx.get(ARXIV_API, {"id_list": ",".join(batch), "max_results": len(batch)}))
+        raw = arxiv_query(ctx, batch)
+        if raw is None:
+            ctx.log.append(f"arXiv kept refusing (rate limit); stopped after {asked} id(s), the rest waits for the next run")
+            break
+        got = parse_arxiv(raw)
         fresh.update(got)
         for k in batch:  # ids arXiv does not return are cached too, so they are not re-asked
             cache[k] = got.get(k, {"primary": None, "cats": []})
-        time.sleep(3)
-    ctx.log.append(f"arXiv: {len(todo)} id(s) queried, {len(fresh)} returned")
+        asked += len(batch)
+        time.sleep(PAUSE)
+    ctx.log.append(f"arXiv: {asked} of {len(missing)} new id(s) queried, {len(fresh)} returned")
     if not ctx.dry_run:
         save_cache(cache)
 
@@ -236,9 +259,14 @@ def collect(ctx) -> list[dict]:
             r["related_records"] = sorted(set(links[aid]))
         out.append(r)
         new += 1
-    gone = [rid for rid, r in existing.items() if r.get("artifact_kind") == "repo-subdir" and rid not in seen]
-    out += [{"id": rid, "platform_status": "removed-from-catalog", "snapshot_date": ctx.snapshot} for rid in gone]
+    listed = [rid for rid, r in existing.items() if r.get("artifact_kind") == "repo-subdir"]
+    gone = [rid for rid in listed if rid not in seen]
     ctx.log.append(f"{new} new logic paper(s); {len(gone)} listed paper(s) no longer in the catalog")
+    if len(gone) > 0.1 * max(len(listed), 1):
+        # a truncated or restructured catalog, not real removals: don't flag
+        ctx.log.append(f"WARNING: {len(gone)} of {len(listed)} listed papers missing from the catalog; not flagged, check the site")
+    else:
+        out += [{"id": rid, "platform_status": "removed-from-catalog", "snapshot_date": ctx.snapshot} for rid in gone]
 
     # PaperLib area sizes from overview.json
     areas = {a["area"]: a for a in ctx.get_json(SITE + "overview.json").get("areas", [])}

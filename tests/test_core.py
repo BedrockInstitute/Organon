@@ -276,3 +276,42 @@ class AfpHexagonTest(unittest.TestCase):
         self.assertTrue(logic_listed(["cs.LO", "math.OC"]))
         self.assertFalse(logic_listed(["math.NT", "cs.LO"]))
         self.assertFalse(logic_listed([]))
+
+
+class CollectorRobustnessTest(unittest.TestCase):
+    def test_rocq_version_key_mixed(self):
+        from mlf.collectors.rocq_opam import _vkey
+        vs = ["8.10.0", "8.9.1", "dev", "8.dev", "1.2+beta"]
+        self.assertEqual(max(vs, key=_vkey), "dev" if _vkey("dev") > _vkey("8.10.0") else "8.10.0")
+        self.assertGreater(_vkey("8.10.0"), _vkey("8.9.1"))
+
+    def test_aixiv_list_fields(self):
+        from mlf.collectors.aixiv import to_record
+        p = {"aixiv_id": "2612.02559", "title": "A Lean 4 proof", "abstract": "We use Lean 4.",
+             "repository": ["https://github.com/a/b", "https://zenodo.org/records/1"],
+             "categories": ["math.LO"], "ai_process": {"models": ["GPT-6", "Claude"], "statement": None}}
+        r = normalize(to_record(p, "2026-12-09"))
+        self.assertEqual(r["code_url"], "https://github.com/a/b")
+        self.assertEqual(r["repo"], "https://github.com/a/b")
+        self.assertEqual(r["ai_note"], "GPT-6, Claude")
+        self.assertEqual(validate_record(r), [])
+
+    def test_arxiv_backoff(self):
+        from unittest import mock
+        from mlf.collectors import deepmind_formal_papers as D
+        patcher = mock.patch.object(D.time, "sleep", lambda s: None)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        class Ctx:
+            def __init__(self, fails): self.fails = fails
+            def get(self, url, retries=3):
+                if self.fails:
+                    self.fails -= 1
+                    raise RuntimeError(f"GET {url} failed: HTTP Error 429: Unknown Error")
+                return b"<feed/>"
+        self.assertEqual(D.arxiv_query(Ctx(2), ["1"]), b"<feed/>")
+        self.assertIsNone(D.arxiv_query(Ctx(99), ["1"]))
+        class Boom:
+            def get(self, url, retries=3): raise RuntimeError("HTTP Error 404: nope")
+        with self.assertRaises(RuntimeError):
+            D.arxiv_query(Boom(), ["1"])
