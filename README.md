@@ -52,9 +52,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-12-09. **3998** records, merged into **3876** works (106 cross-source duplicate groups).
+Snapshot: 2026-12-09. **3999** records, merged into **3877** works (106 cross-source duplicate groups).
 
-Relevance: core 1890, boundary 1539, unscreened 3, excluded 566
+Relevance: core 1890, boundary 1539, unscreened 4, excluded 566
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -69,7 +69,7 @@ Relevance: core 1890, boundary 1539, unscreened 3, excluded 566
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub search](https://github.com/search) | catalogue | 1078 | 460 | 362 | 1 | 255 | Lean 4, Agda |
+| [GitHub search](https://github.com/search) | catalogue | 1079 | 460 | 362 | 2 | 255 | Lean 4, Agda |
 | [Googology search](https://googology.fandom.com) | catalogue | 95 | 51 | 44 | 0 | 0 | Lean 4, Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Other Lean libraries](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4, Lean 3 |
