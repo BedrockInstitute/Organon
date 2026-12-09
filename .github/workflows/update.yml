@@ -40,7 +40,15 @@ jobs:
           python -m mlf apply-overrides
           python -m mlf works
           python -m mlf build
+      - name: Collector log in the run summary
+        if: always()
+        run: |
+          { echo '## Collector log'; echo '```'; tail -c 60000 collect.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Open pull request
+        id: cpr
+        # The BedrockInstitute org does not let Actions open pull requests: the branch is
+        # still pushed before this step errors, so don't fail the run; open the PR by hand.
+        continue-on-error: true
         uses: peter-evans/create-pull-request@v6
         with:
           branch: auto/weekly-update
@@ -56,3 +64,9 @@ jobs:
             docs/columns.md
             README.md
             README.zh-CN.md
+      - name: Pull request not opened
+        if: steps.cpr.outcome == 'failure'
+        run: |
+          msg="Branch auto/weekly-update was pushed but no pull request could be opened (org policy). Open it by hand: gh pr create --head auto/weekly-update --base main --title 'Weekly data update' --label data-update --body 'weekly automatic update'"
+          echo "::warning::$msg"
+          { echo; echo "**$msg**"; } >> "$GITHUB_STEP_SUMMARY"
