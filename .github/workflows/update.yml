@@ -46,8 +46,11 @@ jobs:
           { echo '## Collector log'; echo '```'; tail -c 60000 collect.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Open pull request
         id: cpr
-        # The BedrockInstitute org does not let Actions open pull requests: the branch is
-        # still pushed before this step errors, so don't fail the run; open the PR by hand.
+        # Known failure modes, neither of which should fail the whole run:
+        # - org policy forbids Actions opening PRs (branch is pushed, PR is not);
+        # - a stale auto/weekly-update left over from a merged PR, with a workflow change
+        #   on main since: GITHUB_TOKEN may not push workflow edits, so the push is
+        #   rejected. Fix: delete the branch (the repo deletes head branches on merge).
         continue-on-error: true
         uses: peter-evans/create-pull-request@v8
         with:
@@ -67,6 +70,6 @@ jobs:
       - name: Pull request not opened
         if: steps.cpr.outcome == 'failure'
         run: |
-          msg="Branch auto/weekly-update was pushed but no pull request could be opened (org policy). Open it by hand: gh pr create --head auto/weekly-update --base main --title 'Weekly data update' --label data-update --body 'weekly automatic update'"
+          msg="No pull request was opened; see the 'Open pull request' step log. If the push was rejected for lacking 'workflows' permission, delete the stale branch (git push origin --delete auto/weekly-update) and rerun. If only the PR could not be created, the branch is pushed: gh pr create --head auto/weekly-update --base main --title 'Weekly data update' --label data-update --body 'weekly automatic update'"
           echo "::warning::$msg"
           { echo; echo "**$msg**"; } >> "$GITHUB_STEP_SUMMARY"
