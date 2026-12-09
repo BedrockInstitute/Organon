@@ -137,7 +137,8 @@ def backfill_dates(ctx, fresh: set[str]) -> list[dict]:
     """Partial records {id, published_date} for existing arXiv rows that lack the date."""
     from ..core import RECORDS_DIR, read_jsonl
     path = RECORDS_DIR / "arxiv.jsonl"
-    todo = [r["source_record_id"] for r in (read_jsonl(path) if path.exists() else [])
+    # the id, not source_record_id: hand-collected rows store that as "arXiv:2205.09233"
+    todo = [r["id"].split(":", 1)[1] for r in (read_jsonl(path) if path.exists() else [])
             if not r.get("published_date") and r["id"] not in fresh]
     out = []
     for i in range(0, len(todo), 100):

@@ -378,3 +378,23 @@ class PublishedDateTest(unittest.TestCase):
         self.assertIn("2026-12-03 至 2026-12-09", out)
         self.assertIn("A \\| B", out)
         self.assertNotIn("old", out)
+
+    def test_arxiv_backfill_uses_bare_ids(self):
+        import mlf.collectors.arxiv as A
+        sent = []
+
+        class Ctx:
+            log = []
+
+            def get(self, url, params=None, **k):
+                sent.extend(params["id_list"].split(","))
+                return b'<feed xmlns="http://www.w3.org/2005/Atom"/>'
+        import mlf.core as C
+        rows = [{"id": "arxiv:2205.09233", "source_record_id": "arXiv:2205.09233"},
+                {"id": "arxiv:2611.35799", "source_record_id": "2611.35799"}]
+        sleep, read, A.time.sleep, C.read_jsonl = A.time.sleep, C.read_jsonl, (lambda s: None), (lambda p: rows)
+        try:
+            A.backfill_dates(Ctx(), set())
+        finally:
+            A.time.sleep, C.read_jsonl = sleep, read
+        self.assertEqual(sent, ["2205.09233", "2611.35799"])
