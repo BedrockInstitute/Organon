@@ -23,10 +23,15 @@ AI_LEVEL = {"ai-assisted": "ai-assisted", "ai-generated": "ai-generated", "human
 
 
 def _strs(x) -> list[str]:
-    """API fields that are sometimes a string, sometimes a list (or null)."""
+    """API fields that are a string, an object with a `url` (repository:
+    {url, verified, stars, license, last_push}), or a list of either; or null."""
     if not x:
         return []
-    return [str(i) for i in x if i] if isinstance(x, list) else [str(x)]
+    if isinstance(x, list):
+        return [s for i in x for s in _strs(i)]
+    if isinstance(x, dict):
+        return _strs(x.get("url") or x.get("name"))
+    return [str(x)]
 
 
 def to_record(p: dict, snapshot: str) -> dict | None:

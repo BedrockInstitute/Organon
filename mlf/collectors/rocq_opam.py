@@ -15,6 +15,7 @@ REFRESH_FIELDS = {"ref", "license", "snapshot_date", "mirrors"}
 
 REPOS = ["https://github.com/rocq-prover/opam", "https://github.com/coq/opam"]
 CAT = re.compile(r"logic|lambda calcul|set theory|type theory|computab|foundations|ordinal", re.I)
+NOT_LOGIC = re.compile(r"puzzles", re.I)   # "Miscellaneous/Logical Puzzles and Entertainment" (Sokoban, ...)
 
 SUBFIELD_HINTS = [("set theory", "set-theory"), ("ordinal", "set-theory"), ("modal", "nonclassical-logic"),
                   ("intuitionistic", "nonclassical-logic"), ("lambda", "lambda-calculus"),
@@ -62,7 +63,7 @@ def collect(ctx) -> list[dict]:
         text = (latest / "opam").read_text(encoding="utf-8", errors="ignore")
         tags = _list("tags", text)
         cats = [t.split(":", 1)[1] for t in tags if t.startswith("category:")]
-        if not any(CAT.search(c) for c in cats):
+        if not any(CAT.search(c) and not NOT_LOGIC.search(c) for c in cats):
             continue
         pkg = pkgdir.name
         version = latest.name.split(".", 1)[-1]

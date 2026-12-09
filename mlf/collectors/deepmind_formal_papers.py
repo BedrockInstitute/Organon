@@ -125,13 +125,14 @@ def stats(p: dict, toolchain: str) -> dict:
 def paper_record(p: dict, meta: dict, rel: str, basis: str, toolchain: str, snapshot: str) -> dict:
     aid = p["arxiv_id"]
     sub = p["repo_subdir"].strip("/")
+    title = p["title"] if p.get("title") and p["title"].strip() != aid else (meta.get("title") or aid)
     tree = f"https://github.com/google-deepmind/{p['repo_name']}/tree/main/{sub}"
     cats = meta.get("cats") or [p["primary_category"]]
     r = {
         "id": f"{SRC}:{p['slug']}", "source": SRC, "source_record_id": p["slug"], "record_url": tree,
         "relevance": rel, "relevance_basis": basis, "subfields": subfields(f"{p['title']} {meta.get('abstract', '')}"),
         "subfield_note": "按标题与摘要关键词自动归类，未人工核对",
-        "title": re.sub(r"\s+", " ", p["title"]).strip(),
+        "title": re.sub(r"\s+", " ", title).strip(),
         "authors": [a.strip() for a in re.split(r",\s*|\s+and\s+", p.get("authors") or "") if a.strip()],
         "summary": (meta.get("abstract") or "")[:800], "year": p["year"],
         "arxiv_classes": list(dict.fromkeys([meta.get("primary") or p["primary_category"]] + cats)),
@@ -141,7 +142,7 @@ def paper_record(p: dict, meta: dict, rel: str, basis: str, toolchain: str, snap
         "subdir": sub, "code_url": tree,
         "sorry_count": 0, "sorry_note": "构建规则：sorry 视为错误；formalization.yaml 记录 sorry_count",
         "build_env": BUILD_ENV,
-        "references": [{"kind": "paper", "role": "被形式化的论文", "title": p["title"], "url": f"https://arxiv.org/abs/{aid}",
+        "references": [{"kind": "paper", "role": "被形式化的论文", "title": title, "url": f"https://arxiv.org/abs/{aid}",
                         **({"venue": meta["journal_ref"]} if meta.get("journal_ref") else {})}],
         "related_papers": [f"https://arxiv.org/abs/{aid}"] + ([f"https://doi.org/{meta['doi']}"] if meta.get("doi") else []),
         "original_result": False, "ai_involvement": "ai-generated", "ai_note": AI_NOTE, "review_status": REVIEW,
@@ -160,6 +161,7 @@ def parse_arxiv(xml: bytes) -> dict[str, dict]:
         pc = e.find("x:primary_category", NS)
         out[m.group(1)] = {
             "id": m.group(1), "primary": pc.get("term") if pc is not None else None,
+            "title": " ".join((e.findtext("a:title", "", NS) or "").split()),
             "cats": [c.get("term") for c in e.findall("a:category", NS)],
             "abstract": " ".join((e.findtext("a:summary", "", NS) or "").split()),
             "doi": (e.findtext("x:doi", "", NS) or "").strip(),

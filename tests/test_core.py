@@ -315,3 +315,29 @@ class CollectorRobustnessTest(unittest.TestCase):
             def get(self, url, retries=3): raise RuntimeError("HTTP Error 404: nope")
         with self.assertRaises(RuntimeError):
             D.arxiv_query(Boom(), ["1"])
+
+
+class CollectorFixes20261210Test(unittest.TestCase):
+    def test_aixiv_repository_objects(self):
+        from mlf.collectors.aixiv import to_record
+        p = {"aixiv_id": "2612.02559", "title": "Three gap theorem in Lean 4", "abstract": "Lean 4.",
+             "repository": [{"url": "https://github.com/dkunert/three-gap-theorem-lean", "verified": True,
+                             "stars": 2, "license": "MIT"}], "categories": ["math.LO"]}
+        r = normalize(to_record(p, "2026-12-10"))
+        self.assertEqual(r["code_url"], "https://github.com/dkunert/three-gap-theorem-lean")
+        self.assertEqual(validate_record(r), [])
+        r = to_record(dict(p, repository={"url": "https://github.com/a/b"}), "2026-12-10")
+        self.assertEqual(r["repo"], "https://github.com/a/b")
+
+    def test_rocq_puzzles_excluded(self):
+        from mlf.collectors.rocq_opam import CAT, NOT_LOGIC
+        ok = lambda c: bool(CAT.search(c) and not NOT_LOGIC.search(c))
+        self.assertFalse(ok("Miscellaneous/Logical Puzzles and Entertainment"))
+        self.assertTrue(ok("Mathematics/Logic/Modal logic"))
+
+    def test_deepmind_title_fallback(self):
+        from mlf.collectors import deepmind_formal_papers as D
+        p = dict(DeepMindFormalPapersTest.P, title="2612.00001")
+        r = D.paper_record(p, {"title": "Real title", "cats": ["math.LO"]}, "core", "x", "t", "2026-12-10")
+        self.assertEqual(r["title"], "Real title")
+        self.assertEqual(r["references"][0]["title"], "Real title")
