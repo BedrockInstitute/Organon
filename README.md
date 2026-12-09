@@ -52,9 +52,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## Coverage
 
 <!-- stats:start -->
-Snapshot: 2026-12-09. **3763** records, merged into **3695** works (59 cross-source duplicate groups).
+Snapshot: 2026-12-09. **3848** records, merged into **3777** works (62 cross-source duplicate groups).
 
-Relevance: core 1365, boundary 910, unscreened 1465, excluded 23
+Relevance: core 1381, boundary 921, unscreened 1523, excluded 23
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -64,12 +64,12 @@ Relevance: core 1365, boundary 910, unscreened 1465, excluded 23
 | [arXiv](https://arxiv.org) | archive | 171 | 64 | 49 | 58 | 0 | Lean 4, Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4, Rocq/Coq |
 | [OpenAI math repository](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
-| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 83 | 50 | 23 | 10 | 0 | Lean 4 |
+| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 84 | 51 | 23 | 10 | 0 | Lean 4 |
 | [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 52 | 39 | 0 | 13 | 0 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
-| [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1091 | 408 | 513 | 170 | 0 | Lean 4 |
+| [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 423 | 524 | 173 | 0 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub search](https://github.com/search) | catalogue | 1077 | 97 | 23 | 957 | 0 | Lean 4, Agda |
+| [GitHub search](https://github.com/search) | catalogue | 1078 | 97 | 23 | 958 | 0 | Lean 4, Agda |
 | [Googology search](https://googology.fandom.com) | catalogue | 95 | 40 | 29 | 26 | 0 | Lean 4, Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Other Lean libraries](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4, Lean 3 |
@@ -80,7 +80,7 @@ Relevance: core 1365, boundary 910, unscreened 1465, excluded 23
 | [Coq-HoTT library](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
 | [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [Other type theory / HoTT libraries](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda, Lean 4 |
-| [Rocq/Coq ecosystem](https://github.com/rocq-prover/opam) | library | 94 | 74 | 20 | 0 | 0 | Rocq/Coq |
+| [Rocq/Coq ecosystem](https://github.com/rocq-prover/opam) | library | 148 | 74 | 20 | 54 | 0 | Rocq/Coq |
 | [Archive of Formal Proofs (Isabelle)](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL, Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar Mathematical Library (MML)](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |

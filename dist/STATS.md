@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **3763**；合并后成果数 **3695**（跨来源重复 59 组）。
+记录总数 **3848**；合并后成果数 **3777**（跨来源重复 62 组）。
 
-相关度：核心 1365，边缘 910，未筛选 1465，已排除 23
+相关度：核心 1381，边缘 921，未筛选 1523，已排除 23
 
 ## 按来源
 
@@ -14,12 +14,12 @@
 | [arXiv](https://arxiv.org) | archive | 171 | 64 | 49 | 58 | 0 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
 | [OpenAI math 仓库](https://github.com/openai/math) | repo | 29 | 8 | 6 | 15 | 0 | Lean 4 |
-| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 83 | 50 | 23 | 10 | 0 | Lean 4 |
+| [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 84 | 51 | 23 | 10 | 0 | Lean 4 |
 | [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 52 | 39 | 0 | 13 | 0 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
-| [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1091 | 408 | 513 | 170 | 0 | Lean 4 |
+| [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 423 | 524 | 173 | 0 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub 搜索](https://github.com/search) | catalogue | 1077 | 97 | 23 | 957 | 0 | Lean 4、Agda |
+| [GitHub 搜索](https://github.com/search) | catalogue | 1078 | 97 | 23 | 958 | 0 | Lean 4、Agda |
 | [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 40 | 29 | 26 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
@@ -30,7 +30,7 @@
 | [Coq-HoTT 库](https://github.com/HoTT/Coq-HoTT) | library | 26 | 13 | 9 | 4 | 0 | Rocq/Coq |
 | [UniMath](https://github.com/UniMath/UniMath) | library | 24 | 6 | 11 | 7 | 0 | Rocq/Coq |
 | [其他类型论与同伦类型论库](https://github.com/HoTT) | library | 14 | 13 | 1 | 0 | 0 | Agda、Lean 4 |
-| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 94 | 74 | 20 | 0 | 0 | Rocq/Coq |
+| [Rocq/Coq 生态](https://github.com/rocq-prover/opam) | library | 148 | 74 | 20 | 54 | 0 | Rocq/Coq |
 | [Archive of Formal Proofs（Isabelle）](https://www.isa-afp.org) | library | 188 | 114 | 69 | 1 | 4 | Isabelle/HOL、Isabelle/ZF |
 | [Metamath](https://us.metamath.org) | library | 38 | 33 | 5 | 0 | 0 | Metamath |
 | [Mizar 数学库（MML）](https://mizar.uwb.edu.pl) | library | 75 | 70 | 5 | 0 | 0 | Mizar |
@@ -40,21 +40,21 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| 一般逻辑（命题/一阶/高阶逻辑） | 690 | 263 |
-| 可计算性/递归论 | 519 | 205 |
-| 集合论 | 496 | 345 |
-| 证明论 | 486 | 285 |
-| 非经典逻辑（模态/直觉主义/多值/时序等） | 383 | 242 |
-| 类型论 | 377 | 160 |
-| 模型论 | 284 | 199 |
-| 程序语义/域理论 | 228 | 87 |
-| 代数逻辑 | 181 | 99 |
+| 一般逻辑（命题/一阶/高阶逻辑） | 748 | 267 |
+| 可计算性/递归论 | 524 | 208 |
+| 集合论 | 512 | 348 |
+| 证明论 | 487 | 285 |
+| 非经典逻辑（模态/直觉主义/多值/时序等） | 394 | 245 |
+| 类型论 | 384 | 160 |
+| 模型论 | 289 | 202 |
+| 程序语义/域理论 | 231 | 88 |
+| 代数逻辑 | 184 | 101 |
+| λ演算/组合子逻辑 | 167 | 76 |
 | 同伦类型论/单值基础 | 161 | 76 |
-| λ演算/组合子逻辑 | 156 | 76 |
+| 计算复杂性/证明复杂性 | 154 | 40 |
 | 构造数学/反推数学 | 152 | 91 |
-| 计算复杂性/证明复杂性 | 151 | 39 |
-| 数学基础/形式系统元理论 | 98 | 64 |
-| 范畴逻辑/拓扑斯 | 98 | 37 |
+| 数学基础/形式系统元理论 | 112 | 64 |
+| 范畴逻辑/拓扑斯 | 100 | 37 |
 | 重写系统 | 95 | 12 |
 | 哲学逻辑 | 27 | 18 |
 | 其他 | 13 | 0 |
@@ -64,9 +64,9 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 2376 | 841 |
+| Lean 4 | 2407 | 857 |
+| Rocq/Coq | 521 | 144 |
 | Agda | 515 | 123 |
-| Rocq/Coq | 467 | 144 |
 | Isabelle/HOL | 189 | 116 |
 | Mizar | 76 | 70 |
 | Isabelle（逻辑未区分） | 46 | 9 |
@@ -91,10 +91,10 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| GitHub/GitLab 独立仓库 | 1513 | 320 |
-| 大型多成果仓库中的子目录 | 1194 | 466 |
+| GitHub/GitLab 独立仓库 | 1514 | 320 |
+| 大型多成果仓库中的子目录 | 1224 | 482 |
 | 大型库中的模块目录 | 445 | 252 |
-| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 275 | 196 |
+| 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 329 | 196 |
 | 未找到公开代码链接 | 150 | 53 |
 | 平台托管（无独立仓库） | 123 | 72 |
 | Zenodo 数据/代码包 | 32 | 4 |
