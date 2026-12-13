@@ -47,9 +47,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-12-09。记录总数 **3999**；合并后成果数 **3877**（跨来源重复 106 组）。
+数据快照：2026-12-13。记录总数 **4006**；合并后成果数 **3884**（跨来源重复 106 组）。
 
-相关度：核心 1890，边缘 1539，未筛选 3，已排除 567
+相关度：核心 1890，边缘 1539，未筛选 10，已排除 567
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -58,9 +58,9 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [aiXiv](https://aixiv.online) | archive | 162 | 66 | 54 | 0 | 42 | Lean 4、Isabelle（逻辑未区分） |
 | [arXiv](https://arxiv.org) | archive | 171 | 73 | 68 | 0 | 30 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
-| [OpenAI math 仓库](https://github.com/openai/math) | repo | 29 | 8 | 10 | 0 | 11 | Lean 4 |
+| [OpenAI math 仓库](https://github.com/openai/math) | repo | 31 | 8 | 10 | 2 | 11 | Lean 4 |
 | [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 84 | 51 | 27 | 0 | 6 | Lean 4 |
-| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 52 | 46 | 2 | 0 | 4 | Lean 4 |
+| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 57 | 46 | 2 | 5 | 4 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
