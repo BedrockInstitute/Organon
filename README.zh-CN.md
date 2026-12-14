@@ -47,16 +47,16 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 ## 覆盖范围
 
 <!-- stats:start -->
-数据快照：2026-12-13。记录总数 **4006**；合并后成果数 **3884**（跨来源重复 106 组）。
+数据快照：2026-12-14。记录总数 **4178**；合并后成果数 **4043**（跨来源重复 118 组）。
 
-相关度：核心 1890，边缘 1539，未筛选 10，已排除 567
+相关度：核心 1897，边缘 1539，未筛选 175，已排除 567
 
 | 来源 | 类型 | 记录数 | 核心 | 边缘 | 未筛 | 排除 | 主要证明助手 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Palomar](https://palomar-registry.org) | platform | 168 | 110 | 22 | 0 | 36 | Lean 4、Metamath |
-| [Hexagon](https://hexagonmath.org) | platform | 94 | 15 | 20 | 0 | 59 | Lean 4、Rocq/Coq |
-| [aiXiv](https://aixiv.online) | archive | 162 | 66 | 54 | 0 | 42 | Lean 4、Isabelle（逻辑未区分） |
-| [arXiv](https://arxiv.org) | archive | 171 | 73 | 68 | 0 | 30 | Lean 4、Agda |
+| [Palomar](https://palomar-registry.org) | platform | 191 | 117 | 22 | 16 | 36 | Lean 4、Metamath |
+| [Hexagon](https://hexagonmath.org) | platform | 126 | 15 | 20 | 32 | 59 | Lean 4、Agda |
+| [aiXiv](https://aixiv.online) | archive | 177 | 66 | 54 | 15 | 42 | Lean 4、Isabelle（逻辑未区分） |
+| [arXiv](https://arxiv.org) | archive | 189 | 73 | 68 | 18 | 30 | Lean 4、Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4、Rocq/Coq |
 | [OpenAI math 仓库](https://github.com/openai/math) | repo | 31 | 8 | 10 | 2 | 11 | Lean 4 |
 | [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 84 | 51 | 27 | 0 | 6 | Lean 4 |
@@ -64,7 +64,7 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub 搜索](https://github.com/search) | catalogue | 1079 | 460 | 362 | 1 | 256 | Lean 4、Agda |
+| [GitHub 搜索](https://github.com/search) | catalogue | 1163 | 460 | 362 | 85 | 256 | Lean 4、Agda |
 | [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 51 | 44 | 0 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4、Lean 3 |
