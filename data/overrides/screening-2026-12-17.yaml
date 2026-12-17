@@ -1,0 +1,975 @@
+description: '2026-12-17 周更新后 175 条待筛记录的筛选（单个 AI 代理依据记录文本判断，未读 README/正文；作者审阅草案并确认，存疑条目一律保留）。note 以 quality: 开头者为质量存疑。'
+date: '2026-12-17'
+set:
+  aixiv:2612.03847:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 cs.DM, cs.LO, math.CO, math.NT 且提到证明助手
+    subfields: []
+    subfield_note: 组合数论（和互异集），与逻辑无关
+  aixiv:2612.03865:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.CO, math.LO 且提到证明助手
+    subfields: []
+    subfield_note: 超图横贯数，组合学
+  aixiv:2612.03873:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.NT, math.CO, math.LO 且提到证明助手
+    subfields: []
+    subfield_note: 覆盖系统/Erdős 问题，数论
+  aixiv:2612.03887:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: 无类型 λ 演算的序模型完全性
+  aixiv:2612.03891:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - lambda-calculus
+    - computability
+    subfield_note: Scott 模型与 ω 规则的 Π¹₁ 完全性（Barendregt 猜想）
+  aixiv:2612.03892:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - type-theory
+    - lambda-calculus
+    subfield_note: System Fω 可类型化层级（Urzyczyn 猜想）
+  aixiv:2612.03894:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: 双不动点组合子（Statman 猜想）
+  aixiv:2612.04058:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO, cs.LO, cs.PL 且提到证明助手
+    subfields:
+    - proof-theory
+    - constructive-math
+    subfield_note: Grounded arithmetic 中的集合
+  aixiv:2612.04138:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - nonclassical-logic
+    subfield_note: Kuznetsov 问题（中间逻辑拓扑完全性）的反证
+  aixiv:2612.04151:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - type-theory
+    - lambda-calculus
+    subfield_note: 正递归类型与 Fω（TLCA 问题 5）
+  aixiv:2612.04206:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - hott
+    - type-theory
+    subfield_note: De Morgan 立方类型论在 ZFC 中的保守性
+  aixiv:2612.04242:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: λ 演算上下文等价（TLCA 问题 18）
+  aixiv:2612.04436:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - proof-theory
+    subfield_note: 有界算术中的相对化弱鸽巢原理
+  aixiv:2612.04455:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - computability
+    subfield_note: Moschovakis 递归算法框架下 gcd 主猜想的反证
+  aixiv:2612.04622:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：aiXiv 增量采集：分类 math.LO 且提到证明助手
+    subfields:
+    - set-theory
+    subfield_note: ℤ 上超滤子的 Ramsey 性与选择性
+  arxiv:2612.06863:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 统计数据生成过程的假设检查器，软件工程
+  arxiv:2612.11972:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 用有效不可分性证明不可判定性
+  arxiv:2612.13897:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 带长度约束的字方程可满足性不可判定
+  arxiv:2612.14040:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - nonclassical-logic
+    subfield_note: Input/Output 逻辑（道义逻辑）的 Isabelle 形式化
+  arxiv:2612.14168:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: TPU 内核验证，软件验证
+  arxiv:2612.15219:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 代码形式化的差分审计，软件验证
+  arxiv:2612.15324:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - general-logic
+    - semantics
+    subfield_note: 回答集编程稳定模型语义
+  arxiv:2612.15368:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Lean 证明语料检索工具，证明工程
+  arxiv:2612.15803:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: LLM 训练检查点验证，软件验证
+  arxiv:2612.16166:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 量化金融库的证明伴随，软件验证
+  arxiv:2612.16502:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 数字孪生认知架构，与逻辑无关
+  arxiv:2612.17291:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 组合数论（和互异集），与逻辑无关
+  arxiv:2612.17678:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 模型驱动工程一致性复杂度，软件工程
+  arxiv:2612.17783:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Lean 发布门禁工具，证明工程
+  arxiv:2612.18066:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: AI 证明副产品目录工具，证明工程
+  arxiv:2612.18321:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: LLM 代理治理，与逻辑无关
+  arxiv:2612.18470:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 证明助手中形式化可计算性与复杂性理论的综述
+  arxiv:2612.18682:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：arXiv 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 数据库理论复杂度结果的机器检验
+  github-search:AItoBit/erdos176-palomar:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 组合学；forcing 为误命中
+  github-search:AccessNotEssence/Continuum-Hypothesis:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set-theory, mathematical-logic, homotopy-type-theory, forcing, Gödel
+    subfields: []
+    subfield_note: 'quality: 跨领域拼贴的“统一”框架，非集合论连续统假设研究'
+  github-search:AccessNotEssence/Navier-Stokes-Existence-and-Smoothness:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：homotopy-type-theory, Gödel
+    subfields: []
+    subfield_note: 'quality: 流体力学“形式化”拼贴，与逻辑无关'
+  github-search:AccessNotEssence/Riemann-Hypothesis:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type-theory, homotopy-type-theory, univalent-foundations
+    subfields: []
+    subfield_note: 'quality: 黎曼猜想“形式化”拼贴，与逻辑无关'
+  github-search:AccessNotEssence/spirals-of-erlangen:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：homotopy-type-theory, Gödel
+    subfields: []
+    subfield_note: 螺线图集，与逻辑无关
+  github-search:AlecsFerra/being-positive-about-martin-lof-type-theory-lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type theory
+    subfields:
+    - type-theory
+    subfield_note: Martin-Löf 类型论论文的机械化
+  github-search:BedrockInstitute/EPGGG:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：proof-theory, type-theory, ordinals, constructive-mathematics
+    subfields:
+    - proof-theory
+    - constructive-math
+    subfield_note: 扩展直谓大数（序数记号）
+  github-search:ChanYuxu/Fubini-Valuations-Lean:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ZFC
+    subfields:
+    - semantics
+    subfield_note: dcpo 上连续赋值的 Fubini 反例（域理论）
+  github-search:Desalzes/semaev-s3-zero-count:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 椭圆曲线求和多项式；forcing 为误命中
+  github-search:DominicWB/LinearQuerySynthesis:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 量子酉综合
+  github-search:EdwardAThomson/mathematics:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set-theory, busy-beaver
+    subfields: []
+    subfield_note: 'quality: 无描述的杂项研究仓库，需看 README 才能确定'
+  github-search:EgoFakeFantasy/Molecular-Set-Theory-Lean:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set theory
+    subfields: []
+    subfield_note: “分子集合论”属理论生物学
+  github-search:EgoFakeFantasy/Reynolds-Ockhamist-Full-Completeness-Lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：modal-logic
+    subfields:
+    - nonclassical-logic
+    subfield_note: Ockham 时序逻辑完全性
+  github-search:FireflySentinel/wp-open-math-problem-llm-experiment:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：model-theory
+    subfields: []
+    subfield_note: LLM 解杂项开放问题实验，非逻辑
+  github-search:Friebay/lt-law:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 立陶宛法律 Lean 化；forcing 为误命中
+  github-search:Galuisss/cubical-conservativity-verification:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type theory
+    subfields:
+    - hott
+    - type-theory
+    subfield_note: De Morgan 立方类型论保守性论文的配套代码
+  github-search:GhoulRabbit/computable-mad-tree:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields:
+    - computability
+    subfield_note: 可计算极大几乎不交族
+  github-search:GhoulRabbit/maximal-computable-towers:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields:
+    - computability
+    subfield_note: 极大可计算塔
+  github-search:GhoulRabbit/profinite-integer-dimensions:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields:
+    - computability
+    subfield_note: 可计算生成子群的维数（可计算分析）
+  github-search:HeywoodGeblomi/shulman-cubical-port:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type theory
+    subfields:
+    - hott
+    subfield_note: Shulman《内涵类型论中的幂等元》Cubical Agda 移植
+  github-search:MColbrook/lean-spectral-regularisation:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 数值线性代数
+  github-search:MaraAlexeev/monster-route-lean:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 月光与魔群；forcing 为误命中
+  github-search:Matthew-Eucaristo/black-spectrum-counterexample:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图论；forcing 为误命中
+  github-search:Matthew-Eucaristo/vincular-13-24-24-13:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 排列模式组合学；forcing 为误命中
+  github-search:OurGoldbachProofs/integer-skolem-lean:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields:
+    - computability
+    subfield_note: 线性递推 Skolem 问题的可判定性
+  github-search:Phyrion1343/WO-PTO-Lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ordinal
+    subfields:
+    - proof-theory
+    subfield_note: 证明论序数与序数记号系统比较
+  github-search:QingCaiA/anti-ramsey-palettes:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图着色；forcing 为误命中
+  github-search:QingCaiA/rainbow-defect:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图着色；forcing 为误命中
+  github-search:QingCaiA/rainbow-interface-stability:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图着色；forcing 为误命中
+  github-search:QingCaiA/rainbow-rectangle-forcing:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图着色；forcing 为误命中
+  github-search:QingCaiA/rainbow-two-tree-orders:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图着色；forcing 为误命中
+  github-search:Svyable/univalent-transport:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：univalent
+    subfields:
+    - type-theory
+    subfield_note: 无单值公理的结构搬运
+  github-search:Zamirk/eleven-fixed-points-lean:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 区间映射动力系统；forcing 为误命中
+  github-search:ZiconMiyonowiki/model-theory-lean-CZ-conjecture-First-order-Vaught-conjecture:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：model theory
+    subfields:
+    - model-theory
+    subfield_note: 'quality: 一阶 Vaught 猜想方法的形式化尝试，0 星、内容未核'
+  github-search:afdw/type-theory-tests:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type theory
+    subfields:
+    - type-theory
+    subfield_note: 'quality: 无描述，2021 年后未更新，需看 README'
+  github-search:atharva4567/erdos-601-ordinal-graphs:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ordinal
+    subfields:
+    - set-theory
+    subfield_note: 'quality: Erdős 601（序数顶点图的划分关系），无描述，需看 README'
+  github-search:bujue81-commits/lindstrom-lean4:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：model-theory, mathematical-logic
+    subfields:
+    - model-theory
+    - general-logic
+    subfield_note: 第一 Lindström 定理
+  github-search:cereda/quiver-lean:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：turing-machines
+    subfields:
+    - rewriting
+    - computability
+    subfield_note: 自适应自动机的项重写语言
+  github-search:changkun/axiom-of-choice:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set-theory, mathematical-logic, set theory
+    subfields:
+    - set-theory
+    subfield_note: 选择公理的独立性与应用
+  github-search:corsur/kuznetsov-topological-completeness-lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：intuitionistic-logic
+    subfields:
+    - nonclassical-logic
+    subfield_note: Kuznetsov 问题反证的配套代码
+  github-search:degrootruben/lean-dutch-law:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 荷兰法律 Lean 化；forcing 为误命中
+  github-search:efaviel/systems-theology:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：logic
+    subfields: []
+    subfield_note: “系统神学”，与数理逻辑无关
+  github-search:flgrubm/revmat:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic, computability-theory, proof-theory, reverse-mathematics
+    subfields:
+    - constructive-math
+    - proof-theory
+    - computability
+    subfield_note: 按 Simpson SOSOA 的反推数学
+  github-search:haibo18/doubao-nobel-kimberley-process-conflict-diamonds-peace-skill:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 与数学无关
+  github-search:haibo18/doubao-nobel-majorana-mzm-topological-superconductor-physics-skill:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 与数学无关
+  github-search:harmeling/kurt-lang:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：logic
+    subfields:
+    - general-logic
+    subfield_note: 可读证明语言与检查器
+  github-search:id5463/duffie-shafer-1985-gei:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：incompleteness
+    subfields: []
+    subfield_note: 经济学不完全市场；incompleteness 为误命中
+  github-search:jcobosmeta/orderly-friedman-density:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 数论（Friedman 数）
+  github-search:johnb8005/lean-swiss-law:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 瑞士法律 Lean 化；forcing 为误命中
+  github-search:jrobert1430-cyber/belief-revision-dp-nonprioritized:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic
+    subfields:
+    - nonclassical-logic
+    subfield_note: 迭代信念修正公理
+  github-search:jrobert1430-cyber/substructural-metainferential-truth:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic
+    subfields:
+    - nonclassical-logic
+    subfield_note: 子结构元推理真理论（ST/TS）
+  github-search:jrobert1430-cyber/turing-degrees-delta4:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic, computability-theory
+    subfields:
+    - computability
+    subfield_note: 图灵度中跳跃的一致 Δ4 可定义性
+  github-search:jrobert1430-cyber/turing-degrees-delta6:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic, computability-theory
+    subfields:
+    - computability
+    subfield_note: 算术图灵度的一致 Δ6 可定义性
+  github-search:jrobert1430-cyber/turing-degrees-obstructions:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic, computability-theory
+    subfields:
+    - computability
+    subfield_note: 图灵度结构中的可定义性障碍（Lerman–Shore）
+  github-search:lahiri-phdworks/lean-proofs:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing, Gödel
+    subfields: []
+    subfield_note: 杂项 Lean 练习
+  github-search:lexifina/lean-africa-law:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 非洲法律 Lean 化；forcing 为误命中
+  github-search:linenxi-ctrl/bm23-bm4-equivalence:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ordinal-notation
+    subfields:
+    - proof-theory
+    subfield_note: Bashicu 矩阵 BM2.3 与 BM4 等价（序数记号）
+  github-search:m4lvin/epistemic-sabotage-lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：modal-logic
+    subfields:
+    - nonclassical-logic
+    subfield_note: 认知破坏模态逻辑
+  github-search:makai891124-prog/finite-simple-group-obstruction-forcing:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 'quality: 有限单群“拓扑障碍”，forcing 为误命中'
+  github-search:mateuszkardas/polish-law-lean:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 波兰法律 Lean 化；forcing 为误命中
+  github-search:math-optimization-problems/c57c-univalent-bloch-constant:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：univalent
+    subfields: []
+    subfield_note: 复分析单叶函数；univalent 为误命中
+  github-search:meganemura/rbs-lean:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type-theory
+    subfields: []
+    subfield_note: Ruby 类型检查器，软件工程
+  github-search:mindlapse/von:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set theory
+    subfields:
+    - set-theory
+    subfield_note: 'quality: 集合论与图论之间的 Lean 证明，内容未核'
+  github-search:mmilanta/probable-spork:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: Python 体育概率库
+  github-search:modikalch42-oss/uk-lean-formalation:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 英国法律 Lean 化；forcing 为误命中
+  github-search:nesnet-llc/manxome-foes-math:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：mathematical-logic
+    subfields:
+    - proof-theory
+    subfield_note: 3-SAT 的代数证明复杂性
+  github-search:peterdoyle1717/division-lean:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：set-theory
+    subfields:
+    - set-theory
+    subfield_note: ω 时间内的除法（无选择公理的基数除法）
+  github-search:phosphene/category-membrane:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 范畴论 CLI 工具
+  github-search:quantum-atlas-ai/quantum-scientific-computing:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 量子算法
+  github-search:ragbase/lean-code-du-travail:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 法国劳动法 Lean 化；forcing 为误命中
+  github-search:resonance-null/universe-level-tests:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type-theory
+    subfields:
+    - type-theory
+    subfield_note: 宇宙层级表达式的完备测试集
+  github-search:santiberis/godel-americas:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：Gödel
+    subfields: []
+    subfield_note: 宪法“哥德尔漏洞”，与数理逻辑无关
+  github-search:texasautiger/upper-lower-solutions-654:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 时标动力方程；forcing 为误命中
+  github-search:tomdif/TwoPrimeWindows:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 数论；forcing 为误命中
+  github-search:vladknysh/ua-law:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 乌克兰法律 Lean 化；forcing 为误命中
+  github-search:williamtheconqueror48-art/dyas:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: Goldbach 数值验证
+  github-search:wxhbjsdfz-cell/wowii-298-total-domination:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图论；forcing 为误命中
+  github-search:xn-bdkaa/f-ing-rows:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type-theory
+    subfields:
+    - type-theory
+    subfield_note: 模块签名中的行多态
+  github-search:xn-bdkaa/modules.lean:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：type-theory
+    subfields:
+    - type-theory
+    subfield_note: 模块系统的形式化
+  github-search:xuda-ye-math/Prime-Dirichlet:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：computability
+    subfields: []
+    subfield_note: 解析数论
+  github-search:xutianyi23-bot/he-zhang-fullerenes:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 富勒烯图论；forcing 为误命中
+  github-search:zball-bz/small-stegert-bms:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ordinal
+    subfields:
+    - proof-theory
+    subfield_note: 小 Stegert 序数与 Bashicu 矩阵
+  github-search:zekunjia/Friedberg_Muchnik_Ordinal_Recursion:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：ordinal
+    subfields:
+    - computability
+    subfield_note: β-递归论中的 Friedberg–Muchnik 定理
+  github-search:zianyan233/factorial-graphs-without-sparse-signed-tree-models:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：forcing
+    subfields: []
+    subfield_note: 图类；forcing 为误命中
+  github-search:zuhalsicim/clawvm-lean4-audit:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据仓库描述）；采集依据：GitHub 搜索命中：constructive-mathematics
+    subfields: []
+    subfield_note: 虚拟机安全性审计，软件验证
+  hexagon:2612.00963:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Lean 证明依赖图分析，证明工程
+  hexagon:2612.00973:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Rado 有界性，组合数论
+  hexagon:2612.00982:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO, cs.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 条件素数表示，数论
+  hexagon:2612.01107:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - categorical-logic
+    subfield_note: Grothendieck 1973 讲座（含拓扑斯理论）开放问题综述
+  hexagon:2612.01128:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Bell 不等式，量子物理
+  hexagon:2612.01130:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 化学反应网络极限环
+  hexagon:2612.01295:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO, cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - general-logic
+    subfield_note: 基于两个本元的基础理论
+  hexagon:2612.01327:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: 双不动点组合子（Statman 猜想）
+  hexagon:2612.01328:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - lambda-calculus
+    - computability
+    subfield_note: Scott 模型与 ω 规则的 Π¹₁ 完全性（Barendregt 猜想）
+  hexagon:2612.01329:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: 无类型 λ 演算的序模型完全性
+  hexagon:2612.01331:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - hott
+    - type-theory
+    subfield_note: De Morgan 立方类型论在 ZFC 中的保守性
+  hexagon:2612.01358:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - type-theory
+    - lambda-calculus
+    subfield_note: System Fω 可类型化层级（Urzyczyn 猜想）
+  hexagon:2612.01456:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: CM 周期的丢番图逼近
+  hexagon:2612.01528:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - lambda-calculus
+    subfield_note: λ 演算上下文等价（TLCA 问题 18）
+  hexagon:2612.01529:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO, math.LO 且摘要/评论提到证明助手
+    subfields:
+    - type-theory
+    - lambda-calculus
+    subfield_note: 正递归类型与 Fω（TLCA 问题 5）
+  hexagon:2612.01605:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Dixmier/Jacobian 猜想反例，代数
+  hexagon:2612.01609:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 模 Schanuel 猜想，数论
+  hexagon:2612.01620:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 宽划分猜想，组合学
+  hexagon:2612.01626:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: MMS 猜想，组合学
+  hexagon:2612.01678:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO, cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: Moschovakis 递归算法框架下 gcd 主猜想的反证
+  hexagon:2612.01688:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO, cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - proof-theory
+    subfield_note: 有界算术中的相对化弱鸽巢原理
+  hexagon:2612.01721:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Rota 基猜想，拟阵
+  hexagon:2612.01739:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 矩阵不等式
+  hexagon:2612.01785:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 'quality: 声称解决 Kontsevich–Zagier 问题 1（周期代数关系可判定），说法很强'
+  hexagon:2612.01788:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - model-theory
+    subfield_note: 'quality: 声称实指数域扩张理论可判定（推进 Tarski 指数函数问题），说法很强'
+  hexagon:2612.01910:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: Navier–Stokes 方程
+  hexagon:2612.01919:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - model-theory
+    subfield_note: 'quality: arXiv 评论自称 ChatGPT 生成的论证；把无穷逻辑反例迁移到一阶 Vaught 猜想，说法需核实'
+  hexagon:2612.01936:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - set-theory
+    subfield_note: ℤ 上超滤子的 Ramsey 性与选择性
+  hexagon:2612.01990:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields:
+    - computability
+    subfield_note: 'quality: 周期域纯超越与 Hilbert 第十问题，说法很强'
+  hexagon:2612.01993:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 cs.LO 且摘要/评论提到证明助手
+    subfields:
+    - hott
+    - type-theory
+    subfield_note: Rust 写的同伦类型论证明检查内核
+  hexagon:2612.01997:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 宽划分猜想，组合学
+  hexagon:2612.02047:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Hexagon 增量采集：分类 math.LO 且摘要/评论提到证明助手
+    subfields: []
+    subfield_note: 'quality: 扩展黎曼猜想，数论'
+  openai-math:family-382:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：OpenAI math 增量采集：文档命中逻辑关键词 decidab
+    subfields: []
+    subfield_note: 算术张量几何与周期，数论
+  openai-math:family-383:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：OpenAI math 增量采集：文档命中逻辑关键词 Diophantine
+    subfields: []
+    subfield_note: 丢番图问题（abc 等），数论
+  palomar:PALOMAR-2026-12-10-000023:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 注意力机制布尔头复杂度，机器学习理论
+  palomar:PALOMAR-2026-12-10-000024:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 偏序集维数与平面椭圆序，组合几何
+  palomar:PALOMAR-2026-12-10-000025:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 动力系统物理测度
+  palomar:PALOMAR-2026-12-10-000029:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Erdős 373，数论
+  palomar:PALOMAR-2026-12-11-000027:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Erdős 514，复分析
+  palomar:PALOMAR-2026-12-12-000026:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields:
+    - computability
+    subfield_note: 线性映射多重可达性可判定（形式化部分为分析引理）
+  palomar:PALOMAR-2026-12-12-000027:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields:
+    - model-theory
+    subfield_note: 线性递推值集的一元理论可判定（形式化部分为分析引理）
+  palomar:PALOMAR-2026-12-12-000034:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Möbius 函数，解析数论
+  palomar:PALOMAR-2026-12-12-000054:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 四立方方程参数化，数论
+  palomar:PALOMAR-2026-12-12-000079:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 指数图同时逼近，数论
+  palomar:PALOMAR-2026-12-13-000020:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Behrend 常数，加性组合
+  palomar:PALOMAR-2026-12-13-000028:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 共形预测，统计
+  palomar:PALOMAR-2026-12-13-000044:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 系谱亲缘系数，遗传学
+  palomar:PALOMAR-2026-12-14-000005:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: 拟平面几何图，组合几何
+  palomar:PALOMAR-2026-12-14-000007:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Ramanujan 型恒等式，分析
+  palomar:PALOMAR-2026-12-14-000055:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（依据摘要）；采集依据：Palomar 增量采集：仅有 math.LO/cs.LO 或 03B35/03B70，待人工判断
+    subfields: []
+    subfield_note: Hilbert–Smith 猜想，拓扑群
+  tauceti:TauCeti/Computability/BitString:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - computability
+    subfield_note: 比特串（可计算性基础设施）
+  tauceti:TauCeti/Computability/SAT:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - computability
+    - general-logic
+    subfield_note: SAT
+  tauceti:TauCeti/Computability/TuringMachine:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - computability
+    subfield_note: 图灵机
+  tauceti:TauCeti/Computability/TypeTwo:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - computability
+    subfield_note: 第二类可计算性（可计算分析）
+  tauceti:TauCeti/Logic/Modal:
+    relevance: core
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - nonclassical-logic
+    subfield_note: 模态逻辑
+  typetopology:source/TWA:
+    relevance: boundary
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields:
+    - type-theory
+    subfield_note: 'quality: 目录用途未核，需看源码'
+  typetopology:source/deprecated:
+    relevance: excluded
+    relevance_basis: 代理筛选 2026-12-17（仅依据标题）；采集依据：目录自动发现，待人工判断
+    subfields: []
+    subfield_note: 已弃用模块目录

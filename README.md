@@ -54,26 +54,26 @@ duckdb -c "select title, assistants, code_url from 'dist/math_logic_formalizatio
 <!-- stats:start -->
 Snapshot: 2026-12-14. **4178** records, merged into **4043** works (118 cross-source duplicate groups).
 
-Relevance: core 1897, boundary 1539, unscreened 175, excluded 567
+Relevance: core 1952, boundary 1563, excluded 663
 
 | Source | Kind | Records | Core | Boundary | Unscreened | Excluded | Main proof assistants |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Palomar](https://palomar-registry.org) | platform | 191 | 117 | 22 | 16 | 36 | Lean 4, Metamath |
-| [Hexagon](https://hexagonmath.org) | platform | 126 | 15 | 20 | 32 | 59 | Lean 4, Agda |
-| [aiXiv](https://aixiv.online) | archive | 177 | 66 | 54 | 15 | 42 | Lean 4, Isabelle (logic unspecified) |
-| [arXiv](https://arxiv.org) | archive | 189 | 73 | 68 | 18 | 30 | Lean 4, Agda |
+| [Palomar](https://palomar-registry.org) | platform | 191 | 117 | 24 | 0 | 50 | Lean 4, Metamath |
+| [Hexagon](https://hexagonmath.org) | platform | 126 | 28 | 24 | 0 | 74 | Lean 4, Agda |
+| [aiXiv](https://aixiv.online) | archive | 177 | 78 | 54 | 0 | 45 | Lean 4, Isabelle (logic unspecified) |
+| [arXiv](https://arxiv.org) | archive | 189 | 77 | 70 | 0 | 42 | Lean 4, Agda |
 | [Zenodo](https://zenodo.org) | archive | 9 | 4 | 5 | 0 | 0 | Lean 4, Rocq/Coq |
-| [OpenAI math repository](https://github.com/openai/math) | repo | 31 | 8 | 10 | 2 | 11 | Lean 4 |
+| [OpenAI math repository](https://github.com/openai/math) | repo | 31 | 8 | 10 | 0 | 13 | Lean 4 |
 | [Lean Pool](https://github.com/LeanPool/lean-pool) | repo | 84 | 51 | 27 | 0 | 6 | Lean 4 |
-| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 57 | 46 | 2 | 5 | 4 | Lean 4 |
+| [Tau Ceti](https://github.com/TauCetiProject/TauCeti) | library | 57 | 49 | 4 | 0 | 4 | Lean 4 |
 | [Prove2Me](https://prove2.me) | platform | 128 | 61 | 48 | 0 | 19 | Lean 4 |
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
-| [GitHub search](https://github.com/search) | catalogue | 1163 | 460 | 362 | 85 | 256 | Lean 4, Agda |
+| [GitHub search](https://github.com/search) | catalogue | 1163 | 483 | 375 | 0 | 305 | Lean 4, Agda |
 | [Googology search](https://googology.fandom.com) | catalogue | 95 | 51 | 44 | 0 | 0 | Lean 4, Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Other Lean libraries](https://reservoir.lean-lang.org) | library | 50 | 36 | 14 | 0 | 0 | Lean 4, Lean 3 |
-| [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 62 | 21 | 26 | 2 | 13 | Agda |
+| [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 62 | 21 | 27 | 0 | 14 | Agda |
 | [agda-unimath](https://github.com/UniMath/agda-unimath) | library | 41 | 8 | 14 | 0 | 19 | Agda |
 | [Cubical Agda library (agda/cubical)](https://github.com/agda/cubical) | library | 42 | 19 | 22 | 0 | 1 | Agda |
 | [1Lab](https://github.com/the1lab/1lab) | library | 27 | 12 | 15 | 0 | 0 | Agda |
