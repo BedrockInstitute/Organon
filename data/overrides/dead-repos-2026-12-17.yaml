@@ -1,0 +1,19 @@
+description: scripts/fetch_code.py 下载时 GitHub 返回 404 的仓库，在 notes 中注明失效；保留原 repo 链接以便追溯。
+date: '2026-12-17'
+set:
+  github-search:KonkovDV/hod-mysli-2026-alphabet:
+    notes: 自动采集：stars 0，最近推送 2026-11-06；待人工筛选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  github-search:blah161/godelian-recursive-incompleteness-lean:
+    notes: 自动采集：stars 0，最近推送 2026-10-10；待人工筛选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  github-search:hwixley/AR-Coursework1:
+    notes: 自动采集：stars 0，最近推送 2021-03-28；待人工筛选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  github-search:jmars/dcare:
+    notes: 自动采集：stars 0，最近推送 2026-12-08；待人工筛选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  github-search:jmars/qgdt:
+    notes: 自动采集：stars 0，最近推送 2026-12-08；待人工筛选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  leanpool:candidate-cook-levin-lean-josejj2143:
+    notes: Lean Pool 候选（尚未入库）。MIT；shortlist 中为 6 月候选（borderline）；与 Breuker 版同名；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  leanpool:candidate-positivett:
+    notes: Lean Pool 候选（尚未入库）。出自 candidates/discovered.yml（首次发现 2026-07-11），triage 判定 keep；内容未核实；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
+  leanpool:candidate-rust-constraining-lean:
+    notes: Lean Pool 候选（尚未入库）。无许可证；shortlist 中为 6 月候选；代码仓库已失效：2026-12-17 GitHub 返回 404（Repository not found），可能已删除或转为私有
