@@ -1395,7 +1395,7 @@ W-9fbf70895f,Xinze-Li-Moqian/lean4zfc,核心,集合论,Lean 4,github-search,1,gi
 W-3fd83bd00a,YesBMSNow：Rocq（非直谓 Set）中 Bashicu 矩阵系统的良序性,核心,证明论; 集合论,Rocq/Coq,googology,1,googology:Ember-Institute/YesBMSNow,https://github.com/Ember-Institute/YesBMSNow
 W-03aadfddd1,YesMetaZFC：Lean 中的集合论及其元理论,核心,集合论; 证明论; 模型论; 一般逻辑（命题/一阶/高阶逻辑）,Lean 4,lean-ecosystem,1,lean-ecosystem:lanxinge/YesMetaZFC,https://github.com/lanxinge/YesMetaZFC/tree/main
 W-bf6ca3b71a,YssnBkd/mathlib4-computable-analysis — An attempt to formalize Computable Analysis building from Mathlib4,核心,可计算性/递归论,Lean 4,github-search,1,github-search:YssnBkd/mathlib4-computable-analysis,https://github.com/YssnBkd/mathlib4-computable-analysis
-W-f5b0ea6b24,ZFLean,核心,集合论,Lean 4,leanpool,1,leanpool:zflean,https://github.com/LeanPool/lean-pool/tree/0b71bbebe2f63525ffc62a1767bc250ce9b9d591/LeanPool/ZFLean
+W-3765c36226,ZFLean,核心,集合论,Lean 4,lean-ecosystem; leanpool,2,lean-ecosystem:VTrelat/ZFLean; leanpool:zflean,https://github.com/VTrelat/ZFLean; https://github.com/LeanPool/lean-pool/tree/0b71bbebe2f63525ffc62a1767bc250ce9b9d591/LeanPool/ZFLean
 W-74a8e812e2,Zermelo Fraenkel Set Theory in Higher-Order Logic,核心,集合论; 数学基础/形式系统元理论,Isabelle/HOL,afp,1,afp:ZFC_in_HOL,https://www.isa-afp.org/browser_info/current/AFP/ZFC_in_HOL/
 W-1ed3e9e451,Zermelo Theorem and Axiom of Choice,核心,集合论,Mizar,mizar,1,mizar:WELLORD2,https://mizar.uwb.edu.pl/version/current/html/wellord2.html
 W-75f9115c2f,Zermelo's Theorem,核心,集合论,Mizar,mizar,1,mizar:WELLSET1,https://mizar.uwb.edu.pl/version/current/html/wellset1.html
