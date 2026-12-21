@@ -68,6 +68,7 @@
 {"id": "0905.3346", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "0905.3447", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "0905.4913", "primary": "math.CO", "cats": ["math.CO"]}
+{"id": "0906.0123", "primary": "math.CO", "cats": ["math.CO", "math.MG"]}
 {"id": "0906.0147", "primary": "math.CA", "cats": ["math.CA"]}
 {"id": "0906.1028", "primary": "math-ph", "cats": ["math-ph"]}
 {"id": "0906.1406", "primary": "math.FA", "cats": ["math.FA", "math.SP"]}
@@ -315,6 +316,7 @@
 {"id": "1210.4670", "primary": "math.OA", "cats": ["math.OA", "math.FA"]}
 {"id": "1210.5312", "primary": "math.AG", "cats": ["math.AG"]}
 {"id": "1210.5557", "primary": "math.OA", "cats": ["math.OA"]}
+{"id": "1210.6437", "primary": "math.RT", "cats": ["math.RT", "math.QA"]}
 {"id": "1210.6467", "primary": "math-ph", "cats": ["math-ph", "nlin.AO"]}
 {"id": "1210.7357", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "1210.7572", "primary": "math.OC", "cats": ["math.OC", "physics.bio-ph", "q-bio.QM"]}
@@ -1465,6 +1467,7 @@
 {"id": "1912.06967", "primary": "math.RA", "cats": ["math.RA"]}
 {"id": "1912.07085", "primary": "quant-ph", "cats": ["quant-ph", "math-ph"]}
 {"id": "1912.08102", "primary": "math.DS", "cats": ["math.DS", "nlin.AO"]}
+{"id": "1912.08258", "primary": "cs.DS", "cats": ["cs.DS"]}
 {"id": "1912.11614", "primary": "math.GM", "cats": ["math.GM"]}
 {"id": "1912.11750", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "1912.11821", "primary": "math.CV", "cats": ["math.CV"]}
@@ -5667,6 +5670,7 @@
 {"id": "2203.17055", "primary": "cs.LG", "cats": ["cs.LG", "math.NA"]}
 {"id": "2203.17150", "primary": "cs.LG", "cats": ["cs.LG", "cs.GT", "math.OC"]}
 {"id": "2203.17168", "primary": "cs.CC", "cats": ["cs.CC"]}
+{"id": "2203.17207", "primary": "math.CO", "cats": ["math.CO", "cs.DM", "math.PR"]}
 {"id": "2204.00066", "primary": "math.RT", "cats": ["math.RT"]}
 {"id": "2204.00083", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "2204.00105", "primary": "math.CO", "cats": ["math.CO", "math.NT"]}
@@ -7623,6 +7627,7 @@
 {"id": "2211.08334", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "2211.08787", "primary": "cs.FL", "cats": ["cs.FL"]}
 {"id": "2211.08827", "primary": "math.OC", "cats": ["math.OC", "eess.SY"]}
+{"id": "2211.09055", "primary": "math.CO", "cats": ["math.CO"]}
 {"id": "2211.09106", "primary": "cs.CC", "cats": ["cs.CC", "cs.DM"]}
 {"id": "2211.09163", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "2211.09278", "primary": "math.NT", "cats": ["math.NT", "math.CO"]}
@@ -13531,6 +13536,7 @@
 {"id": "2406.09848", "primary": "math.CO", "cats": ["math.CO", "math.NT"]}
 {"id": "2406.09886", "primary": "math.PR", "cats": ["math.PR"]}
 {"id": "2406.09941", "primary": "math.NA", "cats": ["math.NA", "math-ph"]}
+{"id": "2406.10002", "primary": "cs.LG", "cats": ["cs.LG"]}
 {"id": "2406.10010", "primary": "cs.LO", "cats": ["cs.LO", "math.LO"]}
 {"id": "2406.10019", "primary": "cs.LG", "cats": ["cs.LG", "cs.AI", "cs.CL", "cs.CV", "math.NA"]}
 {"id": "2406.10145", "primary": "math.NA", "cats": ["math.NA", "math.NT"]}
@@ -16497,6 +16503,7 @@
 {"id": "2503.05334", "primary": "math.NA", "cats": ["math.NA"]}
 {"id": "2503.05355", "primary": "cs.LO", "cats": ["cs.LO", "cs.AI"]}
 {"id": "2503.05360", "primary": "math.LO", "cats": ["math.LO"]}
+{"id": "2503.05363", "primary": "math.PR", "cats": ["math.PR", "math.CO"]}
 {"id": "2503.05654", "primary": "math.NT", "cats": ["math.NT", "math.CO", "math.OC"]}
 {"id": "2503.05752", "primary": "math.NA", "cats": ["math.NA"]}
 {"id": "2503.05850", "primary": "cs.CR", "cats": ["cs.CR", "cs.CV", "cs.LG"]}
@@ -16684,6 +16691,7 @@
 {"id": "2503.19275", "primary": "math.CO", "cats": ["math.CO"]}
 {"id": "2503.19291", "primary": "math.RA", "cats": ["math.RA"]}
 {"id": "2503.19379", "primary": "math.NA", "cats": ["math.NA"]}
+{"id": "2503.19485", "primary": "eess.SY", "cats": ["eess.SY", "math.OC"]}
 {"id": "2503.19524", "primary": "stat.CO", "cats": ["stat.CO", "math.PR"]}
 {"id": "2503.19596", "primary": "math.DG", "cats": ["math.DG"]}
 {"id": "2503.19605", "primary": "cs.LG", "cats": ["cs.LG", "cs.CL", "math.ST"]}
@@ -19230,6 +19238,7 @@
 {"id": "2510.22715", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "2510.22805", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "2510.22882", "primary": "cs.DS", "cats": ["cs.DS"]}
+{"id": "2510.22886", "primary": "math.CO", "cats": ["math.CO", "math.CT", "math.LO"]}
 {"id": "2510.23022", "primary": "math.CO", "cats": ["math.CO", "math.NT"]}
 {"id": "2510.23069", "primary": "math.NA", "cats": ["math.NA"]}
 {"id": "2510.23094", "primary": "math.LO", "cats": ["math.LO"]}
@@ -20553,6 +20562,7 @@
 {"id": "2602.14460", "primary": "math.FA", "cats": ["math.FA"]}
 {"id": "2602.14480", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "2602.14497", "primary": "math.PR", "cats": ["math.PR"]}
+{"id": "2602.14668", "primary": "cs.GT", "cats": ["cs.GT"]}
 {"id": "2602.14682", "primary": "cs.LG", "cats": ["cs.LG", "cs.AI", "cs.CV", "math.OC"]}
 {"id": "2602.14714", "primary": "math.OC", "cats": ["math.OC", "math.DS"]}
 {"id": "2602.14772", "primary": "cs.LG", "cats": ["cs.LG"]}
@@ -22709,6 +22719,7 @@
 {"id": "2607.10038", "primary": "stat.ME", "cats": ["stat.ME", "cs.AI", "math.ST"]}
 {"id": "2607.10041", "primary": "cs.NE", "cats": ["cs.NE", "cs.IT"]}
 {"id": "2607.10070", "primary": "math.CO", "cats": ["math.CO", "cs.CG"]}
+{"id": "2607.10119", "primary": "cs.DS", "cats": ["cs.DS"]}
 {"id": "2607.10125", "primary": "math.CO", "cats": ["math.CO"]}
 {"id": "2607.10216", "primary": "cs.LO", "cats": ["cs.LO", "math.AT"]}
 {"id": "2607.10284", "primary": "quant-ph", "cats": ["quant-ph"]}
@@ -24399,6 +24410,7 @@
 {"id": "2610.02686", "primary": "math.DS", "cats": ["math.DS", "math-ph"]}
 {"id": "2610.02806", "primary": "math.NT", "cats": ["math.NT", "math.CO"]}
 {"id": "2610.02963", "primary": "math.OC", "cats": ["math.OC"]}
+{"id": "2610.02983", "primary": "math.NA", "cats": ["math.NA", "math.OC"]}
 {"id": "2610.03306", "primary": "cs.LG", "cats": ["cs.LG", "cs.AI", "math.OC"]}
 {"id": "2610.03327", "primary": "math.DS", "cats": ["math.DS"]}
 {"id": "2610.03353", "primary": "math.OC", "cats": ["math.OC"]}
@@ -24575,6 +24587,7 @@
 {"id": "2610.14695", "primary": "stat.ME", "cats": ["stat.ME", "math.ST", "stat.AP"]}
 {"id": "2610.14839", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "2610.14859", "primary": "math.LO", "cats": ["math.LO", "math.RA"]}
+{"id": "2610.14975", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "2610.14979", "primary": "math.CO", "cats": ["math.CO", "cs.DM"]}
 {"id": "2610.14985", "primary": "math.CO", "cats": ["math.CO"]}
 {"id": "2610.15006", "primary": "math.PR", "cats": ["math.PR", "cs.LG", "math-ph", "math.CT", "math.ST"]}
@@ -24682,6 +24695,7 @@
 {"id": "2610.22247", "primary": "math.RA", "cats": ["math.RA", "math.RT"]}
 {"id": "2610.22404", "primary": "cs.IT", "cats": ["cs.IT"]}
 {"id": "2610.22564", "primary": "cs.LG", "cats": ["cs.LG", "math.OC"]}
+{"id": "2610.22693", "primary": "stat.ML", "cats": ["stat.ML", "cs.LG", "math.NA"]}
 {"id": "2610.22836", "primary": "math.NT", "cats": ["math.NT"]}
 {"id": "2610.22864", "primary": "cs.GT", "cats": ["cs.GT", "econ.GN", "math.OC"]}
 {"id": "2610.22880", "primary": "math.OC", "cats": ["math.OC"]}
@@ -24930,6 +24944,10 @@
 {"id": "2611.23640", "primary": "math.OC", "cats": ["math.OC"]}
 {"id": "2611.24282", "primary": "math.CV", "cats": ["math.CV", "math.MG"]}
 {"id": "2611.24628", "primary": "math.OC", "cats": ["math.OC", "eess.SY"]}
+{"id": "2611.30220", "primary": "quant-ph", "cats": ["quant-ph", "cs.IT"]}
+{"id": "2612.04870", "primary": "math.CO", "cats": ["math.CO"]}
+{"id": "2612.09406", "primary": "math.CO", "cats": ["math.CO"]}
+{"id": "2612.16887", "primary": "math.CO", "cats": ["math.CO"]}
 {"id": "cs/0410046", "primary": "cs.DS", "cats": ["cs.DS"]}
 {"id": "math/0009023", "primary": "math.QA", "cats": ["math.QA", "math.OA", "math.PR"]}
 {"id": "math/0312472", "primary": "math.LO", "cats": ["math.LO"]}
