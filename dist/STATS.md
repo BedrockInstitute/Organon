@@ -1,8 +1,8 @@
 # 统计
 
-记录总数 **4179**；合并后成果数 **4043**（跨来源重复 119 组）。
+记录总数 **4181**；合并后成果数 **4045**（跨来源重复 119 组）。
 
-相关度：核心 1953，边缘 1563，已排除 663
+相关度：核心 1955，边缘 1563，已排除 663
 
 ## 按来源
 
@@ -20,7 +20,7 @@
 | [DeepMind formal-papers](https://github.com/google-deepmind/formal-papers) | repo | 1120 | 432 | 625 | 0 | 63 | Lean 4 |
 | [postcutoff / ai-math-catalogue](https://github.com/icyklop/ai-math-catalogue) | catalogue | 1 | 1 | 0 | 0 | 0 | Lean 4 |
 | [GitHub 搜索](https://github.com/search) | catalogue | 1163 | 483 | 375 | 0 | 305 | Lean 4、Agda |
-| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 95 | 51 | 44 | 0 | 0 | Lean 4、Rocq/Coq |
+| [大数数学（googology）专题检索](https://googology.fandom.com) | catalogue | 97 | 53 | 44 | 0 | 0 | Lean 4、Rocq/Coq |
 | [Mathlib](https://github.com/leanprover-community/mathlib4) | library | 61 | 49 | 12 | 0 | 0 | Lean 4 |
 | [Lean 生态其他库](https://reservoir.lean-lang.org) | library | 51 | 37 | 14 | 0 | 0 | Lean 4、Lean 3 |
 | [TypeTopology](https://github.com/martinescardo/TypeTopology) | library | 62 | 21 | 27 | 0 | 14 | Agda |
@@ -43,7 +43,7 @@
 | 集合论 | 642 | 516 |
 | 类型论 | 611 | 343 |
 | 一般逻辑（命题/一阶/高阶逻辑） | 556 | 287 |
-| 证明论 | 542 | 355 |
+| 证明论 | 544 | 357 |
 | 非经典逻辑（模态/直觉主义/多值/时序等） | 467 | 309 |
 | 可计算性/递归论 | 466 | 276 |
 | 模型论 | 331 | 238 |
@@ -64,7 +64,7 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| Lean 4 | 2191 | 1119 |
+| Lean 4 | 2193 | 1121 |
 | Rocq/Coq | 476 | 294 |
 | Agda | 470 | 265 |
 | Isabelle/HOL | 189 | 116 |
@@ -91,7 +91,7 @@
 
 | 取值 | 记录数（不含已排除） | 其中核心 |
 | --- | ---: | ---: |
-| GitHub/GitLab 独立仓库 | 1263 | 751 |
+| GitHub/GitLab 独立仓库 | 1265 | 753 |
 | 大型多成果仓库中的子目录 | 1144 | 491 |
 | 大型库中的模块目录 | 408 | 269 |
 | 库或档案的条目（AFP 条目、Mizar 文章、opam 包等） | 324 | 225 |
@@ -101,41 +101,15 @@
 | 只有论文或文档，未见代码 | 6 | 2 |
 | arXiv 附属文件 | 2 | 0 |
 
-## 近 7 天发布（2026-12-13 至 2026-12-19）
+## 近 7 天发布（2026-12-15 至 2026-12-21）
 
 按 `published_date`（首版、登记或仓库创建日期）统计；只有 arXiv、aiXiv、Hexagon、Palomar、GitHub 搜索记录这个日期。
 
 | 来源 | 核心 | 边缘 | 未筛 | 排除 |
 | --- | ---: | ---: | ---: | ---: |
-| aiXiv | 6 | 0 | 0 | 0 |
-| GitHub 搜索 | 6 | 2 | 0 | 11 |
-| Hexagon | 7 | 3 | 0 | 9 |
-| Palomar | 1 | 0 | 0 | 6 |
+| 大数数学（googology）专题检索 | 2 | 0 | 0 | 0 |
 
 | 日期 | 相关度 | 记录 |
 | --- | --- | --- |
-| 2026-12-14 | 核心 | [Unconditional Negative Answer to Bergweiler and Rempe's (2025) Borel Complexity Problem and Complete Five-Set Classifica](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000012&version=1) |
-| 2026-12-14 | 边缘 | [Hyperion-TT: A Verification-First Operating System Kernel for Native Higher Geometry and Machine-Assisted Mathematical D](https://hexagonmath.org/2612.01993) |
-| 2026-12-14 | 边缘 | [Kontsevich-Zagier's (2001) Period Field Is Purely Transcendental and Pinpoints Where Hilbert's Tenth Problem Breaks](https://hexagonmath.org/2612.01990) |
-| 2026-12-14 | 核心 | [Three Translation-Invariant Colorings Force Selectivity](https://hexagonmath.org/2612.01936) |
-| 2026-12-14 | 核心 | [Vaught's conjecture is false](https://hexagonmath.org/2612.01919) |
-| 2026-12-14 | 核心 | [zekunjia/Friedberg_Muchnik_Ordinal_Recursion — Lean 4 formalization of the Friedberg–Muchnik theorem for strong reducibi](https://github.com/zekunjia/Friedberg_Muchnik_Ordinal_Recursion) |
-| 2026-12-14 | 核心 | [atharva4567/erdos-601-ordinal-graphs](https://github.com/atharva4567/erdos-601-ordinal-graphs) |
-| 2026-12-14 | 边缘 | [OurGoldbachProofs/integer-skolem-lean — 2026-12-14，Goldbach 项目用 Lean 解决任意正阶整数线性递推的 Skolem 问题，并形式化证明有效 Skolem–Mahler–Lech](https://github.com/OurGoldbachProofs/integer-skolem-lean) |
-| 2026-12-14 | 核心 | [Three Translation-Invariant Colorings Force Selectivity](https://aixiv.online/abs/2612.04622) |
-| 2026-12-13 | 核心 | [The Real Exponential Field Expanded by Semialgebraic Integrals and Restricted Periods Is Decidable](https://hexagonmath.org/2612.01788) |
-| 2026-12-13 | 边缘 | [Kontsevich and Zagier's (2001) Problem 1 Solved: All Algebraic Relations Among Periods Are Decidable](https://hexagonmath.org/2612.01785) |
-| 2026-12-13 | 核心 | [The relativized weak pigeonhole principle and unbounded primes](https://hexagonmath.org/2612.01688) |
-| 2026-12-13 | 核心 | [The Euclidean Algorithm Is Not Optimal Among Its Peers](https://hexagonmath.org/2612.01678) |
-| 2026-12-13 | 核心 | [Positive Recursive Types and the Limits of System Fω](https://hexagonmath.org/2612.01529) |
-| 2026-12-13 | 核心 | [First-Visit Trees for Contextual Equivalence in the Lambda Calculus](https://hexagonmath.org/2612.01528) |
-| 2026-12-13 | 边缘 | [resonance-null/universe-level-tests — Minimum complete test sets for universe level expressions. Exact bounds in Lean 4 ](https://github.com/resonance-null/universe-level-tests) |
-| 2026-12-13 | 核心 | [nesnet-llc/manxome-foes-math — Four Lean 4 studies in algebraic proof complexity for strict 3-SAT, with manuscripts, pro](https://github.com/nesnet-llc/manxome-foes-math) |
-| 2026-12-13 | 核心 | [corsur/kuznetsov-topological-completeness-lean — Machine-verified Lean 4 disproof of Kuznetsov's Problem (Holliday Q6.3.](https://github.com/corsur/kuznetsov-topological-completeness-lean) |
-| 2026-12-13 | 核心 | [Phyrion1343/WO-PTO-Lean — Lean 4 formalizations of exact WO proof-theoretic ordinals and comparisons of ordinal notation](https://github.com/Phyrion1343/WO-PTO-Lean) |
-| 2026-12-13 | 核心 | [BedrockInstitute/EPGGG — Extended Predicative Googology](https://github.com/BedrockInstitute/EPGGG) |
-| 2026-12-13 | 核心 | [The Euclidean Algorithm Is Not Optimal Among Its Peers](https://aixiv.online/abs/2612.04455) |
-| 2026-12-13 | 核心 | [The relativized weak pigeonhole principle and unbounded primes](https://aixiv.online/abs/2612.04436) |
-| 2026-12-13 | 核心 | [First-Visit Trees for Contextual Equivalence in the Lambda Calculus](https://aixiv.online/abs/2612.04242) |
-| 2026-12-13 | 核心 | [Conservativity of De Morgan Cubical Type Theory in ZFC](https://aixiv.online/abs/2612.04206) |
-| 2026-12-13 | 核心 | [Positive Recursive Types and the Limits of System Fω](https://aixiv.online/abs/2612.04151) |
+| 2026-12-20 | 核心 | [z2-bms：经 BM4 的二阶算术序数分析](https://github.com/zball-bz/z2-bms) |
+| 2026-12-16 | 核心 | [IBLP-PTO-Lean：三阶算术等理论的证明论序数（iBLP 记号）](https://github.com/zball-bz/IBLP-PTO-Lean) |
